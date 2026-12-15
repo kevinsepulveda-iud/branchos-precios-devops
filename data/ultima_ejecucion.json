@@ -1,15 +1,15 @@
 {
-  "total_reportado": 606,
-  "paginas": 51,
-  "registros": 588,
+  "total_reportado": 557,
+  "paginas": 47,
+  "registros": 533,
   "reintentos": 4,
   "paginas_recuperadas": [],
   "paginas_fallidas": [
-    18,
-    51
+    10,
+    20
   ],
-  "segundos": 285.8,
-  "fecha": "2026-12-01",
-  "registros_limpios": 588,
+  "segundos": 259.0,
+  "fecha": "2026-12-15",
+  "registros_limpios": 533,
   "problemas": []
 }

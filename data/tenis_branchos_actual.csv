@@ -1,589 +1,534 @@
 ﻿fecha_extraccion;sku;nombre;marca;tipo;precio;precio_antes;descuento_pct;tallas_disponibles;url;pagina
-2026-12-01;161724;Nike Teniguayo Total 90 Hombre Cafe;Nike;Teniguayos;232050;659000;64.8;8;https://www.tiendasbranchos.com/nike-teniguayo-total-90-hombre-cafe-67352/p;1
-2026-12-01;76224;Fila Botas Netball Classic Hombre Blanco;Fila;Botas;191200;269000;28.9;4;https://www.tiendasbranchos.com/fila-botas-netball-classic-hombre-blanco-46647/p;1
-2026-12-01;104906;Nike Tenis Court Vision Mid Hombre Blanco;Nike;Tenis;234000;499000;53.1;4;https://www.tiendasbranchos.com/nike-tenis-court-vision-mid-hombre-blanco-55403/p;1
-2026-12-01;137697;Fila Guayos Hyperflex Tf Hombre Verde Neon;Fila;Guayos;130000;269000;51.7;2;https://www.tiendasbranchos.com/fila-guayos-hyperflex-tf-hombre-verde-neon-58840/p;1
-2026-12-01;156231;Nike Tenis Downshifter 14 Hombre Negro;Nike;Tenis;258300;399000;35.3;8;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-negro-66279/p;1
-2026-12-01;162989;Adidas Tenis Lightshift 2.0 Hombre Gris;Adidas;Tenis;263200;359000;26.7;9;https://www.tiendasbranchos.com/adidas-tenis-lightshift-2-0-hombre-gris-65353/p;1
-2026-12-01;164380;Skechers Tenis Sport Hombre Blanco;Skechers;Tenis;207200;289000;28.3;9;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-blanco-68171/p;1
-2026-12-01;164378;Skechers Tenis Bobs Hombre Gris;Skechers;Tenis;255200;349000;26.9;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-hombre-gris-68167/p;1
-2026-12-01;162732;Nike Tenis Gato Hombre Negro;Nike;Tenis;234000;629000;62.8;4;https://www.tiendasbranchos.com/nike-tenis-gato-hombre-negro-68067/p;1
-2026-12-01;161393;Adidas Tenis Courtwave Hombre Blanco;Adidas;Tenis;215200;289000;25.5;9;https://www.tiendasbranchos.com/adidas-tenis-courtwave-hombre-blanco-65339/p;1
-2026-12-01;154643;Nike Guayos Zoom Vapor 16 Academy Hombre Rojo;Nike;Guayos;196000;539000;63.6;6;https://www.tiendasbranchos.com/nike-guayos-zoom-vapor-16-academy-hombre-rojo-66065/p;1
-2026-12-01;152227;Treme Teniguayos Just In Hombre Blanco;Treme;Teniguayos;58050;159000;63.5;9;https://www.tiendasbranchos.com/treme-teniguayos-just-in-hombre-blanco-61524/p;1
-2026-12-01;165995;Nike Tenis Structure 26 Hombre Blanco;Nike;Tenis;480000;789000;39.2;6;https://www.tiendasbranchos.com/nike-tenis-structure-26-hombre-blanco-68264/p;2
-2026-12-01;162496;Skechers Tenis Bobs Moda Hombre Gris;Skechers;Tenis;191200;269000;28.9;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-hombre-gris-68012/p;2
-2026-12-01;163107;Treme Botas Ruker Hi Hombre Gris;Treme;Botas;135200;189000;28.5;9;https://www.tiendasbranchos.com/treme-botas-ruker-hi-hombre-gris-65942/p;2
-2026-12-01;163751;Reebok Tenis Energen Run 4 Hombre Blanco;Reebok;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-blanco-65803/p;2
-2026-12-01;154674;Nike Guayos Zm Vapor 16 Academy Hombre Rosado;Nike;Guayos;196000;499000;60.7;7;https://www.tiendasbranchos.com/nike-guayos-zm-vapor-16-academy-hombre-rosado-66022/p;2
-2026-12-01;166010;Treme Tenis Rulert Hombre Blanco;Treme;Tenis;119000;139000;14.4;8;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-blanco-66000/p;2
-2026-12-01;151918;Fila Teniguayos Ria In Hombre Blanco;Fila;Teniguayos;104300;199000;47.6;9;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-blanco-61445/p;2
-2026-12-01;165485;Fila Tenis Poler Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-negro-65676/p;2
-2026-12-01;157412;Fila Tenis Sulver Hombre Azul;Fila;Tenis;143400;269000;46.7;9;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-azul-62930/p;2
-2026-12-01;159577;Reebok Tenis Energen Tech Plus 3 Unisex Blanco;Reebok;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/reebok-tenis-energen-tech-plus-3-unisex-blanco-65809/p;2
-2026-12-01;163089;Fila Tenis Kerper Tr Hombre Negro;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-negro-65695/p;2
-2026-12-01;166863;Reebok Tenis Verse Hombre Blanco;Reebok;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/reebok-tenis-verse-hombre-blanco-65874/p;2
-2026-12-01;157929;Nike Tenis Killshot 2 Leather Hombre Beige;Nike;Tenis;420000;579000;27.5;8;https://www.tiendasbranchos.com/nike-tenis-killshot-2-leather-hombre-beige-66442/p;3
-2026-12-01;156255;Nike Tenis Downshifter 14 Hombre Blanco;Nike;Tenis;258300;399000;35.3;7;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-blanco-66281/p;3
-2026-12-01;163012;Fila Tenis Benhor Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-blanco-65712/p;3
-2026-12-01;163041;Fila Tenis Benhor Hombre Negro;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-negro-65713/p;3
-2026-12-01;164461;Adidas Tenis Response 2 Hombre Beige;Adidas;Tenis;271200;369000;26.5;9;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-beige-65360/p;3
-2026-12-01;164462;Adidas Guayos F50 Hyperfast Club Hombre Verde;Adidas;Guayos;239200;329000;27.3;9;https://www.tiendasbranchos.com/adidas-guayos-f50-hyperfast-club-hombre-verde-68126/p;3
-2026-12-01;163108;Treme Botas Ruker Hi Hombre Blanco;Treme;Botas;135200;189000;28.5;9;https://www.tiendasbranchos.com/treme-botas-ruker-hi-hombre-blanco-65940/p;3
-2026-12-01;153016;Adidas Tenis Runvista Hombre Negro;Adidas;Tenis;269000;329000;18.2;9;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-negro-65262/p;3
-2026-12-01;164379;Skechers Tenis Sport Hombre Azul;Skechers;Tenis;207200;289000;28.3;9;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-azul-68170/p;3
-2026-12-01;159351;Skechers Tenis Bobs Moda Flex Hombre Negro;Skechers;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-negro-66825/p;3
-2026-12-01;159022;Treme Tenis Firter Hombre Blanco;Treme;Tenis;79500;199000;60.1;9;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-blanco-62940/p;3
-2026-12-01;154226;Puma Tenis Tifosi Calcio Hombre Negro;Puma;Tenis;144500;339000;57.4;9;https://www.tiendasbranchos.com/puma-tenis-tifosi-calcio-hombre-negro-65565/p;3
-2026-12-01;147524;Nike Tenis G.t.hustle Academy Hombre Blanco;Nike;Tenis;234000;529000;55.8;5;https://www.tiendasbranchos.com/nike-tenis-g-t-hustle-academy-hombre-blanco-63540/p;4
-2026-12-01;156105;Nike Tenis Downshifter 14 Hombre Blanco;Nike;Tenis;258300;399000;35.3;8;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-blanco-66280/p;4
-2026-12-01;157040;Skechers Tenis Go Run Consistent 2.0 Hombre Azul;Skechers;Tenis;255200;349000;26.9;9;https://www.tiendasbranchos.com/skechers-tenis-go-run-consistent-2-0-hombre-azul-66398/p;4
-2026-12-01;160118;Fila Tenis Aerodux Hombre Negro;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-negro-63395/p;4
-2026-12-01;152585;Skechers Tenis Gorun Elevate2.0-fluid Hombre Blanco;Skechers;Tenis;212000;379000;44.1;9;https://www.tiendasbranchos.com/skechers-tenis-gorun-elevate2-0-fluid-hombre-blanco-65493/p;4
-2026-12-01;151736;Treme Guayos Restt Fg Hombre Plateado;Treme;Guayos;58050;149000;61.0;9;https://www.tiendasbranchos.com/treme-guayos-restt-fg-hombre-plateado-61512/p;4
-2026-12-01;151831;Treme Guayos Timme Fg Hombre Amarillo;Treme;Guayos;58050;149000;61.0;9;https://www.tiendasbranchos.com/treme-guayos-timme-fg-hombre-amarillo-61502/p;4
-2026-12-01;160119;Puma Tenis Park Lt Og Hombre Blanco;Puma;Tenis;263200;359000;26.7;9;https://www.tiendasbranchos.com/puma-tenis-park-lt-og-hombre-blanco-66754/p;4
-2026-12-01;153980;Puma Tenis Tifosi Calcio Hombre Blanco;Puma;Tenis;144500;339000;57.4;9;https://www.tiendasbranchos.com/puma-tenis-tifosi-calcio-hombre-blanco-65564/p;4
-2026-12-01;157231;Fila Tenis Speedrun Hombre Gris;Fila;Tenis;173400;319000;45.6;9;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-gris-62925/p;4
-2026-12-01;158142;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;328300;499000;34.2;7;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-66503/p;4
-2026-12-01;159021;Treme Tenis Gorter Hombre Blanco;Treme;Tenis;83400;179000;53.4;9;https://www.tiendasbranchos.com/treme-tenis-gorter-hombre-blanco-62937/p;4
-2026-12-01;158724;Treme Tenis Milyr Hombre Azul;Treme;Tenis;104300;189000;44.8;9;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-azul-62978/p;5
-2026-12-01;156918;Skechers Tenis Glide-step Vortex Avalin Hombre Blanco;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-glide-step-vortex-avalin-hombre-blanco-66403/p;5
-2026-12-01;157204;Fila Tenis Sulver Hombre Negro;Fila;Tenis;143400;269000;46.7;9;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-negro-62931/p;5
-2026-12-01;157560;Reebok Semibotas Press Hombre Blanco;Reebok;Botas;188300;299000;37.0;9;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-blanco-66627/p;5
-2026-12-01;151397;Skechers Tenis Ultra Flex 3.0 Sr Hombre Blanco;Skechers;Tenis;166000;299000;44.5;9;https://www.tiendasbranchos.com/skechers-tenis-ultra-flex-3-0-sr-hombre-blanco-65186/p;5
-2026-12-01;135112;Adidas Tenis Eclyptix 2000 Hombre Blanco;Adidas;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/adidas-tenis-eclyptix-2000-hombre-blanco-60945/p;5
-2026-12-01;160636;Fila Tenis Aerodux Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-blanco-63397/p;5
-2026-12-01;156901;Skechers Tenis Bobs Skillz -fully Vital Hombre Beige;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-fully-vital-hombre-beige-66386/p;5
-2026-12-01;157221;Fila Tenis Speedrun Hombre Negro;Fila;Tenis;173400;319000;45.6;9;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-negro-62923/p;5
-2026-12-01;156605;Fila Tenis Naster 2.0 Hombre Blanco;Fila;Tenis;174300;279000;37.5;9;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-blanco-62860/p;5
-2026-12-01;156623;Fila Tenis Naster 2.0 Hombre Blanco;Fila;Tenis;174300;279000;37.5;9;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-blanco-62861/p;5
-2026-12-01;158766;Treme Tenis Runper Hombre Blanco;Treme;Tenis;104300;189000;44.8;9;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-blanco-62967/p;5
-2026-12-01;156027;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;269100;329000;18.2;9;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-65205/p;6
-2026-12-01;159222;Skechers Tenis Bobs Moda Flex Hombre Beige;Skechers;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-beige-66826/p;6
-2026-12-01;160594;Adidas Tenis Runfalcon 6 Hombre Rojo;Adidas;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/adidas-tenis-runfalcon-6-hombre-rojo-65363/p;6
-2026-12-01;157607;Fila Tenis Classic Dag Hombre Blanco;Fila;Tenis;125400;239000;47.5;9;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-blanco-62887/p;6
-2026-12-01;150154;Reebok Tenis Road Strider Hombre Negro;Reebok;Tenis;191200;269000;28.9;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-negro-65125/p;6
-2026-12-01;136724;Adidas Tenis Run 70s 2.0 Hombre Blanco;Adidas;Tenis;213600;359000;40.5;9;https://www.tiendasbranchos.com/adidas-tenis-run-70s-2-0-hombre-blanco-61301/p;6
-2026-12-01;159757;Skechers Tenis Go Walk Max Cushioning Flex Hombre Blanco;Skechers;Tenis;263200;359000;26.7;9;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-flex-hombre-blanco-66834/p;6
-2026-12-01;157403;Fila Tenis Classic Dag Hombre Blanco;Fila;Tenis;125400;239000;47.5;9;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-blanco-62888/p;6
-2026-12-01;157538;Fila Tenis Speedrun Hombre Blanco;Fila;Tenis;173400;319000;45.6;9;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-blanco-62924/p;6
-2026-12-01;142059;Fila Sandalias Ino Hombre Azul;Fila;Sandalias;79200;119000;33.4;5;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-azul-60127/p;6
-2026-12-01;166509;Nike Tenis Nike Free 2025 Hombre Blanco;Nike;Tenis;290000;579000;49.9;10;https://www.tiendasbranchos.com/nike-tenis-nike-free-2025-hombre-blanco-68634/p;6
-2026-12-01;160392;Skechers Tenis Bobs Skillz Fully Vital Hombre Negro;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-fully-vital-hombre-negro-66897/p;6
-2026-12-01;160107;Fila Tenis Flowride Hombre Gris;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-gris-63401/p;7
-2026-12-01;160469;Skechers Tenis Bobs Skillz Hombre Blanco;Skechers;Tenis;279200;379000;26.3;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-hombre-blanco-66896/p;7
-2026-12-01;167057;Nike Tenis M Nike Metro T Hombre Blanco;Nike;Tenis;330000;599000;44.9;7;https://www.tiendasbranchos.com/nike-tenis-m-nike-metro-t-hombre-blanco-68625/p;7
-2026-12-01;165072;Nike Tenis Jordan Mvp 92_ Hombre Rojo;Nike;Tenis;490000;799000;38.7;4;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92_-hombre-rojo-68653/p;7
-2026-12-01;157013;Skechers Tenis Summits - Eckler Hombre Negro;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-summits-eckler-hombre-negro-66405/p;7
-2026-12-01;160191;Fila Tenis Aerodux Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-blanco-63396/p;7
-2026-12-01;156691;Fila Tenis Spederter Hombre Rojo;Fila;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/fila-tenis-spederter-hombre-rojo-62853/p;7
-2026-12-01;165255;Nike Tenis Air Zoom G.t. Hombre Negro;Nike;Tenis;330000;549000;39.9;7;https://www.tiendasbranchos.com/nike-tenis-air-zoom-g-t--hombre-negro-68635/p;7
-2026-12-01;156657;Fila Tenis Spederter Hombre Negro;Fila;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/fila-tenis-spederter-hombre-negro-62852/p;7
-2026-12-01;167352;Nike Teniguayo Zoom Vapor 16 Pro Hombre Fucsia;Nike;Teniguayos;390000;599000;34.9;7;https://www.tiendasbranchos.com/nike-teniguayo-zoom-vapor-16-pro-hombre-fucsia-68299/p;7
-2026-12-01;166563;Nike Teniguayophantom 6 High Acad Tf Hombre Blanco;Nike;Tenis;390000;579000;32.6;7;https://www.tiendasbranchos.com/nike-teniguayophantom-6-high-acad-tf-hombre-blanco-68273/p;7
-2026-12-01;160275;Fila Tenis Rapidpro Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-blanco-63405/p;7
-2026-12-01;160293;Fila Tenis Rapidpro Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-blanco-63404/p;8
-2026-12-01;166259;Nike Guayo Phantom 360 Df Acad Fg Hombre Morado;Nike;Guayos;390000;569000;31.5;4;https://www.tiendasbranchos.com/nike-guayo-phantom-360-df-acad-fg-hombre-morado-68274/p;8
-2026-12-01;126107;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57619/p;8
-2026-12-01;164839;Nike Teniguayo Zoom Vapor 16 Academy Hombre Verde;Nike;Teniguayos;350000;509000;31.2;6;https://www.tiendasbranchos.com/nike-teniguayo-zoom-vapor-16-academy-hombre-verde-68254/p;8
-2026-12-01;166695;Nike Guayo Phantom 6 Low Acad Fg/mg Hombre Azul;Nike;Guayos;360000;549000;34.4;7;https://www.tiendasbranchos.com/nike-guayo-phantom-6-low-acad-fg-mg-hombre-azul-68265/p;8
-2026-12-01;167133;Nike Tenis Nike Court Vis Hombre Blanco;Nike;Tenis;320000;459000;30.3;7;https://www.tiendasbranchos.com/nike-tenis-nike-court-vis-hombre-blanco-68643/p;8
-2026-12-01;156666;Fila Tenis Spederter Hombre Azul;Fila;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/fila-tenis-spederter-hombre-azul-62854/p;8
-2026-12-01;166526;Nike Teniguayo Maestro Academy Hombre Blanco;Nike;Teniguayos;350000;499000;29.9;10;https://www.tiendasbranchos.com/nike-teniguayo-maestro-academy-hombre-blanco-68290/p;8
-2026-12-01;165497;Nike Guayo Vapor 16 Academy Fg/mg Hombre Azul;Nike;Guayos;350000;499000;29.9;8;https://www.tiendasbranchos.com/nike-guayo-vapor-16-academy-fg-mg-hombre-azul-68249/p;8
-2026-12-01;164564;Nike Tenis Giannis Immortality 4 Hombre Gris;Nike;Tenis;390000;479000;18.6;4;https://www.tiendasbranchos.com/nike-tenis-giannis-immortality-4-hombre-gris-68250/p;8
-2026-12-01;156648;Fila Tenis Otnimer Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-otnimer-hombre-blanco-62840/p;8
-2026-12-01;166585;Treme Tenis Lucder Hombre Negro;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-negro-66003/p;8
-2026-12-01;165788;Reebok Tenis Mundo Hombre Blanco;Reebok;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-blanco-65840/p;9
-2026-12-01;167271;Treme Tenis Lucder Hombre Gris;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-gris-66005/p;9
-2026-12-01;166537;Reebok Teniguayos Strike Id Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-id-hombre-negro-65863/p;9
-2026-12-01;165856;Skechers Tenis Uno Lite 2 Hombre Negro;Skechers;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/skechers-tenis-uno-lite-2-hombre-negro-68412/p;9
-2026-12-01;167429;Reebok Botas Gx Court 75 Mid Hombre Gris;Reebok;Botas;249000;279000;10.8;7;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-gris-68610/p;9
-2026-12-01;167172;Treme Tenis Rulert Hombre Gris;Treme;Tenis;119000;139000;14.4;9;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-gris-66002/p;9
-2026-12-01;166875;Fila Tenis Runter Hombre Gris;Fila;Tenis;159000;179000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-gris-65603/p;9
-2026-12-01;166217;Treme Tenis Rulert Hombre Negro;Treme;Tenis;119000;139000;14.4;9;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-negro-66001/p;9
-2026-12-01;167187;Fila Tenis Breter Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-breter-hombre-negro-65573/p;9
-2026-12-01;165829;Reebok Tenis Mundo Hombre Gris;Reebok;Tenis;239000;269000;11.2;8;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-gris-65839/p;9
-2026-12-01;165663;Fila Tenis Court Yerter Hombre Negro;Fila;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/fila-tenis-court-yerter-hombre-negro-65626/p;9
-2026-12-01;165267;Fila Tenis Poler Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-blanco-65675/p;9
-2026-12-01;164745;Reebok Tenis Mundo Hombre Blanco;Reebok;Tenis;239000;269000;11.2;8;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-blanco-65837/p;10
-2026-12-01;167218;Adidas Tenis Streettalk Hombre Negro;Adidas;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-negro-65369/p;10
-2026-12-01;165335;Skechers Tenis Bobs Moda Flex - Soft Hombre Negro;Skechers;Tenis;249000;279000;10.8;6;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-soft-hombre-negro-68410/p;10
-2026-12-01;167237;Fila Tenis Peker Hombre Negro;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-negro-65684/p;10
-2026-12-01;167009;Skechers Tenis Nampa Hombre Negro;Skechers;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/skechers-tenis-nampa-hombre-negro-68414/p;10
-2026-12-01;166978;Reebok Botas Gx Court 75 Mid Hombre Negro;Reebok;Botas;249000;279000;10.8;7;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-negro-68615/p;10
-2026-12-01;167325;Reebok Teniguayos Touch Id Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;9;https://www.tiendasbranchos.com/reebok-teniguayos-touch-id-hombre-negro-65868/p;10
-2026-12-01;165568;Reebok Botas Gx Court 75 Mid Hombre Negro;Reebok;Botas;249000;279000;10.8;7;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-negro-68614/p;10
-2026-12-01;165364;Reebok Teniguayos Touch Tf Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;9;https://www.tiendasbranchos.com/reebok-teniguayos-touch-tf-hombre-negro-65870/p;10
-2026-12-01;164955;Reebok Teniguayos Strike Tf Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;9;https://www.tiendasbranchos.com/reebok-teniguayos-strike-tf-hombre-negro-65867/p;10
-2026-12-01;166396;Reebok Tenis Road Strider Hombre Negro;Reebok;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-negro-65853/p;10
-2026-12-01;159673;Skechers Tenis Bobs Arc Waves 2.0 Hombre Blanco;Skechers;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-arc-waves-2-0-hombre-blanco-66830/p;10
-2026-12-01;166045;Adidas Tenis Duramo Rc2 Hombre Negro;Adidas;Tenis;279000;309000;9.7;8;https://www.tiendasbranchos.com/adidas-tenis-duramo-rc2-hombre-negro-65341/p;11
-2026-12-01;166484;Skechers Tenis Performancemens Hombre Gris;Skechers;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-gris-68514/p;11
-2026-12-01;165811;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-65678/p;11
-2026-12-01;167155;Fila Tenis Court Yerter Hombre Blanco;Fila;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/fila-tenis-court-yerter-hombre-blanco-65625/p;11
-2026-12-01;166102;Reebok Tenis Nuevo Hombre Blanco;Reebok;Tenis;229000;259000;11.6;6;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-blanco-68621/p;11
-2026-12-01;167381;Adidas Tenis Technochaos 2000 Hombre Blanco;Adidas;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/adidas-tenis-technochaos-2000-hombre-blanco-65372/p;11
-2026-12-01;166263;Reebok Tenis Nuevo Hombre Negro;Reebok;Tenis;229000;259000;11.6;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-negro-68613/p;11
-2026-12-01;166783;Reebok Tenis Bb 1000 Unisex Negro;Reebok;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-negro-65825/p;11
-2026-12-01;165200;Nike Tenis Air Winflo 12 Hombre Negro;Nike;Tenis;569000;599000;5.0;8;https://www.tiendasbranchos.com/nike-tenis-air-winflo-12-hombre-negro-68045/p;11
-2026-12-01;166151;Adidas Tenis Technochaos 2000 Hombre Gris;Adidas;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/adidas-tenis-technochaos-2000-hombre-gris-65373/p;11
-2026-12-01;166703;Reebok Tenis Bb 1000 Unisex Blanco;Reebok;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-blanco-65826/p;11
-2026-12-01;167368;Fila Botas Tercer Hi Hombre Negro;Fila;Botas;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-negro-65666/p;11
-2026-12-01;165137;Skechers Tenis Bobs Moda Flex Hombre Gris;Skechers;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-gris-68409/p;12
-2026-12-01;166177;Reebok Tenis Bb 1000 Unisex Verde;Reebok;Tenis;259000;289000;10.4;8;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-verde-65824/p;12
-2026-12-01;165681;Nike Tenis Downshifter 14 Hombre Negro;Nike;Tenis;369000;399000;7.5;6;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-negro-68289/p;12
-2026-12-01;165899;Skechers Tenis Bobs Moda Flex Hombre Negro;Skechers;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-negro-68408/p;12
-2026-12-01;165102;Skechers Tenis Glide Step Noltek Hombre Negro;Skechers;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/skechers-tenis-glide-step-noltek-hombre-negro-68517/p;12
-2026-12-01;165223;Adidas Tenis Streettalk Hombre Blanco;Adidas;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-blanco-65368/p;12
-2026-12-01;167262;Skechers Tenis Performancemens Hombre Azul;Skechers;Tenis;399000;429000;7.0;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-azul-68512/p;12
-2026-12-01;164635;Skechers Tenis Sportmens Hombre Beige;Skechers;Tenis;289000;319000;9.4;9;https://www.tiendasbranchos.com/skechers-tenis-sportmens-hombre-beige-68518/p;12
-2026-12-01;164614;Reebok Tenis Nuevo Hombre Gris;Reebok;Tenis;229000;259000;11.6;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-gris-68617/p;12
-2026-12-01;167228;Fila Tenis Nextper Hombre Azul;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-nextper-hombre-azul-65618/p;12
-2026-12-01;166028;Reebok Tenis Nfx Trainer 2 Hombre Blanco;Reebok;Tenis;289000;319000;9.4;9;https://www.tiendasbranchos.com/reebok-tenis-nfx-trainer-2-hombre-blanco-65821/p;12
-2026-12-01;165515;Skechers Tenis Performancemens Hombre Verde;Skechers;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-verde-68515/p;12
-2026-12-01;164932;Reebok Tenis Fuel Flex Run Hombre Azul;Reebok;Tenis;349000;379000;7.9;7;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-azul-68140/p;13
-2026-12-01;166740;Reebok Tenis Fuel Flex Run Hombre Negro;Reebok;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-negro-68137/p;13
-2026-12-01;166244;Reebok Teniguayos Strike Tf Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-tf-hombre-negro-65866/p;13
-2026-12-01;166298;Nike Tenis Quest 7 Hombre Blanco;Nike;Tenis;409000;439000;6.8;8;https://www.tiendasbranchos.com/nike-tenis-quest-7-hombre-blanco-68048/p;13
-2026-12-01;164573;Fila Tenis Poler Hombre Azul;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-azul-65677/p;13
-2026-12-01;166001;Reebok Tenis Fuel Flex Run Hombre Gris;Reebok;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-gris-68138/p;13
-2026-12-01;164964;Adidas Tenis Response 2 Hombre Gris;Adidas;Tenis;339000;369000;8.1;9;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-gris-65359/p;13
-2026-12-01;167078;Skechers Tenis Gowalkmens Hombre Beige;Skechers;Tenis;319000;349000;8.6;9;https://www.tiendasbranchos.com/skechers-tenis-gowalkmens-hombre-beige-68511/p;13
-2026-12-01;165847;Reebok Tenis Gl1100 Unisex Gris;Reebok;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/reebok-tenis-gl1100-unisex-gris-65836/p;13
-2026-12-01;165875;Adidas Tenis Barreda Decode Hombre Beige;Adidas;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-beige-65336/p;13
-2026-12-01;165215;Nike Tenis Initiator Hombre Gris;Nike;Tenis;529000;559000;5.4;8;https://www.tiendasbranchos.com/nike-tenis-initiator-hombre-gris-68232/p;13
-2026-12-01;163080;Fila Tenis Kerper Tr Hombre Gris;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-gris-65694/p;13
-2026-12-01;163021;Fila Tenis Benhor Hombre Blanco;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-blanco-65711/p;14
-2026-12-01;163090;Fila Tenis Kerper Tr Hombre Negro;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-negro-65693/p;14
-2026-12-01;151813;Treme Guayos Just Fg Hombre Naranja;Treme;Guayos;58050;159000;63.5;9;https://www.tiendasbranchos.com/treme-guayos-just-fg-hombre-naranja-61520/p;14
-2026-12-01;164896;Reebok Tenis Nfx Trainer 2 Hombre Gris;Reebok;Tenis;289000;;0.0;9;https://www.tiendasbranchos.com/reebok-tenis-nfx-trainer-2-hombre-gris-65820/p;14
-2026-12-01;167212;Nike Teniguayozoom Vapor 16 Academy Vjr Tf Hombre Rosado;Nike;Tenis;350000;499000;29.9;5;https://www.tiendasbranchos.com/nike-teniguayozoom-vapor-16-academy-vjr-tf-hombre-rosado-68296/p;14
-2026-12-01;135109;Adidas Sandalias Adilette Lumia Hombre Beige;Adidas;Sandalias;134000;179000;25.1;5;https://www.tiendasbranchos.com/adidas-sandalias-adilette-lumia-hombre-beige-60941/p;14
-2026-12-01;166779;Nike Teniguayophantom 6 Low Acad Tf Hombre Negro;Nike;Tenis;390000;479000;18.6;4;https://www.tiendasbranchos.com/nike-teniguayophantom-6-low-acad-tf-hombre-negro-68276/p;14
-2026-12-01;167046;Treme Tenis Lucder Hombre Blanco;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-blanco-66004/p;14
-2026-12-01;165636;Reebok Teniguayos Strike Id Hombre Negro;Reebok;Teniguayos;199000;219000;9.1;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-id-hombre-negro-65862/p;14
-2026-12-01;166167;Fila Tenis Breter Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-breter-hombre-blanco-65574/p;14
-2026-12-01;164979;Fila Tenis Peker Hombre Gris;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-gris-65683/p;14
-2026-12-01;166413;Treme Tenis Revolt Hombre Negro;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-negro-65996/p;14
-2026-12-01;167124;Treme Tenis Revolt Hombre Blanco;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-blanco-65994/p;15
-2026-12-01;167087;Reebok Tenis Nuevo Hombre Gris;Reebok;Tenis;229000;259000;11.6;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-gris-68619/p;15
-2026-12-01;166572;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-67414/p;15
-2026-12-01;166051;Skechers Tenis Bobs Moda Flex - Soft Hombre Blanco;Skechers;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-soft-hombre-blanco-68411/p;15
-2026-12-01;166678;Fila Tenis Peker Hombre Beige;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-beige-65685/p;15
-2026-12-01;167037;Fila Tenis Softer Hombre Negro;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-negro-65619/p;15
-2026-12-01;166306;Fila Tenis Softer Hombre Gris;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-gris-65620/p;15
-2026-12-01;166985;Fila Tenis Softer Hombre Azul;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-azul-65621/p;15
-2026-12-01;165672;Skechers Tenis Performancemens Hombre Cafe;Skechers;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-cafe-68516/p;15
-2026-12-01;165440;Fila Tenis Onder Hombre Negro;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-onder-hombre-negro-65672/p;15
-2026-12-01;166185;Skechers Tenis Performancemens Hombre Negro;Skechers;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-negro-68513/p;15
-2026-12-01;164923;Adidas Tenis Lightshift 2.0 Hombre Gris;Adidas;Tenis;329000;359000;8.4;9;https://www.tiendasbranchos.com/adidas-tenis-lightshift-2-0-hombre-gris-65352/p;15
-2026-12-01;166108;Skechers Tenis Gowalkmens Hombre Azul;Skechers;Tenis;319000;349000;8.6;9;https://www.tiendasbranchos.com/skechers-tenis-gowalkmens-hombre-azul-68510/p;16
-2026-12-01;166731;Adidas Tenis Duramo Sl2 Hombre Morado;Adidas;Tenis;349000;379000;7.9;9;https://www.tiendasbranchos.com/adidas-tenis-duramo-sl2-hombre-morado-65343/p;16
-2026-12-01;159277;Skechers Tenis Max Cushioning Glide-step Hombre Blanco;Skechers;Tenis;399200;529000;24.5;8;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-blanco-66837/p;16
-2026-12-01;126098;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57618/p;16
-2026-12-01;160284;Fila Tenis Rapidpro Hombre Negro;Fila;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-negro-63406/p;16
-2026-12-01;126091;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57617/p;16
-2026-12-01;150163;Reebok Tenis Road Strider Hombre Azul;Reebok;Tenis;191200;269000;28.9;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-azul-65127/p;16
-2026-12-01;156742;Fila Tenis Camder Hombre Blanco;Fila;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-blanco-62843/p;16
-2026-12-01;156814;Fila Tenis Turling Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-turling-hombre-blanco-62849/p;16
-2026-12-01;147762;Adidas Tenis Streettalk Hombre Negro;Adidas;Tenis;299000;339000;11.8;9;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-negro-63459/p;16
-2026-12-01;156824;Fila Tenis Turling Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-turling-hombre-negro-62848/p;16
-2026-12-01;156400;Fila Tenis Otnimer Hombre Negro;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-otnimer-hombre-negro-62839/p;16
-2026-12-01;150165;Reebok Tenis Road Strider Hombre Blanco;Reebok;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-blanco-65126/p;17
-2026-12-01;153924;Puma Tenis Mostro Og Prime Hombre Rojo;Puma;Tenis;270000;459000;41.2;14;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-rojo-65544/p;17
-2026-12-01;29046;Fila Tenis Custom 2.0 Hombre Blanco;Fila;Tenis;175200;249000;29.6;9;https://www.tiendasbranchos.com/fila-tenis-custom-2-0-hombre-blanco-40374/p;17
-2026-12-01;76467;Fila Tenis Roverd Hombre Negro;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-roverd-hombre-negro-46640/p;17
-2026-12-01;77866;Fila Tenis Roverd Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-roverd-hombre-blanco-46641/p;17
-2026-12-01;29038;Fila Tenis Custom 2.0 Hombre Blanco;Fila;Tenis;175200;249000;29.6;9;https://www.tiendasbranchos.com/fila-tenis-custom-2-0-hombre-blanco-40372/p;17
-2026-12-01;167283;Nike Teniguayo Superfly 10 Academy Hombre Azul;Nike;Teniguayos;350000;559000;37.4;9;https://www.tiendasbranchos.com/nike-teniguayo-superfly-10-academy-hombre-azul-68253/p;17
-2026-12-01;165449;Adidas Tenis Runvista Hombre Blanco;Adidas;Tenis;269000;299000;10.0;9;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-blanco-65366/p;17
-2026-12-01;164375;Skechers Tenis Sport Hombre Negro;Skechers;Tenis;191200;269000;28.9;8;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-negro-68168/p;17
-2026-12-01;164443;Treme Tenis Revolt Hombre Negro;Treme;Tenis;119200;169000;29.5;8;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-negro-65995/p;17
-2026-12-01;160770;Skechers Tenis League - Consulate Hombre Blanco;Skechers;Tenis;215200;299000;28.0;8;https://www.tiendasbranchos.com/skechers-tenis-league-consulate-hombre-blanco-66907/p;17
-2026-12-01;163130;Treme Botas Ruker Hi Hombre Negro;Treme;Botas;135200;189000;28.5;8;https://www.tiendasbranchos.com/treme-botas-ruker-hi-hombre-negro-65941/p;17
-2026-12-01;158682;Reebok Semibotas Press Hombre Blanco;Reebok;Botas;188300;299000;37.0;8;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-blanco-66630/p;19
-2026-12-01;157379;Fila Tenis Classic Dag Hombre Negro;Fila;Tenis;125400;239000;47.5;8;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-negro-62886/p;19
-2026-12-01;157709;Treme Tenis 8 Air Hombre Blanco;Treme;Tenis;84500;199000;57.5;8;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-blanco-63456/p;19
-2026-12-01;160251;Fila Botas Trailstorm Hombre Verde;Fila;Botas;239200;329000;27.3;8;https://www.tiendasbranchos.com/fila-botas-trailstorm-hombre-verde-63394/p;19
-2026-12-01;152068;Fila Guayos Ria Fg Hombre Blanco;Fila;Guayos;104300;199000;47.6;8;https://www.tiendasbranchos.com/fila-guayos-ria-fg-hombre-blanco-61271/p;19
-2026-12-01;158715;Treme Tenis Milyr Hombre Gris;Treme;Tenis;104300;189000;44.8;8;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-gris-62977/p;19
-2026-12-01;157023;Skechers Tenis Run Consistent 2.0 Hombre Blanco;Skechers;Tenis;231200;319000;27.5;8;https://www.tiendasbranchos.com/skechers-tenis-run-consistent-2-0-hombre-blanco-66396/p;19
-2026-12-01;152086;Fila Guayos Tigum Fg Hombre Vinotinto;Fila;Guayos;90300;169000;46.6;8;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-vinotinto-61280/p;19
-2026-12-01;156892;Skechers Tenis Go Run Consistent 2.0 Hombre Blanco;Skechers;Tenis;255200;349000;26.9;8;https://www.tiendasbranchos.com/skechers-tenis-go-run-consistent-2-0-hombre-blanco-66399/p;19
-2026-12-01;153418;Adidas Tenis Groundpulse Hombre Blanco;Adidas;Tenis;267000;359000;25.6;8;https://www.tiendasbranchos.com/adidas-tenis-groundpulse-hombre-blanco-65201/p;19
-2026-12-01;157113;Skechers Tenis Max Cushioning Endeavour Hombre Negro;Skechers;Tenis;319200;459000;30.5;8;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-endeavour-hombre-negro-66391/p;19
-2026-12-01;156070;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;269100;329000;18.2;8;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-65204/p;19
-2026-12-01;160452;Skechers Tenis Bobs Flex - Glacial Edge Hombre Negro;Skechers;Tenis;239200;329000;27.3;8;https://www.tiendasbranchos.com/skechers-tenis-bobs-flex-glacial-edge-hombre-negro-66891/p;20
-2026-12-01;159293;Skechers Tenis Bobs Arc Waves 2.0 Hombre Beige;Skechers;Tenis;239200;329000;27.3;8;https://www.tiendasbranchos.com/skechers-tenis-bobs-arc-waves-2-0-hombre-beige-66828/p;20
-2026-12-01;160209;Fila Tenis Neoflex Hombre Gris;Fila;Tenis;191200;269000;28.9;8;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-gris-63410/p;20
-2026-12-01;160200;Fila Tenis Neoflex Hombre Negro;Fila;Tenis;191200;269000;28.9;8;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-negro-63411/p;20
-2026-12-01;126082;Fila Tenis Burter Hombre Negro;Fila;Tenis;183200;259000;29.3;8;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-negro-57616/p;20
-2026-12-01;164762;Adidas Guayos Predator Club Ft Fg Hombre Negro;Adidas;Guayos;299000;329000;9.1;8;https://www.tiendasbranchos.com/adidas-guayos-predator-club-ft-fg-hombre-negro-68128/p;20
-2026-12-01;166892;Adidas Tenis Barreda Decode Hombre Verde;Adidas;Tenis;349000;379000;7.9;8;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-verde-65335/p;20
-2026-12-01;165620;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;8;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-65680/p;20
-2026-12-01;166366;Fila Tenis Bonker Hombre Blanco;Fila;Tenis;249000;279000;10.8;8;https://www.tiendasbranchos.com/fila-tenis-bonker-hombre-blanco-65681/p;20
-2026-12-01;163071;Fila Tenis Kerper Tr Hombre Gris;Fila;Tenis;199200;279000;28.6;8;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-gris-65692/p;20
-2026-12-01;167309;Fila Tenis Nextper Hombre Blanco;Fila;Tenis;199000;219000;9.1;8;https://www.tiendasbranchos.com/fila-tenis-nextper-hombre-blanco-65617/p;20
-2026-12-01;165581;Fila Tenis Bonker Hombre Negro;Fila;Tenis;249000;279000;10.8;8;https://www.tiendasbranchos.com/fila-tenis-bonker-hombre-negro-65682/p;20
-2026-12-01;158795;Skechers Tenis Bobs B Flex Hombre Azul;Skechers;Tenis;239200;329000;27.3;8;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-hombre-azul-66824/p;21
-2026-12-01;162147;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;7;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67260/p;21
-2026-12-01;162130;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;7;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67257/p;21
-2026-12-01;156200;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;422100;499000;15.4;7;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-66270/p;21
-2026-12-01;167140;Nike Guayo Phantom 360 Acad Hombre Blanco;Nike;Guayos;360000;549000;34.4;7;https://www.tiendasbranchos.com/nike-guayo-phantom-360-acad-hombre-blanco-68628/p;21
-2026-12-01;167246;Nike Tenis Quest 7 Hombre Negro;Nike;Tenis;409000;439000;6.8;7;https://www.tiendasbranchos.com/nike-tenis-quest-7-hombre-negro-68023/p;21
-2026-12-01;166519;Nike Tenis Initiator Hombre Blanco;Nike;Tenis;529000;559000;5.4;7;https://www.tiendasbranchos.com/nike-tenis-initiator-hombre-blanco-68233/p;21
-2026-12-01;161897;Nike Tenis C1ty Prm Ama Hombre Cafe;Nike;Tenis;275400;659000;58.2;6;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-ama-hombre-cafe-67341/p;21
-2026-12-01;161701;Nike Tenis Court Shot Hombre Cafe;Nike;Tenis;234000;449000;47.9;6;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-cafe-67331/p;21
-2026-12-01;158463;Nike Air Max Invigor Hombre Blanco;Nike;Tenis;275400;489000;43.7;6;https://www.tiendasbranchos.com/nike-air-max-invigor-hombre-blanco-66446/p;21
-2026-12-01;165837;Nike Tenis Nike Gato Mm Hombre Vinotinto;Nike;Tenis;350000;629000;44.4;6;https://www.tiendasbranchos.com/nike-tenis-nike-gato-mm-hombre-vinotinto-68292/p;21
-2026-12-01;167361;Nike Tenis Lebron Witness Ix Hombre Amarillo;Nike;Tenis;360000;569000;36.7;6;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-ix-hombre-amarillo-68282/p;21
-2026-12-01;164904;Nike Tenis The Nike Premi Hombre Blanco;Nike;Tenis;320000;499000;35.9;6;https://www.tiendasbranchos.com/nike-tenis-the-nike-premi-hombre-blanco-68665/p;22
-2026-12-01;164823;Nike Tenis Field General S T Hombre Verde;Nike;Tenis;380000;599000;36.6;6;https://www.tiendasbranchos.com/nike-tenis-field-general-s-t-hombre-verde-68262/p;22
-2026-12-01;147124;Nike Tenis Precision Vii Hombre Blanco;Nike;Tenis;246350;399000;38.3;6;https://www.tiendasbranchos.com/nike-tenis-precision-vii-hombre-blanco-63513/p;22
-2026-12-01;154872;Nike Teniguayos Superfly 10 Club Hombre Rosado;Nike;Teniguayos;156000;399000;60.9;5;https://www.tiendasbranchos.com/nike-teniguayos-superfly-10-club-hombre-rosado-66018/p;22
-2026-12-01;156440;Puma Sandalias Leadcat 2.0 Hombre Rosado;Puma;Sandalias;104300;169000;38.3;5;https://www.tiendasbranchos.com/puma-sandalias-leadcat-2-0-hombre-rosado-66250/p;22
-2026-12-01;164695;Nike Tenis Shox Nz Hombre Azul;Nike;Tenis;490000;779000;37.1;5;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-azul-68231/p;22
-2026-12-01;166270;Nike Tenis Lebron Witness Hombre Gris;Nike;Tenis;390000;599000;34.9;10;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-hombre-gris-68623/p;22
-2026-12-01;166925;Nike Tenis Killshot 2 Ltr Hombre Blanco;Nike;Tenis;360000;519000;30.6;5;https://www.tiendasbranchos.com/nike-tenis-killshot-2-ltr-hombre-blanco-68658/p;22
-2026-12-01;145721;Reebok Bb 1000 Hombre Blanco;Reebok;Tenis;199200;279000;28.6;9;https://www.tiendasbranchos.com/reebok-bb-1000-hombre-blanco-63340/p;22
-2026-12-01;154570;Nike Teniguayos Vapor 16 Club Ic Hombre Rojo;Nike;Teniguayos;162400;399000;59.3;8;https://www.tiendasbranchos.com/nike-teniguayos-vapor-16-club-ic-hombre-rojo-66014/p;22
-2026-12-01;157999;Nike Killshot 2 Leather Hombre Beige;Nike;Tenis;231000;579000;60.1;8;https://www.tiendasbranchos.com/nike-killshot-2-leather-hombre-beige-66443/p;22
-2026-12-01;166315;Nike Tenis Nike Precision Hombre Blanco;Nike;Tenis;330000;459000;28.1;8;https://www.tiendasbranchos.com/nike-tenis-nike-precision-hombre-blanco-68637/p;22
-2026-12-01;142120;Fila Sandalias Monra Hombre Beige;Fila;Sandalias;79200;119000;33.4;4;https://www.tiendasbranchos.com/fila-sandalias-monra-hombre-beige-60129/p;23
-2026-12-01;91243;Puma Sandalia Leadcat 2.0 Hombre Blanco;Puma;Sandalias;119200;169000;29.5;4;https://www.tiendasbranchos.com/puma-sandalia-leadcat-2-0-hombre-blanco-52821/p;23
-2026-12-01;142110;Fila Sandalias Ino Hombre Blanco;Fila;Sandalias;79200;119000;33.4;4;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-blanco-60128/p;23
-2026-12-01;142115;Fila Sandalias Monra Hombre Azul;Fila;Sandalias;79200;119000;33.4;4;https://www.tiendasbranchos.com/fila-sandalias-monra-hombre-azul-60131/p;23
-2026-12-01;164530;Nike Tenis Phantom 6 Low Hombre Blanco;Nike;Tenis;290000;559000;48.1;8;https://www.tiendasbranchos.com/nike-tenis-phantom-6-low-hombre-blanco-68649/p;23
-2026-12-01;164568;Nike Guayo Superfly 10 Academy Fg Hombre Verde;Nike;Guayos;350000;559000;37.4;4;https://www.tiendasbranchos.com/nike-guayo-superfly-10-academy-fg-hombre-verde-68248/p;23
-2026-12-01;166073;Nike Tenis G.t. Jump Acad Hombre Morado;Nike;Tenis;350000;529000;33.8;8;https://www.tiendasbranchos.com/nike-tenis-g-t--jump-acad-hombre-morado-68627/p;23
-2026-12-01;166504;Nike Guayo Tiempo Maestro Academy Hombre Blanco;Nike;Guayos;350000;499000;29.9;4;https://www.tiendasbranchos.com/nike-guayo-tiempo-maestro-academy-hombre-blanco-68288/p;23
-2026-12-01;165714;Nike Tenis V5 Rnr Hombre Negro;Nike;Tenis;459000;489000;6.1;4;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-hombre-negro-68266/p;23
-2026-12-01;165961;Nike Tenis Phantom 6 Low Hombre Verde;Nike;Tenis;390000;479000;18.6;8;https://www.tiendasbranchos.com/nike-tenis-phantom-6-low-hombre-verde-68632/p;23
-2026-12-01;164350;Fila Botas Tercer Hi Hombre Blanco;Fila;Botas;191200;269000;28.9;7;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-blanco-65668/p;23
-2026-12-01;151858;Fila Teniguayos Ria In Hombre Negro;Fila;Teniguayos;104300;199000;47.6;7;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-negro-61446/p;23
-2026-12-01;151939;Fila Teniguayos Ria In Hombre Azul;Fila;Teniguayos;104300;199000;47.6;7;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-azul-61447/p;24
-2026-12-01;161355;Puma Botas Rebound Slam Mid Hombre Negro;Puma;Botas;247200;339000;27.1;7;https://www.tiendasbranchos.com/puma-botas-rebound-slam-mid-hombre-negro-67177/p;24
-2026-12-01;161159;Puma Tenis Skyrocket Lite 2 Hombre Blanco;Puma;Tenis;215200;299000;28.0;7;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-blanco-67191/p;24
-2026-12-01;151619;Treme Teniguayos Restt In Hombre Plateado;Treme;Teniguayos;58050;149000;61.0;7;https://www.tiendasbranchos.com/treme-teniguayos-restt-in-hombre-plateado-61515/p;24
-2026-12-01;161325;Puma Botas Rebound Slam Mid Hombre Blanco;Puma;Botas;247200;339000;27.1;7;https://www.tiendasbranchos.com/puma-botas-rebound-slam-mid-hombre-blanco-67178/p;24
-2026-12-01;166641;Adidas Tenis Terrex Tracefinder 2 Hombre Gris;Adidas;Tenis;339000;369000;8.1;7;https://www.tiendasbranchos.com/adidas-tenis-terrex-tracefinder-2-hombre-gris-65378/p;24
-2026-12-01;151966;Treme Teniguayos Just Tf Hombre Naranja;Treme;Teniguayos;58050;159000;63.5;7;https://www.tiendasbranchos.com/treme-teniguayos-just-tf-hombre-naranja-61517/p;24
-2026-12-01;161186;Puma Tenis Pounce Lite 2 Hombre Blanco;Puma;Tenis;239200;329000;27.3;7;https://www.tiendasbranchos.com/puma-tenis-pounce-lite-2-hombre-blanco-67189/p;24
-2026-12-01;159664;Skechers Tenis Max Cushioning Endeavour Hombre Gris;Skechers;Tenis;319200;459000;30.5;7;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-endeavour-hombre-gris-66392/p;24
-2026-12-01;151610;Treme Guayos Restt Fg Hombre Blanco;Treme;Guayos;58050;149000;61.0;7;https://www.tiendasbranchos.com/treme-guayos-restt-fg-hombre-blanco-61513/p;24
-2026-12-01;151786;Treme Guayos Timme Fg Hombre Negro;Treme;Guayos;58050;149000;61.0;7;https://www.tiendasbranchos.com/treme-guayos-timme-fg-hombre-negro-61503/p;24
-2026-12-01;154200;Skechers Tenis Skx 92 Hombre Blanco;Skechers;Tenis;173400;319000;45.6;7;https://www.tiendasbranchos.com/skechers-tenis-skx-92-hombre-blanco-66195/p;24
-2026-12-01;154183;Skechers Tenis X 92 Hombre Azul;Skechers;Tenis;173400;319000;45.6;7;https://www.tiendasbranchos.com/skechers-tenis-x-92-hombre-azul-66193/p;25
-2026-12-01;136647;Adidas Tenis Eclyptix 2000 Hombre Negro;Adidas;Tenis;239200;329000;27.3;7;https://www.tiendasbranchos.com/adidas-tenis-eclyptix-2000-hombre-negro-61300/p;25
-2026-12-01;159567;Reebok Tenis Energen Tech Plus 3 Unisex Negro;Reebok;Tenis;239200;329000;27.3;7;https://www.tiendasbranchos.com/reebok-tenis-energen-tech-plus-3-unisex-negro-65810/p;25
-2026-12-01;152628;Skechers Tenis Max Cushioning Endeavour Hombre Blanco;Skechers;Tenis;212000;369000;42.5;7;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-endeavour-hombre-blanco-65492/p;25
-2026-12-01;154905;Adidas Tenis Treadmove Hombre Gris;Adidas;Tenis;218700;329000;33.5;7;https://www.tiendasbranchos.com/adidas-tenis-treadmove-hombre-gris-65293/p;25
-2026-12-01;157273;Fila Tenis Roll Hombre Blanco;Fila;Tenis;155400;289000;46.2;7;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-blanco-62876/p;25
-2026-12-01;152044;Fila Guayos Ria Fg Hombre Negro;Fila;Guayos;104300;199000;47.6;7;https://www.tiendasbranchos.com/fila-guayos-ria-fg-hombre-negro-61272/p;25
-2026-12-01;157309;Fila Tenis Fasher Hombre Negro;Fila;Tenis;131400;249000;47.2;7;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-negro-62880/p;25
-2026-12-01;137854;Fila Guayos Futurestrider Hombre Multicolor;Fila;Guayos;131000;269000;51.3;7;https://www.tiendasbranchos.com/fila-guayos-futurestrider-hombre-multicolor-58829/p;25
-2026-12-01;137756;Fila Guayos Futurestrider Hombre Multicolor;Fila;Guayos;131000;269000;51.3;7;https://www.tiendasbranchos.com/fila-guayos-futurestrider-hombre-multicolor-58830/p;25
-2026-12-01;157547;Skechers Tenis Viper Court Rally Hombre Blanco;Skechers;Tenis;303200;409000;25.9;7;https://www.tiendasbranchos.com/skechers-tenis-viper-court-rally-hombre-blanco-66410/p;25
-2026-12-01;156495;Puma Tenis Pounce Lite Hombre Negro;Puma;Tenis;251300;389000;35.4;7;https://www.tiendasbranchos.com/puma-tenis-pounce-lite-hombre-negro-66246/p;25
-2026-12-01;156701;Fila Tenis Camder Hombre Verde;Fila;Tenis;259000;289000;10.4;7;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-verde-62841/p;26
-2026-12-01;135496;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;299000;329000;9.1;7;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-60938/p;26
-2026-12-01;164493;Adidas Tenis Terrex Agravic 4 Hombre Blanco;Adidas;Tenis;599000;629000;4.8;7;https://www.tiendasbranchos.com/adidas-tenis-terrex-agravic-4-hombre-blanco-65374/p;26
-2026-12-01;164830;Reebok Tenis Gl1100 Unisex Negro;Reebok;Tenis;349000;379000;7.9;7;https://www.tiendasbranchos.com/reebok-tenis-gl1100-unisex-negro-65835/p;26
-2026-12-01;163252;Adidas Tenis Adizero Sl2 Hombre Negro;Adidas;Tenis;479200;629000;23.8;7;https://www.tiendasbranchos.com/adidas-tenis-adizero-sl2-hombre-negro-65333/p;26
-2026-12-01;152125;Fila Guayos Drad Fg Hombre Azul;Fila;Guayos;104300;209000;50.1;7;https://www.tiendasbranchos.com/fila-guayos-drad-fg-hombre-azul-61267/p;26
-2026-12-01;156751;Fila Tenis Camder Hombre Gris;Fila;Tenis;259000;289000;10.4;7;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-gris-62842/p;26
-2026-12-01;161572;Nike Teniguayo Total 90 Hombre Dorado;Nike;Teniguayos;232050;659000;64.8;6;https://www.tiendasbranchos.com/nike-teniguayo-total-90-hombre-dorado-67351/p;26
-2026-12-01;154375;Nike Teniguayos Vapor 16 Academy Hombre Rosado;Nike;Teniguayos;210000;509000;58.7;6;https://www.tiendasbranchos.com/nike-teniguayos-vapor-16-academy-hombre-rosado-66034/p;26
-2026-12-01;158158;Nike Tenis Promina Hombre Beige;Nike;Tenis;192000;399000;51.9;6;https://www.tiendasbranchos.com/nike-tenis-promina-hombre-beige-66512/p;26
-2026-12-01;157928;Nike Tenis Killshot 2 Leather Hombre Negro;Nike;Tenis;420000;579000;27.5;6;https://www.tiendasbranchos.com/nike-tenis-killshot-2-leather-hombre-negro-66441/p;26
-2026-12-01;154558;Nike Guayos Phantom Gx Ii Academy Hombre Rosado;Nike;Guayos;232000;369000;37.1;3;https://www.tiendasbranchos.com/nike-guayos-phantom-gx-ii-academy-hombre-rosado-66077/p;26
-2026-12-01;159006;Nike Tenis Zoom Pegasus 42 Hombre Verde;Nike;Tenis;374500;799000;53.1;6;https://www.tiendasbranchos.com/nike-tenis-zoom-pegasus-42-hombre-verde-66574/p;27
-2026-12-01;154433;Nike Tenis Run Defy Hombre Blanco;Nike;Tenis;204160;359000;43.1;6;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-blanco-66090/p;27
-2026-12-01;155591;Fila Tenis Baster Hombre Blanco;Fila;Tenis;135320;219000;38.2;6;https://www.tiendasbranchos.com/fila-tenis-baster-hombre-blanco-62912/p;27
-2026-12-01;158118;Nike Tenis Air Winflo 12 Hombre Blanco;Nike;Tenis;341400;599000;43.0;6;https://www.tiendasbranchos.com/nike-tenis-air-winflo-12-hombre-blanco-66561/p;27
-2026-12-01;161342;Puma Tenis Softride Escalade Reflect-x Hombre Negro;Puma;Tenis;295200;399000;26.0;6;https://www.tiendasbranchos.com/puma-tenis-softride-escalade-reflect-x-hombre-negro-67181/p;27
-2026-12-01;167339;Nike Tenis Nike Court Her Hombre Blanco;Nike;Tenis;290000;399000;27.3;3;https://www.tiendasbranchos.com/nike-tenis-nike-court-her-hombre-blanco-68690/p;27
-2026-12-01;158249;Nike Tenis Air Max Alpha 6 Hombre Blanco;Nike;Tenis;270000;529000;49.0;5;https://www.tiendasbranchos.com/nike-tenis-air-max-alpha-6-hombre-blanco-66509/p;27
-2026-12-01;154706;Nike Botas Precision 8 Mid Hombre Negro;Nike;Botas;300300;459000;34.6;5;https://www.tiendasbranchos.com/nike-botas-precision-8-mid-hombre-negro-66093/p;27
-2026-12-01;158022;Nike Killshot 2 Leather Hombre Beige;Nike;Tenis;210000;579000;63.7;5;https://www.tiendasbranchos.com/nike-killshot-2-leather-hombre-beige-66445/p;27
-2026-12-01;149281;Nike Tenis City Response Hombre Blanco;Nike;Tenis;239500;509000;52.9;5;https://www.tiendasbranchos.com/nike-tenis-city-response-hombre-blanco-63633/p;27
-2026-12-01;157446;Fila Tenis Sulver Hombre Gris;Fila;Tenis;143400;269000;46.7;5;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-gris-62929/p;27
-2026-12-01;165420;Nike Tenis Lebron Witness Ix Hombre Naranja;Nike;Tenis;360000;569000;36.7;5;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-ix-hombre-naranja-68283/p;27
-2026-12-01;164849;Nike Tenis Field General S T Hombre Beige;Nike;Tenis;380000;599000;36.6;5;https://www.tiendasbranchos.com/nike-tenis-field-general-s-t-hombre-beige-68260/p;28
-2026-12-01;165428;Nike Guayo Phantom 6 High Pro Fg Hombre Azul;Nike;Guayos;490000;729000;32.8;5;https://www.tiendasbranchos.com/nike-guayo-phantom-6-high-pro-fg-hombre-azul-68275/p;28
-2026-12-01;164739;Nike Tenis Gato Mop1 Hombre Azul;Nike;Tenis;290000;399000;27.3;5;https://www.tiendasbranchos.com/nike-tenis-gato-mop1-hombre-azul-68301/p;28
-2026-12-01;166938;Nike Tenis Shox Ride 2 Prm Mop1 Hombre Blanco;Nike;Tenis;699000;969000;27.9;5;https://www.tiendasbranchos.com/nike-tenis-shox-ride-2-prm-mop1-hombre-blanco-68300/p;28
-2026-12-01;166758;Nike Tenis Nike Court Her Hombre Blanco;Nike;Tenis;290000;399000;27.3;5;https://www.tiendasbranchos.com/nike-tenis-nike-court-her-hombre-blanco-68633/p;28
-2026-12-01;162671;Nike Tenis Tructur 26 Hombre Blanco;Nike;Tenis;288000;789000;63.5;7;https://www.tiendasbranchos.com/nike-tenis-tructur-26-hombre-blanco-68071/p;28
-2026-12-01;158342;Nike Tenis Court Shot Hombre Negro;Nike;Tenis;234000;449000;47.9;7;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-negro-66510/p;28
-2026-12-01;154523;Nike Guayos Superfly 10 Club Fg/mg Hombre Rosado;Nike;Guayos;156000;399000;60.9;7;https://www.tiendasbranchos.com/nike-guayos-superfly-10-club-fg-mg-hombre-rosado-66037/p;28
-2026-12-01;145630;Reebok Bb 1000 Hombre Negro;Reebok;Tenis;199200;279000;28.6;7;https://www.tiendasbranchos.com/reebok-bb-1000-hombre-negro-63339/p;28
-2026-12-01;106998;Skechers Tenis Go Walk Flex-remark Hombre Blanco;Skechers;Tenis;160000;299000;46.5;7;https://www.tiendasbranchos.com/skechers-tenis-go-walk-flex-remark-hombre-blanco-55462/p;28
-2026-12-01;161036;Reebok Tenis Flip Charge Hombre Azul;Reebok;Tenis;183200;259000;29.3;6;https://www.tiendasbranchos.com/reebok-tenis-flip-charge-hombre-azul-65816/p;28
-2026-12-01;162184;Puma Tenis Basket Classic Xxi Hombre Blanco;Puma;Tenis;144500;319000;54.7;6;https://www.tiendasbranchos.com/puma-tenis-basket-classic-xxi-hombre-blanco-67286/p;28
-2026-12-01;163602;Fila Tenis Runter Hombre Azul;Fila;Tenis;119200;169000;29.5;6;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-azul-65604/p;29
-2026-12-01;160847;Adidas Guayos Predator Club Fg/mg Unisex Blanco;Adidas;Guayos;239200;329000;27.3;6;https://www.tiendasbranchos.com/adidas-guayos-predator-club-fg-mg-unisex-blanco-67231/p;29
-2026-12-01;160872;Adidas Tenis Adizero Sl2 M Hombre Negro;Adidas;Tenis;479200;629000;23.8;6;https://www.tiendasbranchos.com/adidas-tenis-adizero-sl2-m-hombre-negro-65332/p;29
-2026-12-01;160720;Skechers Tenis Go Walk Max - Maddoxx Hombre Negro;Skechers;Tenis;231200;319000;27.5;6;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-maddoxx-hombre-negro-66899/p;29
-2026-12-01;161160;Puma Tenis Skyrocket Lite 2 Hombre Azul;Puma;Tenis;215200;299000;28.0;6;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-azul-67186/p;29
-2026-12-01;151904;Fila Teniguayos Tigum In Hombre Blanco;Fila;Teniguayos;90300;169000;46.6;6;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-blanco-61448/p;29
-2026-12-01;166749;Nike Tenis Nike Reax 8 Ns Hombre Blanco;Nike;Tenis;360000;529000;31.9;6;https://www.tiendasbranchos.com/nike-tenis-nike-reax-8-ns-hombre-blanco-68624/p;29
-2026-12-01;161127;Adidas Tenis Duramo Speed 2 Hombre Azul;Adidas;Tenis;359200;479000;25.0;6;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-hombre-azul-65345/p;29
-2026-12-01;160001;Puma Tenis Shuffle Downtown Hombre Blanco;Puma;Tenis;231200;319000;27.5;6;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-hombre-blanco-66752/p;29
-2026-12-01;161053;Reebok Tenis Zig Futaura Hombre Azul;Reebok;Tenis;263200;359000;26.7;6;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-azul-65880/p;29
-2026-12-01;166332;Skechers Tenis Uno Lite 2 Hombre Azul;Skechers;Tenis;229000;259000;11.6;6;https://www.tiendasbranchos.com/skechers-tenis-uno-lite-2-hombre-azul-68413/p;29
-2026-12-01;131841;Treme Guayos Clarkfut Hombre Negro;Treme;Guayos;65000;149000;56.4;6;https://www.tiendasbranchos.com/treme-guayos-clarkfut-hombre-negro-57268/p;29
-2026-12-01;157550;Reebok Semibotas Press Hombre Rojo;Reebok;Botas;188300;299000;37.0;6;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-rojo-66628/p;30
-2026-12-01;158963;Treme Tenis Firter Hombre Gris;Treme;Tenis;79500;199000;60.1;6;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-gris-62939/p;30
-2026-12-01;157326;Fila Tenis Fasher Hombre Blanco;Fila;Tenis;131400;249000;47.2;6;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-blanco-62882/p;30
-2026-12-01;157343;Fila Tenis Fasher Hombre Blanco;Fila;Tenis;131400;249000;47.2;6;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-blanco-62881/p;30
-2026-12-01;158749;Treme Tenis Gorter Hombre Blanco;Treme;Tenis;83400;179000;53.4;6;https://www.tiendasbranchos.com/treme-tenis-gorter-hombre-blanco-62935/p;30
-2026-12-01;152017;Fila Guayos Ria Fg Hombre Azul;Fila;Guayos;104300;199000;47.6;6;https://www.tiendasbranchos.com/fila-guayos-ria-fg-hombre-azul-61273/p;30
-2026-12-01;157477;Adidas Tenis Response 2 Hombre Gris;Adidas;Tenis;319200;429000;25.6;6;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-gris-65245/p;30
-2026-12-01;157505;Treme Tenis Gorter Hombre Beige;Treme;Tenis;83400;179000;53.4;6;https://www.tiendasbranchos.com/treme-tenis-gorter-hombre-beige-62936/p;30
-2026-12-01;152035;Fila Guayos Drad Fg Hombre Gris;Fila;Guayos;104300;209000;50.1;6;https://www.tiendasbranchos.com/fila-guayos-drad-fg-hombre-gris-61265/p;30
-2026-12-01;137785;Fila Guayos Hyperfast Fg Hombre Negro;Fila;Guayos;101000;209000;51.7;6;https://www.tiendasbranchos.com/fila-guayos-hyperfast-fg-hombre-negro-58863/p;30
-2026-12-01;157255;Fila Tenis Roll Hombre Gris;Fila;Tenis;155400;289000;46.2;6;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-gris-62874/p;30
-2026-12-01;142375;Puma Tenis Shuffle Downtown Og Hombre Blanco;Puma;Tenis;239250;349000;31.4;6;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-og-hombre-blanco-62376/p;30
-2026-12-01;158775;Treme Tenis Runper Hombre Gris;Treme;Tenis;104300;189000;44.8;6;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-gris-62969/p;31
-2026-12-01;144749;Adidas Tenis Barreda Decode Hombre Blanco;Adidas;Tenis;271200;369000;26.5;6;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-blanco-63015/p;31
-2026-12-01;158804;Skechers Tenis Bobs B Flex Hombre Negro;Skechers;Tenis;239200;329000;27.3;6;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-hombre-negro-66823/p;31
-2026-12-01;126465;Adidas Tenis Run 70s 2.0 Hombre Negro;Adidas;Tenis;212000;359000;40.9;6;https://www.tiendasbranchos.com/adidas-tenis-run-70s-2-0-hombre-negro-59356/p;31
-2026-12-01;156961;Skechers Tenis Ridge Oak Hombre Negro;Skechers;Tenis;231200;319000;27.5;6;https://www.tiendasbranchos.com/skechers-tenis-ridge-oak-hombre-negro-66406/p;31
-2026-12-01;165243;Nike Tenis V2k Run Hombre Negro;Nike;Tenis;550000;849000;35.2;2;https://www.tiendasbranchos.com/nike-tenis-v2k-run-hombre-negro-68096/p;31
-2026-12-01;164770;Nike Teniguayos Structure Plus Hombre Verde;Nike;Teniguayos;390000;479000;18.6;4;https://www.tiendasbranchos.com/nike-teniguayos-structure-plus-hombre-verde-68278/p;31
-2026-12-01;160802;Skechers Tenis Hotshot Hi Hombre Negro;Skechers;Tenis;255200;349000;26.9;6;https://www.tiendasbranchos.com/skechers-tenis-hotshot-hi-hombre-negro-66908/p;31
-2026-12-01;166194;Nike Teniguayonike T90 Hombre Blanco;Nike;Tenis;390000;659000;40.8;4;https://www.tiendasbranchos.com/nike-teniguayonike-t90-hombre-blanco-68297/p;31
-2026-12-01;153797;Puma Tenis Mostro Og Hombre Vinotinto;Puma;Tenis;284000;479000;40.7;6;https://www.tiendasbranchos.com/puma-tenis-mostro-og-hombre-vinotinto-65538/p;31
-2026-12-01;167103;Adidas Teniguayo Predator Club Ft Fg Hombre Negro;Adidas;Teniguayos;299000;329000;9.1;6;https://www.tiendasbranchos.com/adidas-teniguayo-predator-club-ft-fg-hombre-negro-68129/p;31
-2026-12-01;164862;Fila Tenis Onder Hombre Gris;Fila;Tenis;199000;219000;9.1;6;https://www.tiendasbranchos.com/fila-tenis-onder-hombre-gris-65673/p;31
-2026-12-01;166624;Fila Botas Tercer Hi Hombre Negro;Fila;Botas;239000;269000;11.2;6;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-negro-65667/p;32
-2026-12-01;160434;Skechers Tenis Bobs B Flex 2.0 Hombre Blanco;Skechers;Tenis;239200;379000;36.9;6;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-2-0-hombre-blanco-66893/p;32
-2026-12-01;164944;Nike Tenis Nike Precision Hombre Blanco;Nike;Tenis;330000;459000;28.1;7;https://www.tiendasbranchos.com/nike-tenis-nike-precision-hombre-blanco-68642/p;32
-2026-12-01;154766;Nike Teniguayos Superfly 10 Club Hombre Rosado;Nike;Teniguayos;156000;399000;60.9;5;https://www.tiendasbranchos.com/nike-teniguayos-superfly-10-club-hombre-rosado-66016/p;32
-2026-12-01;158417;Nike Tenis Run Defy Hombre Blanco;Nike;Tenis;188500;359000;47.5;5;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-blanco-66546/p;32
-2026-12-01;159086;Adidas Tenis Duramo Sl2 Hombre Blanco;Adidas;Tenis;279200;379000;26.3;5;https://www.tiendasbranchos.com/adidas-tenis-duramo-sl2-hombre-blanco-65342/p;32
-2026-12-01;147154;Nike Tenis Run Defy Hombre Negro;Nike;Tenis;239250;359000;33.4;5;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-negro-63485/p;32
-2026-12-01;165593;Nike Tenis Field General S T Hombre Negro;Nike;Tenis;380000;599000;36.6;5;https://www.tiendasbranchos.com/nike-tenis-field-general-s-t-hombre-negro-68259/p;32
-2026-12-01;161267;Puma Tenis Milenio Tech Lt Hombre Gris;Puma;Tenis;247200;339000;27.1;8;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-lt-hombre-gris-67176/p;32
-2026-12-01;158299;Nike Tenis Court Shot Hombre Blanco;Nike;Tenis;234000;449000;47.9;6;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-blanco-66511/p;32
-2026-12-01;154602;Nike Guayos Vapor 16 Club Fg/mg Hombre Rosado;Nike;Guayos;156000;349000;55.3;6;https://www.tiendasbranchos.com/nike-guayos-vapor-16-club-fg-mg-hombre-rosado-66020/p;32
-2026-12-01;142069;Fila Sandalias Ino Hombre Negro;Fila;Sandalias;79200;119000;33.4;3;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-negro-60126/p;32
-2026-12-01;156451;Puma Sandalias Leadcat 2.0 Hombre Blanco;Puma;Sandalias;104300;169000;38.3;3;https://www.tiendasbranchos.com/puma-sandalias-leadcat-2-0-hombre-blanco-66249/p;33
-2026-12-01;142130;Fila Sandalias Monra Hombre Negro;Fila;Sandalias;79200;119000;33.4;3;https://www.tiendasbranchos.com/fila-sandalias-monra-hombre-negro-60130/p;33
-2026-12-01;166361;Nike Tenis Zoom Fly 6_ Hombre Verde;Nike;Tenis;490000;979000;49.9;3;https://www.tiendasbranchos.com/nike-tenis-zoom-fly-6_-hombre-verde-68685/p;33
-2026-12-01;158632;Nike Tenis Luka.77 Hombre Morado;Nike;Tenis;240000;629000;61.8;4;https://www.tiendasbranchos.com/nike-tenis-luka-77-hombre-morado-66519/p;33
-2026-12-01;157944;Nike Killshot 2 Leather Hombre Beige;Nike;Tenis;210000;579000;63.7;4;https://www.tiendasbranchos.com/nike-killshot-2-leather-hombre-beige-66444/p;33
-2026-12-01;166656;Nike Tenis Jordan Mvp 92 Hombre Negro;Nike;Tenis;510000;799000;36.2;4;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92-hombre-negro-68281/p;33
-2026-12-01;165208;Nike Tenis Nike Flex Trai Hombre Blanco;Nike;Tenis;350000;459000;23.7;4;https://www.tiendasbranchos.com/nike-tenis-nike-flex-trai-hombre-blanco-68674/p;33
-2026-12-01;164667;Nike Tenis Nike Court Her Hombre Blanco;Nike;Tenis;290000;399000;27.3;4;https://www.tiendasbranchos.com/nike-tenis-nike-court-her-hombre-blanco-68640/p;33
-2026-12-01;165284;Nike Tenis Nike Zoom Vome Hombre Negro;Nike;Tenis;799000;929000;14.0;4;https://www.tiendasbranchos.com/nike-tenis-nike-zoom-vome-hombre-negro-68678/p;33
-2026-12-01;160738;Skechers Tenis League - Consulate Hombre Blanco;Skechers;Tenis;215200;299000;28.0;5;https://www.tiendasbranchos.com/skechers-tenis-league-consulate-hombre-blanco-66906/p;33
-2026-12-01;161158;Puma Tenis Skyrocket Lite 2 Hombre Negro;Puma;Tenis;215200;299000;28.0;5;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-negro-67165/p;33
-2026-12-01;151905;Fila Teniguayos Tigum In Hombre Vinotinto;Fila;Teniguayos;90300;169000;46.6;5;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-vinotinto-61450/p;33
-2026-12-01;159807;Skechers Tenis Bobs Moda Flex Hombre Cafe;Skechers;Tenis;183200;279000;34.3;5;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-cafe-66827/p;34
-2026-12-01;151629;Treme Teniguayos Wavi Tf Hombre Blanco;Treme;Teniguayos;58050;149000;61.0;5;https://www.tiendasbranchos.com/treme-teniguayos-wavi-tf-hombre-blanco-61507/p;34
-2026-12-01;160585;Adidas Tenis Response Runner 2 Hombre Negro;Adidas;Tenis;175200;249000;29.6;5;https://www.tiendasbranchos.com/adidas-tenis-response-runner-2-hombre-negro-65382/p;34
-2026-12-01;163741;Reebok Tenis Energen Run 4 Hombre Azul;Reebok;Tenis;199200;279000;28.6;5;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-azul-65802/p;34
-2026-12-01;162440;Skechers Tenis Glide-step Hombre Negro;Skechers;Tenis;231200;319000;27.5;5;https://www.tiendasbranchos.com/skechers-tenis-glide-step-hombre-negro-68014/p;34
-2026-12-01;160754;Skechers Tenis Max Run - Altura Hombre Negro;Skechers;Tenis;343200;459000;25.2;5;https://www.tiendasbranchos.com/skechers-tenis-max-run-altura-hombre-negro-66902/p;34
-2026-12-01;163062;Fila Tenis Firmer Hombre Gris;Fila;Tenis;119200;169000;29.5;5;https://www.tiendasbranchos.com/fila-tenis-firmer-hombre-gris-65615/p;34
-2026-12-01;160054;Puma Tenis Shuffle Downtown Hombre Blanco;Puma;Tenis;231200;319000;27.5;5;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-hombre-blanco-66750/p;34
-2026-12-01;154726;Nike Guayos Vapor 16 Club Fg/mg Hombre Rojo;Nike;Guayos;145600;349000;58.3;5;https://www.tiendasbranchos.com/nike-guayos-vapor-16-club-fg-mg-hombre-rojo-66029/p;34
-2026-12-01;157559;Reebok Prime Set Unisex Negro;Reebok;Tenis;199200;279000;28.6;5;https://www.tiendasbranchos.com/reebok-prime-set-unisex-negro-66631/p;34
-2026-12-01;151957;Treme Teniguayos Just Tf Hombre Blanco;Treme;Teniguayos;58050;159000;63.5;5;https://www.tiendasbranchos.com/treme-teniguayos-just-tf-hombre-blanco-61519/p;34
-2026-12-01;158972;Treme Tenis Firter Hombre Negro;Treme;Tenis;79500;199000;60.1;5;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-negro-62938/p;34
-2026-12-01;157651;Treme Tenis 8 Air Hombre Negro;Treme;Tenis;84500;199000;57.5;5;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-negro-63454/p;35
-2026-12-01;152077;Fila Guayos Tigum Fg Hombre Negro;Fila;Guayos;90300;169000;46.6;5;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-negro-61279/p;35
-2026-12-01;157264;Fila Tenis Roll Hombre Gris;Fila;Tenis;155400;289000;46.2;5;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-gris-62875/p;35
-2026-12-01;137570;Fila Guayos Windforce Hombre Amarillo;Fila;Guayos;101000;209000;51.7;5;https://www.tiendasbranchos.com/fila-guayos-windforce-hombre-amarillo-58873/p;35
-2026-12-01;157496;Treme Tenis 8 Air Hombre Negro;Treme;Tenis;84500;199000;57.5;5;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-negro-63455/p;35
-2026-12-01;159252;Skechers Tenis Go Walk Max Cushioning Flex Hombre Negro;Skechers;Tenis;263200;359000;26.7;5;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-flex-hombre-negro-66831/p;35
-2026-12-01;157710;Treme Tenis Milyr Hombre Negro;Treme;Tenis;104300;189000;44.8;5;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-negro-62976/p;35
-2026-12-01;156417;Puma Tenis Shuffle Downtown Og Hombre Blanco;Puma;Tenis;239250;349000;31.4;5;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-og-hombre-blanco-66261/p;35
-2026-12-01;156596;Fila Tenis Naster 2.0 Hombre Negro;Fila;Tenis;174300;279000;37.5;5;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-negro-62859/p;35
-2026-12-01;160117;Fila Tenis Neoflex Hombre Negro;Fila;Tenis;191200;269000;28.9;5;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-negro-63412/p;35
-2026-12-01;164872;Nike Tenis Structure Plus Hombre Verde;Nike;Tenis;699000;929000;24.8;5;https://www.tiendasbranchos.com/nike-tenis-structure-plus-hombre-verde-68279/p;35
-2026-12-01;160829;Skechers Tenis Max Run - Altura Hombre Blanco;Skechers;Tenis;343200;459000;25.2;5;https://www.tiendasbranchos.com/skechers-tenis-max-run-altura-hombre-blanco-66903/p;35
-2026-12-01;159720;Skechers Tenis Arch Fit Glide-step Wave Hombre Blanco;Skechers;Tenis;399200;529000;24.5;5;https://www.tiendasbranchos.com/skechers-tenis-arch-fit-glide-step-wave-hombre-blanco-66839/p;36
-2026-12-01;162849;Skechers Tenis Skx Aero R Hombre Negro;Skechers;Tenis;455200;599000;24.0;5;https://www.tiendasbranchos.com/skechers-tenis-skx-aero-r-hombre-negro-68015/p;36
-2026-12-01;153858;Puma Tenis Mostro Og Prime Hombre Negro;Puma;Tenis;270000;459000;41.2;8;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-negro-65543/p;36
-2026-12-01;153879;Puma Tenis Mostro Og Prime Hombre Negro;Puma;Tenis;270000;459000;41.2;8;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-negro-65545/p;36
-2026-12-01;161587;Nike Tenis C1ty Prm Hombre Cafe;Nike;Tenis;275400;659000;58.2;3;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-hombre-cafe-67338/p;36
-2026-12-01;158185;Nike Run Deffy Hombre Blanco;Nike;Tenis;174000;359000;51.5;4;https://www.tiendasbranchos.com/nike-run-deffy-hombre-blanco-66547/p;36
-2026-12-01;157957;Nike Revolution 8 Hombre Blanco;Nike;Tenis;197400;359000;45.0;4;https://www.tiendasbranchos.com/nike-revolution-8-hombre-blanco-66535/p;36
-2026-12-01;143277;Nike Tenis Run Defy Hombre Negro;Nike;Tenis;202300;359000;43.6;4;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-negro-62608/p;36
-2026-12-01;161989;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;328300;499000;34.2;4;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-67253/p;36
-2026-12-01;161933;Nike Tenis Court Shot Hombre Negro;Nike;Tenis;234000;449000;47.9;2;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-negro-67327/p;36
-2026-12-01;154396;Nike Teniguayos Superly 10 Academy Hombre Rosado;Nike;Teniguayos;224000;559000;59.9;3;https://www.tiendasbranchos.com/nike-teniguayos-superly-10-academy-hombre-rosado-66013/p;36
-2026-12-01;158175;Nike Tenis Revolution 8 Hombre Gris;Nike;Tenis;197400;359000;45.0;2;https://www.tiendasbranchos.com/nike-tenis-revolution-8-hombre-gris-66534/p;36
-2026-12-01;154780;Nike Teniguayos Streetgato Hombre Azul;Nike;Teniguayos;280000;589000;52.5;2;https://www.tiendasbranchos.com/nike-teniguayos-streetgato-hombre-azul-66044/p;37
-2026-12-01;158534;Nike Tenis Sb Fc Classic Hombre Gris;Nike;Tenis;190000;499000;61.9;2;https://www.tiendasbranchos.com/nike-tenis-sb-fc-classic-hombre-gris-66447/p;37
-2026-12-01;161185;Puma Tenis Pounce Lite 2 Hombre Negro;Puma;Tenis;239200;329000;27.3;3;https://www.tiendasbranchos.com/puma-tenis-pounce-lite-2-hombre-negro-67188/p;37
-2026-12-01;58461;Nike Tenis Initiatior Hombre Plateado;Nike;Tenis;384300;579000;33.6;5;https://www.tiendasbranchos.com/nike-tenis-initiatior-hombre-plateado-45627/p;37
-2026-12-01;161978;Nike Tenis G.t. Hustle Academy Hombre Morado;Nike;Tenis;234000;529000;55.8;2;https://www.tiendasbranchos.com/nike-tenis-g-t--hustle-academy-hombre-morado-67326/p;37
-2026-12-01;158382;Nike V2k Run Hombre Verde;Nike;Tenis;377400;849000;55.5;3;https://www.tiendasbranchos.com/nike-v2k-run-hombre-verde-66528/p;37
-2026-12-01;148195;Nike Tenis G.t.hustle Academy Hombre Verde;Nike;Tenis;308000;529000;41.8;3;https://www.tiendasbranchos.com/nike-tenis-g-t-hustle-academy-hombre-verde-63535/p;37
-2026-12-01;165782;Nike Tenis Book 2 Se_zapa Hombre Negro;Nike;Tenis;320000;599000;46.6;2;https://www.tiendasbranchos.com/nike-tenis-book-2-se_zapa-hombre-negro-68667/p;37
-2026-12-01;162237;Puma Tenis Club Kayzer Og Hombre Blanco;Puma;Tenis;114500;259000;55.8;4;https://www.tiendasbranchos.com/puma-tenis-club-kayzer-og-hombre-blanco-67407/p;37
-2026-12-01;162265;Puma Tenis Club Kayzer Og Hombre Negro;Puma;Tenis;114500;259000;55.8;4;https://www.tiendasbranchos.com/puma-tenis-club-kayzer-og-hombre-negro-67302/p;37
-2026-12-01;164304;Reebok Tenis Mundo Hombre Negro;Reebok;Tenis;191200;269000;28.9;4;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-negro-65838/p;37
-2026-12-01;160090;Puma Tenis X-ray 4 Lt Hombre Blanco;Puma;Tenis;271200;369000;26.5;4;https://www.tiendasbranchos.com/puma-tenis-x-ray-4-lt-hombre-blanco-66758/p;37
-2026-12-01;164381;Skechers Tenis Sport Hombre Negro;Skechers;Tenis;207200;289000;28.3;4;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-negro-68169/p;38
-2026-12-01;163754;Reebok Tenis Energen Run 4 Hombre Negro;Reebok;Tenis;199200;279000;28.6;4;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-negro-65804/p;38
-2026-12-01;161225;Puma Tenis Milenio Tech Hombre Negro;Puma;Tenis;287200;389000;26.2;4;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-hombre-negro-67171/p;38
-2026-12-01;159729;Skechers Tenis Bobs Arc Waves 2.0 Hombre Gris;Skechers;Tenis;239200;329000;27.3;4;https://www.tiendasbranchos.com/skechers-tenis-bobs-arc-waves-2-0-hombre-gris-66829/p;38
-2026-12-01;151948;Treme Teniguayos Just In Hombre Negro;Treme;Teniguayos;58050;159000;63.5;4;https://www.tiendasbranchos.com/treme-teniguayos-just-in-hombre-negro-61523/p;38
-2026-12-01;151600;Treme Teniguayos Restt In Hombre Blanco;Treme;Teniguayos;58050;149000;61.0;4;https://www.tiendasbranchos.com/treme-teniguayos-restt-in-hombre-blanco-61516/p;38
-2026-12-01;160986;Skechers Tenis Arch Fit Glide-step Wave Hombre Negro;Skechers;Tenis;399200;529000;24.5;4;https://www.tiendasbranchos.com/skechers-tenis-arch-fit-glide-step-wave-hombre-negro-66904/p;38
-2026-12-01;143872;Adidas Tenis Eclyptix 2000 Hombre Negro;Adidas;Tenis;269100;329000;18.2;4;https://www.tiendasbranchos.com/adidas-tenis-eclyptix-2000-hombre-negro-62654/p;38
-2026-12-01;157291;Fila Tenis Gerker Hombre Blanco;Fila;Tenis;119400;229000;47.9;4;https://www.tiendasbranchos.com/fila-tenis-gerker-hombre-blanco-62877/p;38
-2026-12-01;152095;Fila Guayos Randu Fg Hombre Blanco;Fila;Guayos;104300;209000;50.1;4;https://www.tiendasbranchos.com/fila-guayos-randu-fg-hombre-blanco-61259/p;38
-2026-12-01;149063;Treme Tenis Zentra Hombre Negro;Treme;Tenis;70000;199000;64.8;4;https://www.tiendasbranchos.com/treme-tenis-zentra-hombre-negro-61590/p;38
-2026-12-01;152008;Fila Guayos Tigum Fg Hombre Verde;Fila;Guayos;90300;169000;46.6;4;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-verde-61281/p;38
-2026-12-01;157588;Treme Tenis Runper Hombre Negro;Treme;Tenis;104300;189000;44.8;4;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-negro-62968/p;39
-2026-12-01;137696;Fila Guayos Majestic Tf Hombre Dorado;Fila;Guayos;107000;219000;51.1;4;https://www.tiendasbranchos.com/fila-guayos-majestic-tf-hombre-dorado-58853/p;39
-2026-12-01;160302;Fila Tenis Flowride Hombre Gris;Fila;Tenis;199200;279000;28.6;4;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-gris-63402/p;39
-2026-12-01;159326;Skechers Tenis Max Cushioning Glide-step Hombre Negro;Skechers;Tenis;399200;529000;24.5;4;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-negro-66835/p;39
-2026-12-01;152104;Fila Guayos Randu Fg Hombre Blanco;Fila;Guayos;104300;209000;50.1;4;https://www.tiendasbranchos.com/fila-guayos-randu-fg-hombre-blanco-61261/p;39
-2026-12-01;156874;Skechers Tenis Glide-step Vortex Avalin Hombre Azul;Skechers;Tenis;231200;319000;27.5;4;https://www.tiendasbranchos.com/skechers-tenis-glide-step-vortex-avalin-hombre-azul-66402/p;39
-2026-12-01;156614;Fila Tenis Naster 2.0 Hombre Blanco;Fila;Tenis;174300;279000;37.5;4;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-blanco-62858/p;39
-2026-12-01;157067;Skechers Tenis Summits - Eckler Hombre Negro;Skechers;Tenis;231200;319000;27.5;4;https://www.tiendasbranchos.com/skechers-tenis-summits-eckler-hombre-negro-66404/p;39
-2026-12-01;165183;Nike Tenis Jordan Mvp 92_ Hombre Beige;Nike;Tenis;490000;799000;38.7;4;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92_-hombre-beige-68659/p;39
-2026-12-01;156760;Fila Tenis Camder Hombre Negro;Fila;Tenis;259000;289000;10.4;4;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-negro-62844/p;39
-2026-12-01;160987;"Skechers Tenis D""lites Hiker Hombre Beige";Skechers;Tenis;391200;519000;24.6;4;https://www.tiendasbranchos.com/skechers-tenis-d-lites-hiker-hombre-beige-66905/p;39
-2026-12-01;155096;Skechers Tenis Bobs Sport B Flex Hombre Beige;Skechers;Tenis;237300;369000;35.7;4;https://www.tiendasbranchos.com/skechers-tenis-bobs-sport-b-flex-hombre-beige-66216/p;39
-2026-12-01;162320;Puma Tenis Tifosi Hombre Negro;Puma;Tenis;114500;259000;55.8;3;https://www.tiendasbranchos.com/puma-tenis-tifosi-hombre-negro-67291/p;40
-2026-12-01;161982;Nike Tenis Jordan Trunner Hombre Beige;Nike;Tenis;234000;629000;62.8;3;https://www.tiendasbranchos.com/nike-tenis-jordan-trunner-hombre-beige-67367/p;40
-2026-12-01;161623;Nike Tenis C1ty Prm Hombre Cafe;Nike;Tenis;275400;659000;58.2;3;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-hombre-cafe-67340/p;40
-2026-12-01;161515;Nike Tenis Court Shot Hombre Blanco;Nike;Tenis;234000;449000;47.9;3;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-blanco-67330/p;40
-2026-12-01;161998;Nike Tenis Killshot 2 Ltr Prm Hombre Beige;Nike;Tenis;234000;699000;66.5;3;https://www.tiendasbranchos.com/nike-tenis-killshot-2-ltr-prm-hombre-beige-67347/p;40
-2026-12-01;93513;Puma Sandalias Leadcat 2.0 Hombre Negro;Puma;Sandalias;119200;169000;29.5;3;https://www.tiendasbranchos.com/puma-sandalias-leadcat-2-0-hombre-negro-52820/p;40
-2026-12-01;161970;Nike Tenis G.t. Hustle Academy Hombre Azul;Nike;Tenis;234000;529000;55.8;3;https://www.tiendasbranchos.com/nike-tenis-g-t--hustle-academy-hombre-azul-67325/p;40
-2026-12-01;162057;Nike Tenis Shox Nz Hombre Blanco;Nike;Tenis;531300;789000;32.7;3;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-blanco-67268/p;40
-2026-12-01;161226;Puma Tenis Milenio Tech Hombre Blanco;Puma;Tenis;287200;389000;26.2;5;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-hombre-blanco-67170/p;40
-2026-12-01;146965;Nike Guayos Superfly 10 Club Fg/mg Hombre Rojo;Nike;Guayos;156000;399000;60.9;4;https://www.tiendasbranchos.com/nike-guayos-superfly-10-club-fg-mg-hombre-rojo-63545/p;40
-2026-12-01;158289;Nike Tenis Court Vision Lo Sc Hombre Beige;Nike;Tenis;180000;429000;58.0;4;https://www.tiendasbranchos.com/nike-tenis-court-vision-lo-sc-hombre-beige-66556/p;40
-2026-12-01;158108;Nike Tenis Court Vision Lo Sc Hombre Beige;Nike;Tenis;216000;429000;49.7;4;https://www.tiendasbranchos.com/nike-tenis-court-vision-lo-sc-hombre-beige-66557/p;40
-2026-12-01;159986;Puma Sandalias Cool Cat 3.0 V Slide Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalias-cool-cat-3-0-v-slide-hombre-negro-66760/p;41
-2026-12-01;159996;Puma Sandalias Cool Cat 3.0 V Slide Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalias-cool-cat-3-0-v-slide-hombre-negro-66759/p;41
-2026-12-01;142064;Fila Sandalias Ino Hombre Negro;Fila;Sandalias;79200;119000;33.4;2;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-negro-60125/p;41
-2026-12-01;158076;Nike Tenis Air Zoom Pegasus 41 Hombre Blanco;Nike;Tenis;299500;749000;60.0;4;https://www.tiendasbranchos.com/nike-tenis-air-zoom-pegasus-41-hombre-blanco-66488/p;41
-2026-12-01;91252;Puma Sandalia Leadcat 2.0 Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalia-leadcat-2-0-hombre-negro-52822/p;41
-2026-12-01;164596;Nike Tenis Lebron Witness Hombre Blanco;Nike;Tenis;390000;599000;34.9;4;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-hombre-blanco-68666/p;41
-2026-12-01;148132;Nike Tenis Uplift Sc Hombre Azul;Nike;Tenis;181500;399000;54.5;3;https://www.tiendasbranchos.com/nike-tenis-uplift-sc-hombre-azul-63496/p;41
-2026-12-01;158093;Nike Tenis Downshifter 14 Hombre Negro;Nike;Tenis;258300;399000;35.3;3;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-negro-66575/p;41
-2026-12-01;162138;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;3;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67259/p;41
-2026-12-01;160167;Fila Tenis Flowride Hombre Negro;Fila;Tenis;199200;279000;28.6;3;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-negro-63403/p;41
-2026-12-01;156778;Fila Tenis Courtkir Hombre Blanco;Fila;Tenis;160300;259000;38.1;3;https://www.tiendasbranchos.com/fila-tenis-courtkir-hombre-blanco-62905/p;41
-2026-12-01;166018;Nike Tenis Air Jordan Skyline Hombre Gris;Nike;Tenis;320000;499000;35.9;3;https://www.tiendasbranchos.com/nike-tenis-air-jordan-skyline-hombre-gris-68675/p;41
-2026-12-01;167196;Nike Tenis Air Max Fire Hombre Negro;Nike;Tenis;490000;589000;16.8;3;https://www.tiendasbranchos.com/nike-tenis-air-max-fire-hombre-negro-68049/p;42
-2026-12-01;162665;Nike Tenis Jordan Cmft Ra Hombre Gris;Nike;Tenis;270000;719000;62.4;2;https://www.tiendasbranchos.com/nike-tenis-jordan-cmft-ra-hombre-gris-68111/p;42
-2026-12-01;163448;Adidas Tenis Galaxy 8 Hombre Negro;Adidas;Tenis;223200;309000;27.8;3;https://www.tiendasbranchos.com/adidas-tenis-galaxy-8-hombre-negro-65348/p;42
-2026-12-01;163585;Fila Tenis Firmer Hombre Negro;Fila;Tenis;119200;169000;29.5;3;https://www.tiendasbranchos.com/fila-tenis-firmer-hombre-negro-65613/p;42
-2026-12-01;161506;Adidas Tenis Barreda Decode Hombre Negro;Adidas;Tenis;279200;379000;26.3;3;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-negro-65334/p;42
-2026-12-01;161079;Reebok Tenis Zig Futaura Hombre Negro;Reebok;Tenis;263200;359000;26.7;3;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-negro-65879/p;42
-2026-12-01;165111;Nike Tenis Shox Nz Hombre Blanco;Nike;Tenis;490000;779000;37.1;2;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-blanco-68230/p;42
-2026-12-01;163626;Fila Tenis Runter Hombre Negro;Fila;Tenis;119200;169000;29.5;3;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-negro-65605/p;42
-2026-12-01;160063;Puma Tenis Park Lt Og Hombre Negro;Puma;Tenis;263200;359000;26.7;3;https://www.tiendasbranchos.com/puma-tenis-park-lt-og-hombre-negro-66755/p;42
-2026-12-01;152803;Fila Teniguayos Tigum In Hombre Verde;Fila;Teniguayos;90300;169000;46.6;3;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-verde-61451/p;42
-2026-12-01;159747;"Skechers Tenis D""lites Hiker Hombre Negro";Skechers;Tenis;399200;529000;24.5;3;https://www.tiendasbranchos.com/skechers-tenis-d-lites-hiker-hombre-negro-66840/p;42
-2026-12-01;160820;Skechers Tenis Hotshot Hi Hombre Beige;Skechers;Tenis;255200;349000;26.9;3;https://www.tiendasbranchos.com/skechers-tenis-hotshot-hi-hombre-beige-66909/p;42
-2026-12-01;89096;Adidas Sandalias Adilette Aqua Hombre Azul;Adidas;Sandalias;103200;149000;30.7;2;https://www.tiendasbranchos.com/adidas-sandalias-adilette-aqua-hombre-azul-37615/p;43
-2026-12-01;160763;Skechers Tenis Max Run Hombre Negro;Skechers;Tenis;391200;519000;24.6;3;https://www.tiendasbranchos.com/skechers-tenis-max-run-hombre-negro-66900/p;43
-2026-12-01;136979;Adidas Tenis Terrex Tracefinder 2 Hombre Negro;Adidas;Tenis;279200;379000;26.3;3;https://www.tiendasbranchos.com/adidas-tenis-terrex-tracefinder-2-hombre-negro-61290/p;43
-2026-12-01;160151;Fila Botas Trailstorm Hombre Negro;Fila;Botas;239200;329000;27.3;3;https://www.tiendasbranchos.com/fila-botas-trailstorm-hombre-negro-63393/p;43
-2026-12-01;132843;Treme Guayos Clarkfut Hombre Amarillo;Treme;Guayos;65000;149000;56.4;3;https://www.tiendasbranchos.com/treme-guayos-clarkfut-hombre-amarillo-57269/p;43
-2026-12-01;135137;Adidas Tenis Barreda Hombre Negro;Adidas;Tenis;239200;329000;27.3;3;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-negro-60943/p;43
-2026-12-01;153286;Treme Sandalias Kert Hombre Azul;Treme;Sandalias;94605;199000;52.5;3;https://www.tiendasbranchos.com/treme-sandalias-kert-hombre-azul-62949/p;43
-2026-12-01;147062;Fila Tenis Brum Hombre Gris;Fila;Tenis;160000;349000;54.2;3;https://www.tiendasbranchos.com/fila-tenis-brum-hombre-gris-61558/p;43
-2026-12-01;149512;Fila Tenis Ditra Hombre Blanco;Fila;Tenis;104500;259000;59.7;3;https://www.tiendasbranchos.com/fila-tenis-ditra-hombre-blanco-61425/p;43
-2026-12-01;148368;Treme Tenis Vohe Hombre Blanco;Treme;Tenis;64000;189000;66.1;3;https://www.tiendasbranchos.com/treme-tenis-vohe-hombre-blanco-61564/p;43
-2026-12-01;137029;Adidas Tenis Duramo Speed 2 M Hombre Negro;Adidas;Tenis;359200;479000;25.0;3;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-m-hombre-negro-61297/p;43
-2026-12-01;152065;Fila Guayos Randu Fg Hombre Beige;Fila;Guayos;104300;209000;50.1;3;https://www.tiendasbranchos.com/fila-guayos-randu-fg-hombre-beige-61260/p;43
-2026-12-01;159235;Skechers Tenis Max Cushioning Glide-step Hombre Negro;Skechers;Tenis;319200;429000;25.6;3;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-negro-66838/p;44
-2026-12-01;157361;Fila Tenis Discord Hombre Gris;Fila;Tenis;155400;289000;46.2;3;https://www.tiendasbranchos.com/fila-tenis-discord-hombre-gris-62922/p;44
-2026-12-01;148951;Skechers Tenis Bobs Squad Chaos Hombre Blanco;Skechers;Tenis;195000;349000;44.1;3;https://www.tiendasbranchos.com/skechers-tenis-bobs-squad-chaos-hombre-blanco-64998/p;44
-2026-12-01;87827;Adidas Sandalia Adilette Shower Hombre Azul;Adidas;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/adidas-sandalia-adilette-shower-hombre-azul-52698/p;44
-2026-12-01;153215;Treme Tenis Qurter Hombre Gris;Treme;Tenis;94605;199000;52.5;3;https://www.tiendasbranchos.com/treme-tenis-qurter-hombre-gris-62946/p;44
-2026-12-01;156944;Skechers Tenis Run Consistent 2.0 Hombre Gris;Skechers;Tenis;231200;319000;27.5;3;https://www.tiendasbranchos.com/skechers-tenis-run-consistent-2-0-hombre-gris-66394/p;44
-2026-12-01;154113;Skechers Tenis Max Flex Hombre Gris;Skechers;Tenis;258000;459000;43.8;3;https://www.tiendasbranchos.com/skechers-tenis-max-flex-hombre-gris-66189/p;44
-2026-12-01;160425;Skechers Tenis Bobs B Flex 2.0 Hombre Verde;Skechers;Tenis;239200;379000;36.9;3;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-2-0-hombre-verde-66892/p;44
-2026-12-01;164219;Puma Tenis Maxima Pro Hombre Negro;Puma;Tenis;375200;499000;24.8;3;https://www.tiendasbranchos.com/puma-tenis-maxima-pro-hombre-negro-67285/p;44
-2026-12-01;164661;Nike Tenis Nike C1ty_zapa Hombre Blanco;Nike;Tenis;360000;599000;39.9;2;https://www.tiendasbranchos.com/nike-tenis-nike-c1ty_zapa-hombre-blanco-68652/p;44
-2026-12-01;158917;Adidas Tenis Duramo Speed 2 Hombre Blanco;Adidas;Tenis;359200;479000;25.0;3;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-hombre-blanco-65344/p;44
-2026-12-01;165233;Nike Tenis M Vapor Lite 3 Hc Hombre Blanco;Nike;Tenis;330000;489000;32.5;1;https://www.tiendasbranchos.com/nike-tenis-m-vapor-lite-3-hc-hombre-blanco-68255/p;44
-2026-12-01;164099;Adidas Tenis Supernova Glide Hombre Morado;Adidas;Tenis;503200;659000;23.6;3;https://www.tiendasbranchos.com/adidas-tenis-supernova-glide-hombre-morado-65371/p;45
-2026-12-01;159498;Nike Tenis Max Fire Hombre Negro;Nike;Tenis;511200;689000;25.8;2;https://www.tiendasbranchos.com/nike-tenis-max-fire-hombre-negro-66799/p;45
-2026-12-01;154097;Skechers Tenis Max Flex Hombre Rojo;Skechers;Tenis;258000;459000;43.8;3;https://www.tiendasbranchos.com/skechers-tenis-max-flex-hombre-rojo-66190/p;45
-2026-12-01;160027;Puma Tenis Maxima Pro Hombre Verde;Puma;Tenis;375200;499000;24.8;3;https://www.tiendasbranchos.com/puma-tenis-maxima-pro-hombre-verde-66765/p;45
-2026-12-01;159888;Puma Tenis Maxima Pro Hombre Blanco;Puma;Tenis;375200;499000;24.8;3;https://www.tiendasbranchos.com/puma-tenis-maxima-pro-hombre-blanco-66764/p;45
-2026-12-01;160036;Puma Tenis Electrify Nitro 5 Hombre Blanco;Puma;Tenis;415200;549000;24.4;3;https://www.tiendasbranchos.com/puma-tenis-electrify-nitro-5-hombre-blanco-66769/p;45
-2026-12-01;156271;Nike Tenis Air Max Invigor Hombre Gris;Nike;Tenis;275400;489000;43.7;3;https://www.tiendasbranchos.com/nike-tenis-air-max-invigor-hombre-gris-66264/p;45
-2026-12-01;148177;Nike Tenis Precision Vii Hombre Blanco;Nike;Tenis;160000;399000;59.9;2;https://www.tiendasbranchos.com/nike-tenis-precision-vii-hombre-blanco-63500/p;45
-2026-12-01;154667;Nike Teniguayos Superly 10 Academy Hombre Negro;Nike;Teniguayos;280000;559000;49.9;2;https://www.tiendasbranchos.com/nike-teniguayos-superly-10-academy-hombre-negro-66047/p;45
-2026-12-01;165236;Nike Tenis Nike Air Diamo Hombre Blanco;Nike;Tenis;390000;599000;34.9;2;https://www.tiendasbranchos.com/nike-tenis-nike-air-diamo-hombre-blanco-68681/p;45
-2026-12-01;93518;Puma Sandalia Leadcat 2.0 Hombre Azul;Puma;Sandalias;104300;169000;38.3;2;https://www.tiendasbranchos.com/puma-sandalia-leadcat-2-0-hombre-azul-52823/p;45
-2026-12-01;165608;Nike Tenis Air Force 1 07 Tech Ess Hombre Negro;Nike;Tenis;649000;679000;4.4;2;https://www.tiendasbranchos.com/nike-tenis-air-force-1-07-tech-ess-hombre-negro-68050/p;45
-2026-12-01;166432;Nike Tenis Air Force 1 07 Le Hombre Blanco;Nike;Tenis;579000;599000;3.3;2;https://www.tiendasbranchos.com/nike-tenis-air-force-1-07-le-hombre-blanco-68035/p;46
-2026-12-01;158159;Nike Tenis Journey Run Hombre Verde;Nike;Tenis;328300;499000;34.2;2;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-verde-66502/p;46
-2026-12-01;156124;Nike Tenis Vomero 18 Hombre Blanco;Nike;Tenis;710100;819000;13.3;2;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-blanco-66277/p;46
-2026-12-01;162799;Nike Tenis Jordan Pizik Low Hombre Negro;Nike;Tenis;360000;969000;62.8;3;https://www.tiendasbranchos.com/nike-tenis-jordan-pizik-low-hombre-negro-68058/p;46
-2026-12-01;162093;Nike Tenis V5 Rnr Ctbs Hombre Blanco;Nike;Tenis;335300;509000;34.1;2;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-ctbs-hombre-blanco-67272/p;46
-2026-12-01;161326;Puma Tenis Softride Escalade Reflect-x Hombre Gris;Puma;Tenis;295200;399000;26.0;2;https://www.tiendasbranchos.com/puma-tenis-softride-escalade-reflect-x-hombre-gris-67182/p;46
-2026-12-01;152844;Nike Tenis C1ty Hombre Gris;Nike;Tenis;252450;599000;57.9;2;https://www.tiendasbranchos.com/nike-tenis-c1ty-hombre-gris-65791/p;46
-2026-12-01;155294;Fila Tenis Rulert Hombre Negro;Fila;Tenis;203150;269000;24.5;2;https://www.tiendasbranchos.com/fila-tenis-rulert-hombre-negro-62908/p;46
-2026-12-01;155456;Fila Tenis Bermer Hombre Blanco;Fila;Tenis;177650;239000;25.7;2;https://www.tiendasbranchos.com/fila-tenis-bermer-hombre-blanco-62892/p;46
-2026-12-01;162129;Nike Tenis Vomero 18 Hombre Gris;Nike;Tenis;552300;819000;32.6;2;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-gris-67258/p;46
-2026-12-01;156270;Nike Tenis Promina Hombre Negro;Nike;Tenis;208000;399000;47.9;2;https://www.tiendasbranchos.com/nike-tenis-promina-hombre-negro-66271/p;46
-2026-12-01;156479;Fila Botas Champer Hombre Blanco;Fila;Botas;188300;299000;37.0;2;https://www.tiendasbranchos.com/fila-botas-champer-hombre-blanco-62899/p;46
-2026-12-01;148897;Skechers Tenis Equalizer 6.0 Hombre Beige;Skechers;Tenis;218000;389000;44.0;2;https://www.tiendasbranchos.com/skechers-tenis-equalizer-6-0-hombre-beige-65006/p;47
-2026-12-01;156480;Fila Botas Champer Hombre Negro;Fila;Botas;188300;299000;37.0;2;https://www.tiendasbranchos.com/fila-botas-champer-hombre-negro-62898/p;47
-2026-12-01;157194;Puma Suede Xl Hombre Beige;Puma;Tenis;391200;519000;24.6;2;https://www.tiendasbranchos.com/puma-suede-xl-hombre-beige-66255/p;47
-2026-12-01;156800;Fila Tenis Courtkir Hombre Negro;Fila;Tenis;160300;259000;38.1;2;https://www.tiendasbranchos.com/fila-tenis-courtkir-hombre-negro-62903/p;47
-2026-12-01;156769;Fila Tenis Courtkir Hombre Azul;Fila;Tenis;160300;259000;38.1;2;https://www.tiendasbranchos.com/fila-tenis-courtkir-hombre-azul-62904/p;47
-2026-12-01;160064;Puma Tenis X-ray 4 Lt Hombre Negro;Puma;Tenis;271200;369000;26.5;2;https://www.tiendasbranchos.com/puma-tenis-x-ray-4-lt-hombre-negro-66757/p;47
-2026-12-01;160606;Adidas Tenis Galaxy 8 Hombre Gris;Adidas;Tenis;223200;309000;27.8;2;https://www.tiendasbranchos.com/adidas-tenis-galaxy-8-hombre-gris-65346/p;47
-2026-12-01;162552;Reebok Tenis Verse Hombre Gris;Reebok;Tenis;159200;219000;27.3;2;https://www.tiendasbranchos.com/reebok-tenis-verse-hombre-gris-65871/p;47
-2026-12-01;132927;Treme Guayos Palmerfut Hombre Amarillo;Treme;Guayos;65000;149000;56.4;2;https://www.tiendasbranchos.com/treme-guayos-palmerfut-hombre-amarillo-57291/p;47
-2026-12-01;158313;Nike Tenis Flex Train Hombre Blanco;Nike;Tenis;175000;459000;61.9;2;https://www.tiendasbranchos.com/nike-tenis-flex-train-hombre-blanco-66565/p;47
-2026-12-01;163954;Adidas Tenis Runvista Hombre Cafe;Adidas;Tenis;215200;299000;28.0;2;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-cafe-65367/p;47
-2026-12-01;159791;Skechers Tenis Max Cushioning Glide-step Hombre Cafe;Skechers;Tenis;399200;529000;24.5;2;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-cafe-66836/p;47
-2026-12-01;154832;Adidas Tenis Response Runner 2 Hombre Gris;Adidas;Tenis;197100;249000;20.8;2;https://www.tiendasbranchos.com/adidas-tenis-response-runner-2-hombre-rosado-65255/p;48
-2026-12-01;161461;Adidas Tenis Supernova Glide M Hombre Gris;Adidas;Tenis;503200;659000;23.6;2;https://www.tiendasbranchos.com/adidas-tenis-supernova-glide-m-hombre-gris-65370/p;48
-2026-12-01;161005;Reebok Tenis Zig Futaura Hombre Blanco;Reebok;Tenis;263200;359000;26.7;2;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-blanco-65881/p;48
-2026-12-01;161216;Puma Tenis Pounce Lite 2 Hombre Beige;Puma;Tenis;239200;329000;27.3;2;https://www.tiendasbranchos.com/puma-tenis-pounce-lite-2-hombre-beige-67190/p;48
-2026-12-01;151877;Fila Teniguayos Ria Tf Hombre Azul;Fila;Teniguayos;149000;199000;25.1;2;https://www.tiendasbranchos.com/fila-teniguayos-ria-tf-hombre-azul-61270/p;48
-2026-12-01;148394;Treme Tenis Vohe Hombre Negro;Treme;Tenis;64000;189000;66.1;2;https://www.tiendasbranchos.com/treme-tenis-vohe-hombre-negro-61566/p;48
-2026-12-01;160897;Adidas Tenis Questar 4 M Hombre Gris;Adidas;Tenis;319200;429000;25.6;2;https://www.tiendasbranchos.com/adidas-tenis-questar-4-m-hombre-gris-65355/p;48
-2026-12-01;151867;Fila Teniguayos Ria Tf Hombre Negro;Fila;Teniguayos;104300;199000;47.6;2;https://www.tiendasbranchos.com/fila-teniguayos-ria-tf-hombre-negro-61269/p;48
-2026-12-01;151841;Treme Teniguayos Restt Tf Hombre Plateado;Treme;Teniguayos;58050;149000;61.0;2;https://www.tiendasbranchos.com/treme-teniguayos-restt-tf-hombre-plateado-61510/p;48
-2026-12-01;151565;Treme Teniguayos Timme Tf Hombre Amarillo;Treme;Teniguayos;58050;149000;61.0;2;https://www.tiendasbranchos.com/treme-teniguayos-timme-tf-hombre-amarillo-61500/p;48
-2026-12-01;154115;Skechers Tenis X 92 Hombre Negro;Skechers;Tenis;172000;319000;46.1;2;https://www.tiendasbranchos.com/skechers-tenis-x-92-hombre-negro-66192/p;48
-2026-12-01;148411;Treme Tenis Vohe Hombre Blanco;Treme;Tenis;64000;189000;66.1;2;https://www.tiendasbranchos.com/treme-tenis-vohe-hombre-blanco-61565/p;48
-2026-12-01;151697;Fila Teniguayos Randu Tf Hombre Blanco;Fila;Teniguayos;104300;209000;50.1;2;https://www.tiendasbranchos.com/fila-teniguayos-randu-tf-hombre-blanco-61257/p;49
-2026-12-01;149418;Fila Tenis Ditra Hombre Blanco;Fila;Tenis;104500;259000;59.7;2;https://www.tiendasbranchos.com/fila-tenis-ditra-hombre-blanco-61427/p;49
-2026-12-01;151975;Treme Teniguayos Just Tf Hombre Negro;Treme;Teniguayos;58050;159000;63.5;2;https://www.tiendasbranchos.com/treme-teniguayos-just-tf-hombre-negro-61518/p;49
-2026-12-01;151640;Treme Teniguayos Wavi Tf Hombre Blanco;Treme;Teniguayos;58050;149000;61.0;2;https://www.tiendasbranchos.com/treme-teniguayos-wavi-tf-hombre-blanco-61508/p;49
-2026-12-01;149100;Treme Tenis Beltoro Hombre Blanco;Treme;Tenis;60000;179000;66.5;2;https://www.tiendasbranchos.com/treme-tenis-beltoro-hombre-blanco-61589/p;49
-2026-12-01;151670;Treme Teniguayos Restt Tf Hombre Naranja;Treme;Teniguayos;58050;149000;61.0;2;https://www.tiendasbranchos.com/treme-teniguayos-restt-tf-hombre-naranja-61509/p;49
-2026-12-01;152053;Fila Tenisguayos Drad Tf Hombre Gris;Fila;Teniguayos;104300;209000;50.1;2;https://www.tiendasbranchos.com/fila-tenisguayos-drad-tf-hombre-gris-61262/p;49
-2026-12-01;139176;Fila Guayos Majestic Tf Hombre Plateado;Fila;Guayos;107000;219000;51.1;2;https://www.tiendasbranchos.com/fila-guayos-majestic-tf-hombre-plateado-58854/p;49
-2026-12-01;157282;Fila Tenis Gerker Hombre Negro;Fila;Tenis;119400;229000;47.9;2;https://www.tiendasbranchos.com/fila-tenis-gerker-hombre-negro-62879/p;49
-2026-12-01;137912;Fila Guayos Hyperfast Tf Hombre Verde;Fila;Guayos;101000;209000;51.7;2;https://www.tiendasbranchos.com/fila-guayos-hyperfast-tf-hombre-verde-58862/p;49
-2026-12-01;156587;Fila Botas Tribast Hombre Blanco;Fila;Botas;209300;329000;36.4;2;https://www.tiendasbranchos.com/fila-botas-tribast-hombre-blanco-62869/p;49
-2026-12-01;157076;Skechers Tenis Ridge Oak Hombre Azul;Skechers;Tenis;231200;319000;27.5;2;https://www.tiendasbranchos.com/skechers-tenis-ridge-oak-hombre-azul-66407/p;49
-2026-12-01;156512;Fila Botas Forter Hombre Blanco;Fila;Botas;209300;329000;36.4;2;https://www.tiendasbranchos.com/fila-botas-forter-hombre-blanco-62864/p;50
-2026-12-01;154862;Adidas Tenis Duramo Sl2 Hombre Verde;Adidas;Tenis;314100;379000;17.1;2;https://www.tiendasbranchos.com/adidas-tenis-duramo-sl2-hombre-verde-65223/p;50
-2026-12-01;157086;Skechers Tenis Viper Court Rally Hombre Negro;Skechers;Tenis;303200;409000;25.9;2;https://www.tiendasbranchos.com/skechers-tenis-viper-court-rally-hombre-negro-66409/p;50
-2026-12-01;156935;Skechers Tenis Ridge Oak Hombre Verde;Skechers;Tenis;231200;319000;27.5;2;https://www.tiendasbranchos.com/skechers-tenis-ridge-oak-hombre-verde-66408/p;50
-2026-12-01;156333;Adidas Tenis Duramo Speed 2 Hombre Negro;Adidas;Tenis;449100;529000;15.1;2;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-hombre-negro-65226/p;50
-2026-12-01;160729;Skechers Tenis Max Run Hombre Beige;Skechers;Tenis;391200;519000;24.6;2;https://www.tiendasbranchos.com/skechers-tenis-max-run-hombre-beige-66901/p;50
-2026-12-01;151804;Treme Teniguayos Restt Tf Hombre Blanco;Treme;Teniguayos;56000;149000;62.4;2;https://www.tiendasbranchos.com/treme-teniguayos-restt-tf-hombre-blanco-61511/p;50
-2026-12-01;157352;Fila Tenis Discord Hombre Negro;Fila;Tenis;155400;289000;46.2;2;https://www.tiendasbranchos.com/fila-tenis-discord-hombre-negro-62920/p;50
-2026-12-01;157058;Skechers Tenis Run Consistent 2.0 Hombre Azul;Skechers;Tenis;231200;319000;27.5;2;https://www.tiendasbranchos.com/skechers-tenis-run-consistent-2-0-hombre-azul-66395/p;50
-2026-12-01;151552;Treme Teniguayos Timme Tf Hombre Azul;Treme;Teniguayos;80000;149000;46.3;2;https://www.tiendasbranchos.com/treme-teniguayos-timme-tf-hombre-azul-61499/p;50
-2026-12-01;159957;Puma Tenis Electrify Nitro 5 Hombre Negro;Puma;Tenis;415200;549000;24.4;2;https://www.tiendasbranchos.com/puma-tenis-electrify-nitro-5-hombre-negro-66768/p;50
-2026-12-01;157085;Skechers Tenis Go Walk Max Cushioning Hombre Beige;Skechers;Tenis;399200;529000;24.5;2;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-hombre-beige-66389/p;50
+2026-12-15;161724;Nike Teniguayo Total 90 Hombre Cafe;Nike;Teniguayos;273000;659000;58.6;8;https://www.tiendasbranchos.com/nike-teniguayo-total-90-hombre-cafe-67352/p;1
+2026-12-15;76224;Fila Botas Netball Classic Hombre Blanco;Fila;Botas;191200;269000;28.9;6;https://www.tiendasbranchos.com/fila-botas-netball-classic-hombre-blanco-46647/p;1
+2026-12-15;104906;Nike Tenis Court Vision Mid Hombre Blanco;Nike;Tenis;273000;499000;45.3;5;https://www.tiendasbranchos.com/nike-tenis-court-vision-mid-hombre-blanco-55403/p;1
+2026-12-15;137697;Fila Guayos Hyperflex Tf Hombre Verde Neon;Fila;Guayos;102000;269000;62.1;3;https://www.tiendasbranchos.com/fila-guayos-hyperflex-tf-hombre-verde-neon-58840/p;1
+2026-12-15;159524;Nike Tenis V5 Rnr Hombre Blanco;Nike;Tenis;367200;489000;24.9;4;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-hombre-blanco-66791/p;1
+2026-12-15;165255;Nike Tenis Air Zoom G.t. Hombre Negro;Nike;Tenis;231000;549000;57.9;7;https://www.tiendasbranchos.com/nike-tenis-air-zoom-g-t--hombre-negro-68635/p;1
+2026-12-15;165200;Nike Tenis Air Winflo 12 Hombre Negro;Nike;Tenis;398300;599000;33.5;8;https://www.tiendasbranchos.com/nike-tenis-air-winflo-12-hombre-negro-68045/p;1
+2026-12-15;164564;Nike Tenis Giannis Immortality 4 Hombre Gris;Nike;Tenis;273000;479000;43.0;4;https://www.tiendasbranchos.com/nike-tenis-giannis-immortality-4-hombre-gris-68250/p;1
+2026-12-15;166695;Nike Guayo Phantom 6 Low Acad Fg/mg Hombre Azul;Nike;Guayos;252000;549000;54.1;7;https://www.tiendasbranchos.com/nike-guayo-phantom-6-low-acad-fg-mg-hombre-azul-68265/p;1
+2026-12-15;165568;Reebok Botas Gx Court 75 Mid Hombre Negro;Reebok;Botas;199200;279000;28.6;7;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-negro-68614/p;1
+2026-12-15;166045;Adidas Tenis Duramo Rc2 Hombre Negro;Adidas;Tenis;237150;309000;23.3;8;https://www.tiendasbranchos.com/adidas-tenis-duramo-rc2-hombre-negro-65341/p;1
+2026-12-15;166925;Nike Tenis Killshot 2 Ltr Hombre Blanco;Nike;Tenis;252000;519000;51.4;6;https://www.tiendasbranchos.com/nike-tenis-killshot-2-ltr-hombre-blanco-68658/p;1
+2026-12-15;166526;Nike Teniguayo Maestro Academy Hombre Blanco;Nike;Teniguayos;245000;499000;50.9;10;https://www.tiendasbranchos.com/nike-teniguayo-maestro-academy-hombre-blanco-68290/p;2
+2026-12-15;164530;Nike Tenis Phantom 6 Low Hombre Blanco;Nike;Tenis;203000;559000;63.7;10;https://www.tiendasbranchos.com/nike-tenis-phantom-6-low-hombre-blanco-68649/p;2
+2026-12-15;161572;Nike Teniguayo Total 90 Hombre Dorado;Nike;Teniguayos;273000;659000;58.6;8;https://www.tiendasbranchos.com/nike-teniguayo-total-90-hombre-dorado-67351/p;2
+2026-12-15;167352;Nike Teniguayo Zoom Vapor 16 Pro Hombre Fucsia;Nike;Teniguayos;273000;599000;54.4;7;https://www.tiendasbranchos.com/nike-teniguayo-zoom-vapor-16-pro-hombre-fucsia-68299/p;2
+2026-12-15;164770;Nike Teniguayos Structure Plus Hombre Verde;Nike;Teniguayos;273000;479000;43.0;6;https://www.tiendasbranchos.com/nike-teniguayos-structure-plus-hombre-verde-68278/p;2
+2026-12-15;165497;Nike Guayo Vapor 16 Academy Fg/mg Hombre Azul;Nike;Guayos;245000;499000;50.9;8;https://www.tiendasbranchos.com/nike-guayo-vapor-16-academy-fg-mg-hombre-azul-68249/p;2
+2026-12-15;167339;Nike Tenis Nike Court Her Hombre Blanco;Nike;Tenis;203000;399000;49.1;4;https://www.tiendasbranchos.com/nike-tenis-nike-court-her-hombre-blanco-68690/p;2
+2026-12-15;167087;Reebok Tenis Nuevo Hombre Gris;Reebok;Tenis;183200;259000;29.3;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-gris-68619/p;2
+2026-12-15;166863;Reebok Tenis Verse Hombre Blanco;Reebok;Tenis;169150;219000;22.8;9;https://www.tiendasbranchos.com/reebok-tenis-verse-hombre-blanco-65874/p;2
+2026-12-15;165137;Skechers Tenis Bobs Moda Flex Hombre Gris;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-gris-68409/p;2
+2026-12-15;165428;Nike Guayo Phantom 6 High Pro Fg Hombre Azul;Nike;Guayos;343000;729000;52.9;7;https://www.tiendasbranchos.com/nike-guayo-phantom-6-high-pro-fg-hombre-azul-68275/p;2
+2026-12-15;164964;Adidas Tenis Response 2 Hombre Gris;Adidas;Tenis;288150;369000;21.9;9;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-gris-65359/p;2
+2026-12-15;166563;Nike Teniguayophantom 6 High Acad Tf Hombre Blanco;Nike;Tenis;273000;579000;52.8;7;https://www.tiendasbranchos.com/nike-teniguayophantom-6-high-acad-tf-hombre-blanco-68273/p;3
+2026-12-15;167381;Adidas Tenis Technochaos 2000 Hombre Blanco;Adidas;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/adidas-tenis-technochaos-2000-hombre-blanco-65372/p;3
+2026-12-15;165875;Adidas Tenis Barreda Decode Hombre Beige;Adidas;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-beige-65336/p;3
+2026-12-15;166259;Nike Guayo Phantom 360 Df Acad Fg Hombre Morado;Nike;Guayos;273000;569000;52.0;4;https://www.tiendasbranchos.com/nike-guayo-phantom-360-df-acad-fg-hombre-morado-68274/p;3
+2026-12-15;165335;Skechers Tenis Bobs Moda Flex - Soft Hombre Negro;Skechers;Tenis;211650;279000;24.1;6;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-soft-hombre-negro-68410/p;3
+2026-12-15;165102;Skechers Tenis Glide Step Noltek Hombre Negro;Skechers;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/skechers-tenis-glide-step-noltek-hombre-negro-68517/p;3
+2026-12-15;161701;Nike Tenis Court Shot Hombre Cafe;Nike;Tenis;234000;449000;47.9;7;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-cafe-67331/p;3
+2026-12-15;166298;Nike Tenis Quest 7 Hombre Blanco;Nike;Tenis;286300;439000;34.8;8;https://www.tiendasbranchos.com/nike-tenis-quest-7-hombre-blanco-68048/p;3
+2026-12-15;165364;Reebok Teniguayos Touch Tf Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;9;https://www.tiendasbranchos.com/reebok-teniguayos-touch-tf-hombre-negro-65870/p;3
+2026-12-15;166703;Reebok Tenis Bb 1000 Unisex Blanco;Reebok;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-blanco-65826/p;3
+2026-12-15;167009;Skechers Tenis Nampa Hombre Negro;Skechers;Tenis;194650;259000;24.8;9;https://www.tiendasbranchos.com/skechers-tenis-nampa-hombre-negro-68414/p;3
+2026-12-15;166001;Reebok Tenis Fuel Flex Run Hombre Gris;Reebok;Tenis;279200;379000;26.3;9;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-gris-68138/p;3
+2026-12-15;164375;Skechers Tenis Sport Hombre Negro;Skechers;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-negro-68168/p;4
+2026-12-15;166263;Reebok Tenis Nuevo Hombre Negro;Reebok;Tenis;183200;259000;29.3;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-negro-68613/p;4
+2026-12-15;154643;Nike Guayos Zoom Vapor 16 Academy Hombre Rojo;Nike;Guayos;168000;539000;68.8;6;https://www.tiendasbranchos.com/nike-guayos-zoom-vapor-16-academy-hombre-rojo-66065/p;4
+2026-12-15;162732;Nike Tenis Gato Hombre Negro;Nike;Tenis;210000;629000;66.6;4;https://www.tiendasbranchos.com/nike-tenis-gato-hombre-negro-68067/p;4
+2026-12-15;166151;Adidas Tenis Technochaos 2000 Hombre Gris;Adidas;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/adidas-tenis-technochaos-2000-hombre-gris-65373/p;4
+2026-12-15;166537;Reebok Teniguayos Strike Id Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-id-hombre-negro-65863/p;4
+2026-12-15;164923;Adidas Tenis Lightshift 2.0 Hombre Gris;Adidas;Tenis;279650;359000;22.1;9;https://www.tiendasbranchos.com/adidas-tenis-lightshift-2-0-hombre-gris-65352/p;4
+2026-12-15;165829;Reebok Tenis Mundo Hombre Gris;Reebok;Tenis;203150;269000;24.5;8;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-gris-65839/p;4
+2026-12-15;166185;Skechers Tenis Performancemens Hombre Negro;Skechers;Tenis;254150;329000;22.8;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-negro-68513/p;4
+2026-12-15;166051;Skechers Tenis Bobs Moda Flex - Soft Hombre Blanco;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-soft-hombre-blanco-68411/p;4
+2026-12-15;166108;Skechers Tenis Gowalkmens Hombre Azul;Skechers;Tenis;271150;349000;22.3;9;https://www.tiendasbranchos.com/skechers-tenis-gowalkmens-hombre-azul-68510/p;4
+2026-12-15;165672;Skechers Tenis Performancemens Hombre Cafe;Skechers;Tenis;254150;329000;22.8;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-cafe-68516/p;4
+2026-12-15;166731;Adidas Tenis Duramo Sl2 Hombre Morado;Adidas;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/adidas-tenis-duramo-sl2-hombre-morado-65343/p;5
+2026-12-15;164614;Reebok Tenis Nuevo Hombre Gris;Reebok;Tenis;183200;259000;29.3;7;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-gris-68617/p;5
+2026-12-15;166892;Adidas Tenis Barreda Decode Hombre Verde;Adidas;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-verde-65335/p;5
+2026-12-15;165847;Reebok Tenis Gl1100 Unisex Gris;Reebok;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/reebok-tenis-gl1100-unisex-gris-65836/p;5
+2026-12-15;164462;Adidas Guayos F50 Hyperfast Club Hombre Verde;Adidas;Guayos;254150;329000;22.8;9;https://www.tiendasbranchos.com/adidas-guayos-f50-hyperfast-club-hombre-verde-68126/p;5
+2026-12-15;165788;Reebok Tenis Mundo Hombre Blanco;Reebok;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-blanco-65840/p;5
+2026-12-15;164745;Reebok Tenis Mundo Hombre Blanco;Reebok;Tenis;203150;269000;24.5;8;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-blanco-65837/p;5
+2026-12-15;164461;Adidas Tenis Response 2 Hombre Beige;Adidas;Tenis;288150;369000;21.9;9;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-beige-65360/p;5
+2026-12-15;162989;Adidas Tenis Lightshift 2.0 Hombre Gris;Adidas;Tenis;279650;359000;22.1;9;https://www.tiendasbranchos.com/adidas-tenis-lightshift-2-0-hombre-gris-65353/p;5
+2026-12-15;164380;Skechers Tenis Sport Hombre Blanco;Skechers;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-blanco-68171/p;5
+2026-12-15;164378;Skechers Tenis Bobs Hombre Gris;Skechers;Tenis;271150;349000;22.3;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-hombre-gris-68167/p;5
+2026-12-15;164379;Skechers Tenis Sport Hombre Azul;Skechers;Tenis;220150;289000;23.8;9;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-azul-68170/p;5
+2026-12-15;154674;Nike Guayos Zm Vapor 16 Academy Hombre Rosado;Nike;Guayos;168000;499000;66.3;7;https://www.tiendasbranchos.com/nike-guayos-zm-vapor-16-academy-hombre-rosado-66022/p;6
+2026-12-15;166194;Nike Teniguayonike T90 Hombre Blanco;Nike;Tenis;273000;659000;58.6;6;https://www.tiendasbranchos.com/nike-teniguayonike-t90-hombre-blanco-68297/p;6
+2026-12-15;151918;Fila Teniguayos Ria In Hombre Blanco;Fila;Teniguayos;104300;199000;47.6;9;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-blanco-61445/p;6
+2026-12-15;156255;Nike Tenis Downshifter 14 Hombre Blanco;Nike;Tenis;258300;399000;35.3;7;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-blanco-66281/p;6
+2026-12-15;167551;Nike Tenis Run Defy Hombre Azul;Nike;Tenis;250000;329000;24.0;4;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-azul-68824/p;6
+2026-12-15;164568;Nike Guayo Superfly 10 Academy Fg Hombre Verde;Nike;Guayos;245000;559000;56.2;5;https://www.tiendasbranchos.com/nike-guayo-superfly-10-academy-fg-hombre-verde-68248/p;6
+2026-12-15;167212;Nike Teniguayozoom Vapor 16 Academy Vjr Tf Hombre Rosado;Nike;Tenis;245000;499000;50.9;5;https://www.tiendasbranchos.com/nike-teniguayozoom-vapor-16-academy-vjr-tf-hombre-rosado-68296/p;6
+2026-12-15;164839;Nike Teniguayo Zoom Vapor 16 Academy Hombre Verde;Nike;Teniguayos;245000;509000;51.9;6;https://www.tiendasbranchos.com/nike-teniguayo-zoom-vapor-16-academy-hombre-verde-68254/p;6
+2026-12-15;166779;Nike Teniguayophantom 6 Low Acad Tf Hombre Negro;Nike;Tenis;273000;479000;43.0;4;https://www.tiendasbranchos.com/nike-teniguayophantom-6-low-acad-tf-hombre-negro-68276/p;6
+2026-12-15;165215;Nike Tenis Initiator Hombre Gris;Nike;Tenis;423200;559000;24.3;8;https://www.tiendasbranchos.com/nike-tenis-initiator-hombre-gris-68232/p;6
+2026-12-15;167810;Fila Botas Ben Hi 2.0 Hombre Negro;Fila;Botas;299000;329000;9.1;9;https://www.tiendasbranchos.com/fila-botas-ben-hi-2-0-hombre-negro-65723/p;6
+2026-12-15;167978;Treme Tenis Clemer Hombre Negro;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-clemer-hombre-negro-65953/p;6
+2026-12-15;167570;Treme Tenis Reter Hombre Blanco;Treme;Tenis;169000;189000;10.6;9;https://www.tiendasbranchos.com/treme-tenis-reter-hombre-blanco-65949/p;7
+2026-12-15;167470;Treme Tenis Reter Hombre Gris;Treme;Tenis;169000;189000;10.6;9;https://www.tiendasbranchos.com/treme-tenis-reter-hombre-gris-65950/p;7
+2026-12-15;163751;Reebok Tenis Energen Run 4 Hombre Blanco;Reebok;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-blanco-65803/p;7
+2026-12-15;167609;Treme Tenis Tolder Hombre Azul;Treme;Tenis;179000;199000;10.1;9;https://www.tiendasbranchos.com/treme-tenis-tolder-hombre-azul-65959/p;7
+2026-12-15;166978;Reebok Botas Gx Court 75 Mid Hombre Negro;Reebok;Botas;199200;279000;28.6;7;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-negro-68615/p;7
+2026-12-15;159021;Treme Tenis Gorter Hombre Blanco;Treme;Tenis;80000;179000;55.3;9;https://www.tiendasbranchos.com/treme-tenis-gorter-hombre-blanco-62937/p;7
+2026-12-15;165899;Skechers Tenis Bobs Moda Flex Hombre Negro;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-negro-68408/p;7
+2026-12-15;161159;Puma Tenis Skyrocket Lite 2 Hombre Blanco;Puma;Tenis;215200;299000;28.0;9;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-blanco-67191/p;7
+2026-12-15;166102;Reebok Tenis Nuevo Hombre Blanco;Reebok;Tenis;183200;259000;29.3;6;https://www.tiendasbranchos.com/reebok-tenis-nuevo-hombre-blanco-68621/p;7
+2026-12-15;167271;Treme Tenis Lucder Hombre Gris;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-gris-66005/p;7
+2026-12-15;162147;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;8;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67260/p;7
+2026-12-15;164932;Reebok Tenis Fuel Flex Run Hombre Azul;Reebok;Tenis;279200;379000;26.3;7;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-azul-68140/p;7
+2026-12-15;166244;Reebok Teniguayos Strike Tf Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-tf-hombre-negro-65866/p;8
+2026-12-15;162496;Skechers Tenis Bobs Moda Hombre Gris;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-hombre-gris-68012/p;8
+2026-12-15;166396;Reebok Tenis Road Strider Hombre Negro;Reebok;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-negro-65853/p;8
+2026-12-15;163107;Treme Botas Ruker Hi Hombre Gris;Treme;Botas;169000;189000;10.6;9;https://www.tiendasbranchos.com/treme-botas-ruker-hi-hombre-gris-65942/p;8
+2026-12-15;156400;Fila Tenis Otnimer Hombre Negro;Fila;Tenis;100000;279000;64.2;9;https://www.tiendasbranchos.com/fila-tenis-otnimer-hombre-negro-62839/p;8
+2026-12-15;160486;Skechers Tenis Bobs Skillz Hombre Azul;Skechers;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-hombre-azul-66895/p;8
+2026-12-15;167325;Reebok Teniguayos Touch Id Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;9;https://www.tiendasbranchos.com/reebok-teniguayos-touch-id-hombre-negro-65868/p;8
+2026-12-15;166740;Reebok Tenis Fuel Flex Run Hombre Negro;Reebok;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/reebok-tenis-fuel-flex-run-hombre-negro-68137/p;8
+2026-12-15;167078;Skechers Tenis Gowalkmens Hombre Beige;Skechers;Tenis;271150;349000;22.3;9;https://www.tiendasbranchos.com/skechers-tenis-gowalkmens-hombre-beige-68511/p;8
+2026-12-15;166028;Reebok Tenis Nfx Trainer 2 Hombre Blanco;Reebok;Tenis;245650;319000;23.0;9;https://www.tiendasbranchos.com/reebok-tenis-nfx-trainer-2-hombre-blanco-65821/p;8
+2026-12-15;165636;Reebok Teniguayos Strike Id Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;8;https://www.tiendasbranchos.com/reebok-teniguayos-strike-id-hombre-negro-65862/p;8
+2026-12-15;166484;Skechers Tenis Performancemens Hombre Gris;Skechers;Tenis;254150;329000;22.8;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-gris-68514/p;8
+2026-12-15;164493;Adidas Tenis Terrex Agravic 4 Hombre Blanco;Adidas;Tenis;509150;629000;19.1;9;https://www.tiendasbranchos.com/adidas-tenis-terrex-agravic-4-hombre-blanco-65374/p;9
+2026-12-15;167262;Skechers Tenis Performancemens Hombre Azul;Skechers;Tenis;339150;429000;20.9;9;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-azul-68512/p;9
+2026-12-15;167368;Fila Botas Tercer Hi Hombre Negro;Fila;Botas;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-negro-65666/p;9
+2026-12-15;166010;Treme Tenis Rulert Hombre Blanco;Treme;Tenis;119000;139000;14.4;8;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-blanco-66000/p;9
+2026-12-15;154226;Puma Tenis Tifosi Calcio Hombre Negro;Puma;Tenis;168000;339000;50.4;9;https://www.tiendasbranchos.com/puma-tenis-tifosi-calcio-hombre-negro-65565/p;9
+2026-12-15;165485;Fila Tenis Poler Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-negro-65676/p;9
+2026-12-15;160119;Puma Tenis Park Lt Og Hombre Blanco;Puma;Tenis;263200;359000;26.7;9;https://www.tiendasbranchos.com/puma-tenis-park-lt-og-hombre-blanco-66754/p;9
+2026-12-15;153016;Adidas Tenis Runvista Hombre Negro;Adidas;Tenis;228650;299000;23.5;9;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-negro-65262/p;9
+2026-12-15;159351;Skechers Tenis Bobs Moda Flex Hombre Negro;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-negro-66825/p;9
+2026-12-15;164896;Reebok Tenis Nfx Trainer 2 Hombre Gris;Reebok;Tenis;245650;289000;15.0;9;https://www.tiendasbranchos.com/reebok-tenis-nfx-trainer-2-hombre-gris-65820/p;9
+2026-12-15;167187;Fila Tenis Breter Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-breter-hombre-negro-65573/p;9
+2026-12-15;165440;Fila Tenis Onder Hombre Negro;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-onder-hombre-negro-65672/p;9
+2026-12-15;163041;Fila Tenis Benhor Hombre Negro;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-negro-65713/p;11
+2026-12-15;158724;Treme Tenis Milyr Hombre Azul;Treme;Tenis;119200;189000;36.9;9;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-azul-62978/p;11
+2026-12-15;163012;Fila Tenis Benhor Hombre Blanco;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-blanco-65712/p;11
+2026-12-15;156824;Fila Tenis Turling Hombre Negro;Fila;Tenis;100000;269000;62.8;9;https://www.tiendasbranchos.com/fila-tenis-turling-hombre-negro-62848/p;11
+2026-12-15;142115;Fila Sandalias Monra Hombre Azul;Fila;Sandalias;79200;119000;33.4;5;https://www.tiendasbranchos.com/fila-sandalias-monra-hombre-azul-60131/p;11
+2026-12-15;160118;Fila Tenis Aerodux Hombre Negro;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-negro-63395/p;11
+2026-12-15;163021;Fila Tenis Benhor Hombre Blanco;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-benhor-hombre-blanco-65711/p;11
+2026-12-15;156648;Fila Tenis Otnimer Hombre Blanco;Fila;Tenis;100000;279000;64.2;9;https://www.tiendasbranchos.com/fila-tenis-otnimer-hombre-blanco-62840/p;11
+2026-12-15;156657;Fila Tenis Spederter Hombre Negro;Fila;Tenis;129500;289000;55.2;9;https://www.tiendasbranchos.com/fila-tenis-spederter-hombre-negro-62852/p;11
+2026-12-15;152086;Fila Guayos Tigum Fg Hombre Vinotinto;Fila;Guayos;90300;169000;46.6;9;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-vinotinto-61280/p;11
+2026-12-15;151397;Skechers Tenis Ultra Flex 3.0 Sr Hombre Blanco;Skechers;Tenis;166000;299000;44.5;9;https://www.tiendasbranchos.com/skechers-tenis-ultra-flex-3-0-sr-hombre-blanco-65186/p;11
+2026-12-15;157607;Fila Tenis Classic Dag Hombre Blanco;Fila;Tenis;125400;239000;47.5;9;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-blanco-62887/p;11
+2026-12-15;142059;Fila Sandalias Ino Hombre Azul;Fila;Sandalias;79200;119000;33.4;5;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-azul-60127/p;12
+2026-12-15;156918;Skechers Tenis Glide-step Vortex Avalin Hombre Blanco;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-glide-step-vortex-avalin-hombre-blanco-66403/p;12
+2026-12-15;156901;Skechers Tenis Bobs Skillz -fully Vital Hombre Beige;Skechers;Tenis;231200;319000;27.5;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-fully-vital-hombre-beige-66386/p;12
+2026-12-15;126465;Adidas Tenis Run 70s 2.0 Hombre Negro;Adidas;Tenis;279650;359000;22.1;9;https://www.tiendasbranchos.com/adidas-tenis-run-70s-2-0-hombre-negro-59356/p;12
+2026-12-15;135112;Adidas Tenis Eclyptix 2000 Hombre Blanco;Adidas;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/adidas-tenis-eclyptix-2000-hombre-blanco-60945/p;12
+2026-12-15;159222;Skechers Tenis Bobs Moda Flex Hombre Beige;Skechers;Tenis;211650;279000;24.1;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-moda-flex-hombre-beige-66826/p;12
+2026-12-15;157403;Fila Tenis Classic Dag Hombre Blanco;Fila;Tenis;125400;239000;47.5;9;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-blanco-62888/p;12
+2026-12-15;157538;Fila Tenis Speedrun Hombre Blanco;Fila;Tenis;173400;319000;45.6;9;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-blanco-62924/p;12
+2026-12-15;160594;Adidas Tenis Runfalcon 6 Hombre Rojo;Adidas;Tenis;239200;329000;27.3;9;https://www.tiendasbranchos.com/adidas-tenis-runfalcon-6-hombre-rojo-65363/p;12
+2026-12-15;158766;Treme Tenis Runper Hombre Blanco;Treme;Tenis;119200;189000;36.9;9;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-blanco-62967/p;12
+2026-12-15;160452;Skechers Tenis Bobs Flex - Glacial Edge Hombre Negro;Skechers;Tenis;254150;329000;22.8;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-flex-glacial-edge-hombre-negro-66891/p;12
+2026-12-15;135496;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;254150;329000;22.8;9;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-60938/p;12
+2026-12-15;159757;Skechers Tenis Go Walk Max Cushioning Flex Hombre Blanco;Skechers;Tenis;263200;359000;26.7;9;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-flex-hombre-blanco-66834/p;13
+2026-12-15;160636;Fila Tenis Aerodux Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-blanco-63397/p;13
+2026-12-15;136724;Adidas Tenis Run 70s 2.0 Hombre Blanco;Adidas;Tenis;279650;359000;22.1;9;https://www.tiendasbranchos.com/adidas-tenis-run-70s-2-0-hombre-blanco-61301/p;13
+2026-12-15;160469;Skechers Tenis Bobs Skillz Hombre Blanco;Skechers;Tenis;296650;379000;21.7;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-hombre-blanco-66896/p;13
+2026-12-15;167851;Nike Tenis Giannis Immortality 5 Hombre Verde;Nike;Tenis;320000;619000;48.3;7;https://www.tiendasbranchos.com/nike-tenis-giannis-immortality-5-hombre-verde-68838/p;13
+2026-12-15;160392;Skechers Tenis Bobs Skillz Fully Vital Hombre Negro;Skechers;Tenis;245650;319000;23.0;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-skillz-fully-vital-hombre-negro-66897/p;13
+2026-12-15;160107;Fila Tenis Flowride Hombre Gris;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-gris-63401/p;13
+2026-12-15;126107;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57619/p;13
+2026-12-15;160200;Fila Tenis Neoflex Hombre Negro;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-negro-63411/p;13
+2026-12-15;160191;Fila Tenis Aerodux Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-aerodux-hombre-blanco-63396/p;13
+2026-12-15;160209;Fila Tenis Neoflex Hombre Gris;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-gris-63410/p;13
+2026-12-15;167860;Nike Tenis Run Defy Hombre Blanco;Nike;Tenis;250000;329000;24.0;6;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-blanco-68823/p;13
+2026-12-15;160275;Fila Tenis Rapidpro Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-blanco-63405/p;14
+2026-12-15;160293;Fila Tenis Rapidpro Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-blanco-63404/p;14
+2026-12-15;167662;Nike Tenis Air Jordan Ultra Hombre Beige;Nike;Tenis;589000;629000;6.4;10;https://www.tiendasbranchos.com/nike-tenis-air-jordan-ultra-hombre-beige-68836/p;14
+2026-12-15;167771;Treme Botas Traper Hombre Negro;Treme;Botas;209000;239000;12.6;9;https://www.tiendasbranchos.com/treme-botas-traper-hombre-negro-65957/p;14
+2026-12-15;167906;Treme Botas Traper Hombre Cafe;Treme;Botas;209000;239000;12.6;9;https://www.tiendasbranchos.com/treme-botas-traper-hombre-cafe-65955/p;14
+2026-12-15;167711;Treme Botas Traper Hombre Gris;Treme;Botas;209000;239000;12.6;9;https://www.tiendasbranchos.com/treme-botas-traper-hombre-gris-65956/p;14
+2026-12-15;167512;Fila Botas Ben Hi 2.0 Hombre Verde;Fila;Botas;299000;329000;9.1;9;https://www.tiendasbranchos.com/fila-botas-ben-hi-2-0-hombre-verde-65722/p;14
+2026-12-15;167476;Treme Tenis Clemer Hombre Gris;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-clemer-hombre-gris-65954/p;14
+2026-12-15;167672;Treme Tenis Reter Hombre Negro;Treme;Tenis;169000;189000;10.6;9;https://www.tiendasbranchos.com/treme-tenis-reter-hombre-negro-65951/p;14
+2026-12-15;167526;Fila Tenis Bifer Hombre Blanco;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-bifer-hombre-blanco-65689/p;14
+2026-12-15;167783;Treme Tenis Tolder Hombre Verde;Treme;Tenis;179000;199000;10.1;9;https://www.tiendasbranchos.com/treme-tenis-tolder-hombre-verde-65960/p;14
+2026-12-15;167992;Treme Tenis Tolder Hombre Negro;Treme;Tenis;179000;199000;10.1;9;https://www.tiendasbranchos.com/treme-tenis-tolder-hombre-negro-65958/p;14
+2026-12-15;166585;Treme Tenis Lucder Hombre Negro;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-negro-66003/p;15
+2026-12-15;166217;Treme Tenis Rulert Hombre Negro;Treme;Tenis;119000;139000;14.4;9;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-negro-66001/p;15
+2026-12-15;167046;Treme Tenis Lucder Hombre Blanco;Treme;Tenis;109000;129000;15.5;9;https://www.tiendasbranchos.com/treme-tenis-lucder-hombre-blanco-66004/p;15
+2026-12-15;167172;Treme Tenis Rulert Hombre Gris;Treme;Tenis;119000;139000;14.4;9;https://www.tiendasbranchos.com/treme-tenis-rulert-hombre-gris-66002/p;15
+2026-12-15;167124;Treme Tenis Revolt Hombre Blanco;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-blanco-65994/p;15
+2026-12-15;165663;Fila Tenis Court Yerter Hombre Negro;Fila;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/fila-tenis-court-yerter-hombre-negro-65626/p;15
+2026-12-15;167237;Fila Tenis Peker Hombre Negro;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-negro-65684/p;15
+2026-12-15;165267;Fila Tenis Poler Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-blanco-65675/p;15
+2026-12-15;166678;Fila Tenis Peker Hombre Beige;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-beige-65685/p;15
+2026-12-15;166572;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-67414/p;15
+2026-12-15;167155;Fila Tenis Court Yerter Hombre Blanco;Fila;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/fila-tenis-court-yerter-hombre-blanco-65625/p;15
+2026-12-15;166413;Treme Tenis Revolt Hombre Negro;Treme;Tenis;149000;169000;11.8;9;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-negro-65996/p;15
+2026-12-15;164979;Fila Tenis Peker Hombre Gris;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-peker-hombre-gris-65683/p;16
+2026-12-15;167228;Fila Tenis Nextper Hombre Azul;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-nextper-hombre-azul-65618/p;16
+2026-12-15;165135;Fila Tenis Nextper Hombre Negro;Fila;Tenis;199000;219000;9.1;1;https://www.tiendasbranchos.com/fila-tenis-nextper-hombre-negro-65616/p;16
+2026-12-15;167309;Fila Tenis Nextper Hombre Blanco;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-nextper-hombre-blanco-65617/p;16
+2026-12-15;166875;Fila Tenis Runter Hombre Gris;Fila;Tenis;159000;179000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-gris-65603/p;16
+2026-12-15;164573;Fila Tenis Poler Hombre Azul;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-poler-hombre-azul-65677/p;16
+2026-12-15;166306;Fila Tenis Softer Hombre Gris;Fila;Tenis;199000;219000;9.1;9;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-gris-65620/p;16
+2026-12-15;163252;Adidas Tenis Adizero Sl2 Hombre Negro;Adidas;Tenis;509150;629000;19.1;9;https://www.tiendasbranchos.com/adidas-tenis-adizero-sl2-hombre-negro-65333/p;16
+2026-12-15;151813;Treme Guayos Just Fg Hombre Naranja;Treme;Guayos;54000;159000;66.0;9;https://www.tiendasbranchos.com/treme-guayos-just-fg-hombre-naranja-61520/p;16
+2026-12-15;163090;Fila Tenis Kerper Tr Hombre Negro;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-negro-65693/p;16
+2026-12-15;163080;Fila Tenis Kerper Tr Hombre Gris;Fila;Tenis;259000;289000;10.4;9;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-gris-65694/p;16
+2026-12-15;160434;Skechers Tenis Bobs B Flex 2.0 Hombre Blanco;Skechers;Tenis;254150;379000;32.9;9;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-2-0-hombre-blanco-66893/p;16
+2026-12-15;159277;Skechers Tenis Max Cushioning Glide-step Hombre Blanco;Skechers;Tenis;399200;529000;24.5;8;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-blanco-66837/p;17
+2026-12-15;126091;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;9;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57617/p;17
+2026-12-15;150163;Reebok Tenis Road Strider Hombre Azul;Reebok;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-azul-65127/p;17
+2026-12-15;150165;Reebok Tenis Road Strider Hombre Blanco;Reebok;Tenis;203150;269000;24.5;9;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-blanco-65126/p;17
+2026-12-15;160284;Fila Tenis Rapidpro Hombre Negro;Fila;Tenis;249000;279000;10.8;9;https://www.tiendasbranchos.com/fila-tenis-rapidpro-hombre-negro-63406/p;17
+2026-12-15;154174;Puma Pm Tenis Milenio Tech Hombre Blanco;Puma;Tenis;359000;389000;7.7;9;https://www.tiendasbranchos.com/puma-pm-tenis-milenio-tech-hombre-blanco-65555/p;17
+2026-12-15;166167;Fila Tenis Breter Hombre Blanco;Fila;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/fila-tenis-breter-hombre-blanco-65574/p;17
+2026-12-15;164596;Nike Tenis Lebron Witness Hombre Blanco;Nike;Tenis;234000;599000;60.9;9;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-hombre-blanco-68666/p;17
+2026-12-15;166509;Nike Tenis Nike Free 2025 Hombre Blanco;Nike;Tenis;203000;579000;64.9;9;https://www.tiendasbranchos.com/nike-tenis-nike-free-2025-hombre-blanco-68634/p;17
+2026-12-15;166315;Nike Tenis Nike Precision Hombre Blanco;Nike;Tenis;231000;459000;49.7;9;https://www.tiendasbranchos.com/nike-tenis-nike-precision-hombre-blanco-68637/p;17
+2026-12-15;166073;Nike Tenis G.t. Jump Acad Hombre Morado;Nike;Tenis;245000;529000;53.7;9;https://www.tiendasbranchos.com/nike-tenis-g-t--jump-acad-hombre-morado-68627/p;17
+2026-12-15;167283;Nike Teniguayo Superfly 10 Academy Hombre Azul;Nike;Teniguayos;245000;559000;56.2;9;https://www.tiendasbranchos.com/nike-teniguayo-superfly-10-academy-hombre-azul-68253/p;17
+2026-12-15;165449;Adidas Tenis Runvista Hombre Blanco;Adidas;Tenis;228650;299000;23.5;9;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-blanco-65366/p;18
+2026-12-15;165961;Nike Tenis Phantom 6 Low Hombre Verde;Nike;Tenis;273000;479000;43.0;9;https://www.tiendasbranchos.com/nike-tenis-phantom-6-low-hombre-verde-68632/p;18
+2026-12-15;29046;Fila Tenis Custom 2.0 Hombre Blanco;Fila;Tenis;175200;249000;29.6;9;https://www.tiendasbranchos.com/fila-tenis-custom-2-0-hombre-blanco-40374/p;18
+2026-12-15;29038;Fila Tenis Custom 2.0 Hombre Blanco;Fila;Tenis;175200;249000;29.6;9;https://www.tiendasbranchos.com/fila-tenis-custom-2-0-hombre-blanco-40372/p;18
+2026-12-15;77866;Fila Tenis Roverd Hombre Blanco;Fila;Tenis;229000;259000;11.6;9;https://www.tiendasbranchos.com/fila-tenis-roverd-hombre-blanco-46641/p;18
+2026-12-15;98807;Skechers Tenis Go Walk Flex-remark Hombre Negro;Skechers;Tenis;239000;269000;11.2;9;https://www.tiendasbranchos.com/skechers-tenis-go-walk-flex-remark-hombre-negro-54195/p;18
+2026-12-15;147459;Adidas Tenis Streettalk Hombre Blanco;Adidas;Tenis;299000;329000;9.1;9;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-blanco-63246/p;18
+2026-12-15;167218;Adidas Tenis Streettalk Hombre Negro;Adidas;Tenis;254150;329000;22.8;8;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-negro-65369/p;18
+2026-12-15;165515;Skechers Tenis Performancemens Hombre Verde;Skechers;Tenis;254150;329000;22.8;8;https://www.tiendasbranchos.com/skechers-tenis-performancemens-hombre-verde-68515/p;18
+2026-12-15;161036;Reebok Tenis Flip Charge Hombre Azul;Reebok;Tenis;194650;259000;24.8;8;https://www.tiendasbranchos.com/reebok-tenis-flip-charge-hombre-azul-65816/p;18
+2026-12-15;163602;Fila Tenis Runter Hombre Azul;Fila;Tenis;159000;179000;11.2;8;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-azul-65604/p;18
+2026-12-15;160018;Puma Tenis Shuffle Downtown Hombre Blanco;Puma;Tenis;231200;319000;27.5;8;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-hombre-blanco-66751/p;18
+2026-12-15;160872;Adidas Tenis Adizero Sl2 M Hombre Negro;Adidas;Tenis;479200;629000;23.8;8;https://www.tiendasbranchos.com/adidas-tenis-adizero-sl2-m-hombre-negro-65332/p;19
+2026-12-15;164762;Adidas Guayos Predator Club Ft Fg Hombre Negro;Adidas;Guayos;254150;329000;22.8;8;https://www.tiendasbranchos.com/adidas-guayos-predator-club-ft-fg-hombre-negro-68128/p;19
+2026-12-15;164635;Skechers Tenis Sportmens Hombre Beige;Skechers;Tenis;245650;319000;23.0;8;https://www.tiendasbranchos.com/skechers-tenis-sportmens-hombre-beige-68518/p;19
+2026-12-15;165811;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;8;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-65678/p;19
+2026-12-15;159781;Skechers Tenis Go Walk Max Cushioning Flex Hombre Negro;Skechers;Tenis;263200;359000;26.7;8;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-flex-hombre-negro-66832/p;19
+2026-12-15;158682;Reebok Semibotas Press Hombre Blanco;Reebok;Botas;188300;299000;37.0;8;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-blanco-66630/p;19
+2026-12-15;151822;Treme Guayos Just Fg Hombre Negro;Treme;Guayos;54000;159000;66.0;8;https://www.tiendasbranchos.com/treme-guayos-just-fg-hombre-negro-61521/p;19
+2026-12-15;165581;Fila Tenis Bonker Hombre Negro;Fila;Tenis;249000;279000;10.8;8;https://www.tiendasbranchos.com/fila-tenis-bonker-hombre-negro-65682/p;19
+2026-12-15;166985;Fila Tenis Softer Hombre Azul;Fila;Tenis;209000;239000;12.6;8;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-azul-65621/p;19
+2026-12-15;151736;Treme Guayos Restt Fg Hombre Plateado;Treme;Guayos;54000;149000;63.8;8;https://www.tiendasbranchos.com/treme-guayos-restt-fg-hombre-plateado-61512/p;19
+2026-12-15;151831;Treme Guayos Timme Fg Hombre Amarillo;Treme;Guayos;55000;149000;63.1;8;https://www.tiendasbranchos.com/treme-guayos-timme-fg-hombre-amarillo-61502/p;19
+2026-12-15;156027;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;190000;329000;42.2;8;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-65205/p;19
+2026-12-15;167037;Fila Tenis Softer Hombre Negro;Fila;Tenis;199000;219000;9.1;8;https://www.tiendasbranchos.com/fila-tenis-softer-hombre-negro-65619/p;21
+2026-12-15;162849;Skechers Tenis Skx Aero R Hombre Negro;Skechers;Tenis;483650;599000;19.3;8;https://www.tiendasbranchos.com/skechers-tenis-skx-aero-r-hombre-negro-68015/p;21
+2026-12-15;163071;Fila Tenis Kerper Tr Hombre Gris;Fila;Tenis;259000;289000;10.4;8;https://www.tiendasbranchos.com/fila-tenis-kerper-tr-hombre-gris-65692/p;21
+2026-12-15;126098;Fila Tenis Burter Hombre Blanco;Fila;Tenis;183200;259000;29.3;8;https://www.tiendasbranchos.com/fila-tenis-burter-hombre-blanco-57618/p;21
+2026-12-15;167246;Nike Tenis Quest 7 Hombre Negro;Nike;Tenis;286300;439000;34.8;7;https://www.tiendasbranchos.com/nike-tenis-quest-7-hombre-negro-68023/p;21
+2026-12-15;166177;Reebok Tenis Bb 1000 Unisex Verde;Reebok;Tenis;220150;289000;23.8;7;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-verde-65824/p;21
+2026-12-15;154766;Nike Teniguayos Superfly 10 Club Hombre Rosado;Nike;Teniguayos;182000;399000;54.4;7;https://www.tiendasbranchos.com/nike-teniguayos-superfly-10-club-hombre-rosado-66016/p;21
+2026-12-15;157928;Nike Tenis Killshot 2 Leather Hombre Negro;Nike;Tenis;252000;579000;56.5;7;https://www.tiendasbranchos.com/nike-tenis-killshot-2-leather-hombre-negro-66441/p;21
+2026-12-15;167140;Nike Guayo Phantom 360 Acad Hombre Blanco;Nike;Guayos;252000;549000;54.1;7;https://www.tiendasbranchos.com/nike-guayo-phantom-360-acad-hombre-blanco-68628/p;21
+2026-12-15;158158;Nike Tenis Promina Hombre Beige;Nike;Tenis;224000;399000;43.9;7;https://www.tiendasbranchos.com/nike-tenis-promina-hombre-beige-66512/p;21
+2026-12-15;154433;Nike Tenis Run Defy Hombre Blanco;Nike;Tenis;194000;329000;41.0;7;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-blanco-66090/p;21
+2026-12-15;153924;Puma Tenis Mostro Og Prime Hombre Rojo;Puma;Tenis;211000;459000;54.0;13;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-rojo-65544/p;21
+2026-12-15;167057;Nike Tenis M Nike Metro T Hombre Blanco;Nike;Tenis;231000;599000;61.4;6;https://www.tiendasbranchos.com/nike-tenis-m-nike-metro-t-hombre-blanco-68625/p;22
+2026-12-15;161897;Nike Tenis C1ty Prm Ama Hombre Cafe;Nike;Tenis;275400;659000;58.2;6;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-ama-hombre-cafe-67341/p;22
+2026-12-15;167429;Reebok Botas Gx Court 75 Mid Hombre Gris;Reebok;Botas;199200;279000;28.6;6;https://www.tiendasbranchos.com/reebok-botas-gx-court-75-mid-hombre-gris-68610/p;22
+2026-12-15;161515;Nike Tenis Court Shot Hombre Blanco;Nike;Tenis;234000;449000;47.9;6;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-blanco-67330/p;22
+2026-12-15;147124;Nike Tenis Precision Vii Hombre Blanco;Nike;Tenis;189500;399000;52.5;6;https://www.tiendasbranchos.com/nike-tenis-precision-vii-hombre-blanco-63513/p;22
+2026-12-15;162057;Nike Tenis Shox Nz Hombre Blanco;Nike;Tenis;607200;789000;23.0;6;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-blanco-67268/p;22
+2026-12-15;161587;Nike Tenis C1ty Prm Hombre Cafe;Nike;Tenis;275400;659000;58.2;5;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-hombre-cafe-67338/p;22
+2026-12-15;167912;Fila Tenis Court Samnor Hombre Negro;Fila;Tenis;269000;299000;10.0;5;https://www.tiendasbranchos.com/fila-tenis-court-samnor-hombre-negro-65719/p;22
+2026-12-15;162671;Nike Tenis Tructur 26 Hombre Blanco;Nike;Tenis;336000;789000;57.4;8;https://www.tiendasbranchos.com/nike-tenis-tructur-26-hombre-blanco-68071/p;22
+2026-12-15;154570;Nike Teniguayos Vapor 16 Club Ic Hombre Rojo;Nike;Teniguayos;126000;399000;68.4;8;https://www.tiendasbranchos.com/nike-teniguayos-vapor-16-club-ic-hombre-rojo-66014/p;22
+2026-12-15;166504;Nike Guayo Tiempo Maestro Academy Hombre Blanco;Nike;Guayos;245000;499000;50.9;4;https://www.tiendasbranchos.com/nike-guayo-tiempo-maestro-academy-hombre-blanco-68288/p;22
+2026-12-15;91243;Puma Sandalia Leadcat 2.0 Hombre Blanco;Puma;Sandalias;119200;169000;29.5;4;https://www.tiendasbranchos.com/puma-sandalia-leadcat-2-0-hombre-blanco-52821/p;22
+2026-12-15;142110;Fila Sandalias Ino Hombre Blanco;Fila;Sandalias;79200;119000;33.4;4;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-blanco-60128/p;23
+2026-12-15;76467;Fila Tenis Roverd Hombre Negro;Fila;Tenis;229000;259000;11.6;8;https://www.tiendasbranchos.com/fila-tenis-roverd-hombre-negro-46640/p;23
+2026-12-15;135109;Adidas Sandalias Adilette Lumia Hombre Beige;Adidas;Sandalias;135150;179000;24.5;4;https://www.tiendasbranchos.com/adidas-sandalias-adilette-lumia-hombre-beige-60941/p;23
+2026-12-15;164872;Nike Tenis Structure Plus Hombre Verde;Nike;Tenis;489300;929000;47.3;7;https://www.tiendasbranchos.com/nike-tenis-structure-plus-hombre-verde-68279/p;23
+2026-12-15;165223;Adidas Tenis Streettalk Hombre Blanco;Adidas;Tenis;254150;329000;22.8;7;https://www.tiendasbranchos.com/adidas-tenis-streettalk-hombre-blanco-65368/p;23
+2026-12-15;164955;Reebok Teniguayos Strike Tf Hombre Negro;Reebok;Teniguayos;169150;219000;22.8;7;https://www.tiendasbranchos.com/reebok-teniguayos-strike-tf-hombre-negro-65867/p;23
+2026-12-15;164443;Treme Tenis Revolt Hombre Negro;Treme;Tenis;149000;169000;11.8;7;https://www.tiendasbranchos.com/treme-tenis-revolt-hombre-negro-65995/p;23
+2026-12-15;152227;Treme Teniguayos Just In Hombre Blanco;Treme;Teniguayos;54000;159000;66.0;7;https://www.tiendasbranchos.com/treme-teniguayos-just-in-hombre-blanco-61524/p;23
+2026-12-15;160090;Puma Tenis X-ray 4 Lt Hombre Blanco;Puma;Tenis;271200;369000;26.5;7;https://www.tiendasbranchos.com/puma-tenis-x-ray-4-lt-hombre-blanco-66758/p;23
+2026-12-15;154842;Adidas Tenis Treadmove Hombre Morado;Adidas;Tenis;190000;329000;42.2;7;https://www.tiendasbranchos.com/adidas-tenis-treadmove-hombre-morado-65292/p;23
+2026-12-15;163754;Reebok Tenis Energen Run 4 Hombre Negro;Reebok;Tenis;211650;279000;24.1;7;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-negro-65804/p;23
+2026-12-15;159022;Treme Tenis Firter Hombre Blanco;Treme;Tenis;80000;199000;59.8;7;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-blanco-62940/p;23
+2026-12-15;163741;Reebok Tenis Energen Run 4 Hombre Azul;Reebok;Tenis;211650;279000;24.1;7;https://www.tiendasbranchos.com/reebok-tenis-energen-run-4-hombre-azul-65802/p;24
+2026-12-15;161325;Puma Botas Rebound Slam Mid Hombre Blanco;Puma;Botas;247200;339000;27.1;7;https://www.tiendasbranchos.com/puma-botas-rebound-slam-mid-hombre-blanco-67178/p;24
+2026-12-15;151610;Treme Guayos Restt Fg Hombre Blanco;Treme;Guayos;54000;149000;63.8;7;https://www.tiendasbranchos.com/treme-guayos-restt-fg-hombre-blanco-61513/p;24
+2026-12-15;160720;Skechers Tenis Go Walk Max - Maddoxx Hombre Negro;Skechers;Tenis;245650;319000;23.0;7;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-maddoxx-hombre-negro-66899/p;24
+2026-12-15;164830;Reebok Tenis Gl1100 Unisex Negro;Reebok;Tenis;296650;379000;21.7;7;https://www.tiendasbranchos.com/reebok-tenis-gl1100-unisex-negro-65835/p;24
+2026-12-15;161127;Adidas Tenis Duramo Speed 2 Hombre Azul;Adidas;Tenis;359200;479000;25.0;7;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-hombre-azul-65345/p;24
+2026-12-15;165620;Fila Tenis Misper Hombre Blanco;Fila;Tenis;239000;269000;11.2;7;https://www.tiendasbranchos.com/fila-tenis-misper-hombre-blanco-65680/p;24
+2026-12-15;136647;Adidas Tenis Eclyptix 2000 Hombre Negro;Adidas;Tenis;239200;329000;27.3;7;https://www.tiendasbranchos.com/adidas-tenis-eclyptix-2000-hombre-negro-61300/p;24
+2026-12-15;157204;Fila Tenis Sulver Hombre Negro;Fila;Tenis;143400;269000;46.7;7;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-negro-62931/p;24
+2026-12-15;157379;Fila Tenis Classic Dag Hombre Negro;Fila;Tenis;125400;239000;47.5;7;https://www.tiendasbranchos.com/fila-tenis-classic-dag-hombre-negro-62886/p;24
+2026-12-15;157231;Fila Tenis Speedrun Hombre Gris;Fila;Tenis;173400;319000;45.6;7;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-gris-62925/p;24
+2026-12-15;152017;Fila Guayos Ria Fg Hombre Azul;Fila;Guayos;104300;199000;47.6;7;https://www.tiendasbranchos.com/fila-guayos-ria-fg-hombre-azul-61273/p;24
+2026-12-15;150154;Reebok Tenis Road Strider Hombre Negro;Reebok;Tenis;203150;269000;24.5;7;https://www.tiendasbranchos.com/reebok-tenis-road-strider-hombre-negro-65125/p;25
+2026-12-15;160820;Skechers Tenis Hotshot Hi Hombre Beige;Skechers;Tenis;271150;349000;22.3;7;https://www.tiendasbranchos.com/skechers-tenis-hotshot-hi-hombre-beige-66909/p;25
+2026-12-15;157560;Reebok Semibotas Press Hombre Blanco;Reebok;Botas;188300;299000;37.0;7;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-blanco-66627/p;25
+2026-12-15;158715;Treme Tenis Milyr Hombre Gris;Treme;Tenis;119200;189000;36.9;7;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-gris-62977/p;25
+2026-12-15;160182;Fila Botas Trailstorm Hombre Azul;Fila;Botas;299000;329000;9.1;7;https://www.tiendasbranchos.com/fila-botas-trailstorm-hombre-azul-63392/p;25
+2026-12-15;160251;Fila Botas Trailstorm Hombre Verde;Fila;Botas;299000;329000;9.1;7;https://www.tiendasbranchos.com/fila-botas-trailstorm-hombre-verde-63394/p;25
+2026-12-15;164099;Adidas Tenis Supernova Glide Hombre Morado;Adidas;Tenis;534650;659000;18.9;7;https://www.tiendasbranchos.com/adidas-tenis-supernova-glide-hombre-morado-65371/p;25
+2026-12-15;166366;Fila Tenis Bonker Hombre Blanco;Fila;Tenis;249000;279000;10.8;7;https://www.tiendasbranchos.com/fila-tenis-bonker-hombre-blanco-65681/p;25
+2026-12-15;164862;Fila Tenis Onder Hombre Gris;Fila;Tenis;199000;219000;9.1;7;https://www.tiendasbranchos.com/fila-tenis-onder-hombre-gris-65673/p;25
+2026-12-15;158795;Skechers Tenis Bobs B Flex Hombre Azul;Skechers;Tenis;239200;329000;27.3;7;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-hombre-azul-66824/p;25
+2026-12-15;165072;Nike Tenis Jordan Mvp 92_ Hombre Rojo;Nike;Tenis;343000;799000;57.1;3;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92_-hombre-rojo-68653/p;25
+2026-12-15;154375;Nike Teniguayos Vapor 16 Academy Hombre Rosado;Nike;Teniguayos;174000;509000;65.8;6;https://www.tiendasbranchos.com/nike-teniguayos-vapor-16-academy-hombre-rosado-66034/p;25
+2026-12-15;161989;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;328300;499000;34.2;6;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-67253/p;26
+2026-12-15;162130;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;6;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67257/p;26
+2026-12-15;156105;Nike Tenis Downshifter 14 Hombre Blanco;Nike;Tenis;258300;399000;35.3;6;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-blanco-66280/p;26
+2026-12-15;159006;Nike Tenis Zoom Pegasus 42 Hombre Verde;Nike;Tenis;524300;799000;34.4;6;https://www.tiendasbranchos.com/nike-tenis-zoom-pegasus-42-hombre-verde-66574/p;26
+2026-12-15;159086;Adidas Tenis Duramo Sl2 Hombre Blanco;Adidas;Tenis;279200;379000;26.3;6;https://www.tiendasbranchos.com/adidas-tenis-duramo-sl2-hombre-blanco-65342/p;26
+2026-12-15;159001;Nike Tenis Reactx Pegasus Trail 5 Hombre Blanco;Nike;Tenis;379500;979000;61.2;3;https://www.tiendasbranchos.com/nike-tenis-reactx-pegasus-trail-5-hombre-blanco-66507/p;26
+2026-12-15;156200;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;328300;499000;34.2;6;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-66270/p;26
+2026-12-15;165837;Nike Tenis Nike Gato Mm Hombre Vinotinto;Nike;Tenis;245000;629000;61.0;5;https://www.tiendasbranchos.com/nike-tenis-nike-gato-mm-hombre-vinotinto-68292/p;26
+2026-12-15;161970;Nike Tenis G.t. Hustle Academy Hombre Azul;Nike;Tenis;273000;529000;48.4;5;https://www.tiendasbranchos.com/nike-tenis-g-t--hustle-academy-hombre-azul-67325/p;26
+2026-12-15;157999;Nike Killshot 2 Leather Hombre Beige;Nike;Tenis;220000;579000;62.0;7;https://www.tiendasbranchos.com/nike-killshot-2-leather-hombre-beige-66443/p;26
+2026-12-15;158108;Nike Tenis Court Vision Lo Sc Hombre Beige;Nike;Tenis;252000;429000;41.3;7;https://www.tiendasbranchos.com/nike-tenis-court-vision-lo-sc-hombre-beige-66557/p;26
+2026-12-15;145630;Reebok Bb 1000 Hombre Negro;Reebok;Tenis;199200;279000;28.6;7;https://www.tiendasbranchos.com/reebok-bb-1000-hombre-negro-63339/p;26
+2026-12-15;161267;Puma Tenis Milenio Tech Lt Hombre Gris;Puma;Tenis;247200;339000;27.1;9;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-lt-hombre-gris-67176/p;27
+2026-12-15;165681;Nike Tenis Downshifter 14 Hombre Negro;Nike;Tenis;258300;399000;35.3;4;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-negro-68289/p;27
+2026-12-15;166783;Reebok Tenis Bb 1000 Unisex Negro;Reebok;Tenis;220150;289000;23.8;6;https://www.tiendasbranchos.com/reebok-tenis-bb-1000-unisex-negro-65825/p;27
+2026-12-15;165111;Nike Tenis Shox Nz Hombre Blanco;Nike;Tenis;343000;779000;56.0;4;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-blanco-68230/p;27
+2026-12-15;166641;Adidas Tenis Terrex Tracefinder 2 Hombre Gris;Adidas;Tenis;288150;369000;21.9;6;https://www.tiendasbranchos.com/adidas-tenis-terrex-tracefinder-2-hombre-gris-65378/p;27
+2026-12-15;151858;Fila Teniguayos Ria In Hombre Negro;Fila;Teniguayos;104300;199000;47.6;6;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-negro-61446/p;27
+2026-12-15;164381;Skechers Tenis Sport Hombre Negro;Skechers;Tenis;220150;289000;23.8;6;https://www.tiendasbranchos.com/skechers-tenis-sport-hombre-negro-68169/p;27
+2026-12-15;157412;Fila Tenis Sulver Hombre Azul;Fila;Tenis;143400;269000;46.7;6;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-azul-62930/p;27
+2026-12-15;161393;Adidas Tenis Courtwave Hombre Blanco;Adidas;Tenis;228650;289000;20.9;6;https://www.tiendasbranchos.com/adidas-tenis-courtwave-hombre-blanco-65339/p;27
+2026-12-15;160770;Skechers Tenis League - Consulate Hombre Blanco;Skechers;Tenis;228650;299000;23.5;6;https://www.tiendasbranchos.com/skechers-tenis-league-consulate-hombre-blanco-66907/p;27
+2026-12-15;167579;Nike Sandalias Marina Hombre Verde;Nike;Sandalias;135000;169000;20.1;2;https://www.tiendasbranchos.com/nike-sandalias-marina-hombre-verde-68833/p;27
+2026-12-15;160847;Adidas Guayos Predator Club Fg/mg Unisex Blanco;Adidas;Guayos;239200;329000;27.3;6;https://www.tiendasbranchos.com/adidas-guayos-predator-club-fg-mg-unisex-blanco-67231/p;27
+2026-12-15;161355;Puma Botas Rebound Slam Mid Hombre Negro;Puma;Botas;247200;339000;27.1;6;https://www.tiendasbranchos.com/puma-botas-rebound-slam-mid-hombre-negro-67177/p;28
+2026-12-15;163130;Treme Botas Ruker Hi Hombre Negro;Treme;Botas;169000;189000;10.6;6;https://www.tiendasbranchos.com/treme-botas-ruker-hi-hombre-negro-65941/p;28
+2026-12-15;161226;Puma Tenis Milenio Tech Hombre Blanco;Puma;Tenis;287200;389000;26.2;8;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-hombre-blanco-67170/p;28
+2026-12-15;161185;Puma Tenis Pounce Lite 2 Hombre Negro;Puma;Tenis;239200;329000;27.3;4;https://www.tiendasbranchos.com/puma-tenis-pounce-lite-2-hombre-negro-67188/p;28
+2026-12-15;161063;Reebok Tenis Zig Futaura Hombre Gris;Reebok;Tenis;279650;359000;22.1;6;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-gris-65878/p;28
+2026-12-15;152026;Fila Guayos Drad Fg Hombre Negro;Fila;Guayos;104300;209000;50.1;6;https://www.tiendasbranchos.com/fila-guayos-drad-fg-hombre-negro-61266/p;28
+2026-12-15;157040;Skechers Tenis Go Run Consistent 2.0 Hombre Azul;Skechers;Tenis;255200;349000;26.9;6;https://www.tiendasbranchos.com/skechers-tenis-go-run-consistent-2-0-hombre-azul-66398/p;28
+2026-12-15;156701;Fila Tenis Camder Hombre Verde;Fila;Tenis;155400;289000;46.2;6;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-verde-62841/p;28
+2026-12-15;137756;Fila Guayos Futurestrider Hombre Multicolor;Fila;Guayos;102000;269000;62.1;6;https://www.tiendasbranchos.com/fila-guayos-futurestrider-hombre-multicolor-58830/p;28
+2026-12-15;137029;Adidas Tenis Duramo Speed 2 M Hombre Negro;Adidas;Tenis;359200;479000;25.0;6;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-m-hombre-negro-61297/p;28
+2026-12-15;156751;Fila Tenis Camder Hombre Gris;Fila;Tenis;155400;289000;46.2;6;https://www.tiendasbranchos.com/fila-tenis-camder-hombre-gris-62842/p;28
+2026-12-15;137854;Fila Guayos Futurestrider Hombre Multicolor;Fila;Guayos;102000;269000;62.1;6;https://www.tiendasbranchos.com/fila-guayos-futurestrider-hombre-multicolor-58829/p;28
+2026-12-15;157255;Fila Tenis Roll Hombre Gris;Fila;Tenis;155400;289000;46.2;6;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-gris-62874/p;29
+2026-12-15;157023;Skechers Tenis Run Consistent 2.0 Hombre Blanco;Skechers;Tenis;231200;319000;27.5;6;https://www.tiendasbranchos.com/skechers-tenis-run-consistent-2-0-hombre-blanco-66396/p;29
+2026-12-15;160302;Fila Tenis Flowride Hombre Gris;Fila;Tenis;249000;279000;10.8;6;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-gris-63402/p;29
+2026-12-15;157547;Skechers Tenis Viper Court Rally Hombre Blanco;Skechers;Tenis;303200;409000;25.9;6;https://www.tiendasbranchos.com/skechers-tenis-viper-court-rally-hombre-blanco-66410/p;29
+2026-12-15;158917;Adidas Tenis Duramo Speed 2 Hombre Blanco;Adidas;Tenis;359200;479000;25.0;6;https://www.tiendasbranchos.com/adidas-tenis-duramo-speed-2-hombre-blanco-65344/p;29
+2026-12-15;160117;Fila Tenis Neoflex Hombre Negro;Fila;Tenis;239000;269000;11.2;6;https://www.tiendasbranchos.com/fila-tenis-neoflex-hombre-negro-63412/p;29
+2026-12-15;160802;Skechers Tenis Hotshot Hi Hombre Negro;Skechers;Tenis;271150;349000;22.3;6;https://www.tiendasbranchos.com/skechers-tenis-hotshot-hi-hombre-negro-66908/p;29
+2026-12-15;159720;Skechers Tenis Arch Fit Glide-step Wave Hombre Blanco;Skechers;Tenis;399200;529000;24.5;6;https://www.tiendasbranchos.com/skechers-tenis-arch-fit-glide-step-wave-hombre-blanco-66839/p;29
+2026-12-15;152125;Fila Guayos Drad Fg Hombre Azul;Fila;Guayos;104300;209000;50.1;6;https://www.tiendasbranchos.com/fila-guayos-drad-fg-hombre-azul-61267/p;29
+2026-12-15;159326;Skechers Tenis Max Cushioning Glide-step Hombre Negro;Skechers;Tenis;399200;529000;24.5;6;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-negro-66835/p;29
+2026-12-15;162030;Nike Tenis Revolution 8 Hombre Negro;Nike;Tenis;263200;359000;26.7;5;https://www.tiendasbranchos.com/nike-tenis-revolution-8-hombre-negro-67256/p;29
+2026-12-15;166519;Nike Tenis Initiator Hombre Blanco;Nike;Tenis;423200;559000;24.3;5;https://www.tiendasbranchos.com/nike-tenis-initiator-hombre-blanco-68233/p;29
+2026-12-15;158417;Nike Tenis Run Defy Hombre Blanco;Nike;Tenis;154000;329000;53.2;5;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-blanco-66546/p;30
+2026-12-15;162129;Nike Tenis Vomero 18 Hombre Gris;Nike;Tenis;552300;819000;32.6;5;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-gris-67258/p;30
+2026-12-15;162115;Nike Tenis Vomero 18 Hombre Blanco;Nike;Tenis;552300;819000;32.6;5;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-blanco-67261/p;30
+2026-12-15;165173;Nike Tenis Nike Acg Pegas Hombre Blanco;Nike;Tenis;343000;799000;57.1;6;https://www.tiendasbranchos.com/nike-tenis-nike-acg-pegas-hombre-blanco-68697/p;30
+2026-12-15;158299;Nike Tenis Court Shot Hombre Blanco;Nike;Tenis;234000;449000;47.9;6;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-blanco-66511/p;30
+2026-12-15;142130;Fila Sandalias Monra Hombre Negro;Fila;Sandalias;79200;119000;33.4;3;https://www.tiendasbranchos.com/fila-sandalias-monra-hombre-negro-60130/p;30
+2026-12-15;147524;Nike Tenis G.t.hustle Academy Hombre Blanco;Nike;Tenis;234000;529000;55.8;3;https://www.tiendasbranchos.com/nike-tenis-g-t-hustle-academy-hombre-blanco-63540/p;30
+2026-12-15;106998;Skechers Tenis Go Walk Flex-remark Hombre Blanco;Skechers;Tenis;160000;299000;46.5;6;https://www.tiendasbranchos.com/skechers-tenis-go-walk-flex-remark-hombre-blanco-55462/p;30
+2026-12-15;167361;Nike Tenis Lebron Witness Ix Hombre Amarillo;Nike;Tenis;216000;569000;62.0;4;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-ix-hombre-amarillo-68282/p;30
+2026-12-15;164739;Nike Tenis Gato Mop1 Hombre Azul;Nike;Tenis;203000;399000;49.1;4;https://www.tiendasbranchos.com/nike-tenis-gato-mop1-hombre-azul-68301/p;30
+2026-12-15;166758;Nike Tenis Nike Court Her Hombre Blanco;Nike;Tenis;203000;399000;49.1;4;https://www.tiendasbranchos.com/nike-tenis-nike-court-her-hombre-blanco-68633/p;30
+2026-12-15;166938;Nike Tenis Shox Ride 2 Prm Mop1 Hombre Blanco;Nike;Tenis;489300;969000;49.5;4;https://www.tiendasbranchos.com/nike-tenis-shox-ride-2-prm-mop1-hombre-blanco-68300/p;30
+2026-12-15;161982;Nike Tenis Jordan Trunner Hombre Beige;Nike;Tenis;273000;629000;56.6;4;https://www.tiendasbranchos.com/nike-tenis-jordan-trunner-hombre-beige-67367/p;31
+2026-12-15;165284;Nike Tenis Nike Zoom Vome Hombre Negro;Nike;Tenis;559300;929000;39.8;4;https://www.tiendasbranchos.com/nike-tenis-nike-zoom-vome-hombre-negro-68678/p;31
+2026-12-15;154706;Nike Botas Precision 8 Mid Hombre Negro;Nike;Botas;300300;459000;34.6;4;https://www.tiendasbranchos.com/nike-botas-precision-8-mid-hombre-negro-66093/p;31
+2026-12-15;167704;Nike Tenis Air Jordan 1 Low Se Dnm Hombre Azul;Nike;Tenis;480000;619000;22.5;4;https://www.tiendasbranchos.com/nike-tenis-air-jordan-1-low-se-dnm-hombre-azul-68820/p;31
+2026-12-15;164350;Fila Botas Tercer Hi Hombre Blanco;Fila;Botas;239000;269000;11.2;5;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-blanco-65668/p;31
+2026-12-15;167103;Adidas Teniguayo Predator Club Ft Fg Hombre Negro;Adidas;Teniguayos;254150;329000;22.8;5;https://www.tiendasbranchos.com/adidas-teniguayo-predator-club-ft-fg-hombre-negro-68129/p;31
+2026-12-15;164304;Reebok Tenis Mundo Hombre Negro;Reebok;Tenis;203150;269000;24.5;5;https://www.tiendasbranchos.com/reebok-tenis-mundo-hombre-negro-65838/p;31
+2026-12-15;160738;Skechers Tenis League - Consulate Hombre Blanco;Skechers;Tenis;228650;299000;23.5;5;https://www.tiendasbranchos.com/skechers-tenis-league-consulate-hombre-blanco-66906/p;31
+2026-12-15;153417;Adidas Tenis Groundpulse Hombre Negro;Adidas;Tenis;209000;359000;41.8;5;https://www.tiendasbranchos.com/adidas-tenis-groundpulse-hombre-negro-65203/p;31
+2026-12-15;151939;Fila Teniguayos Ria In Hombre Azul;Fila;Teniguayos;104300;199000;47.6;5;https://www.tiendasbranchos.com/fila-teniguayos-ria-in-hombre-azul-61447/p;31
+2026-12-15;158313;Nike Tenis Flex Train Hombre Blanco;Nike;Tenis;245000;459000;46.6;5;https://www.tiendasbranchos.com/nike-tenis-flex-train-hombre-blanco-66565/p;31
+2026-12-15;161160;Puma Tenis Skyrocket Lite 2 Hombre Azul;Puma;Tenis;215200;299000;28.0;5;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-azul-67186/p;31
+2026-12-15;158963;Treme Tenis Firter Hombre Gris;Treme;Tenis;80000;199000;59.8;5;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-gris-62939/p;32
+2026-12-15;156623;Fila Tenis Naster 2.0 Hombre Blanco;Fila;Tenis;124500;279000;55.4;5;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-blanco-62861/p;32
+2026-12-15;154183;Skechers Tenis X 92 Hombre Azul;Skechers;Tenis;173400;319000;45.6;5;https://www.tiendasbranchos.com/skechers-tenis-x-92-hombre-azul-66193/p;32
+2026-12-15;157550;Reebok Semibotas Press Hombre Rojo;Reebok;Botas;188300;299000;37.0;5;https://www.tiendasbranchos.com/reebok-semibotas-press-hombre-rojo-66628/p;32
+2026-12-15;157709;Treme Tenis 8 Air Hombre Blanco;Treme;Tenis;80000;199000;59.8;5;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-blanco-63456/p;32
+2026-12-15;163062;Fila Tenis Firmer Hombre Gris;Fila;Tenis;159000;179000;11.2;5;https://www.tiendasbranchos.com/fila-tenis-firmer-hombre-gris-65615/p;32
+2026-12-15;160754;Skechers Tenis Max Run - Altura Hombre Negro;Skechers;Tenis;364650;459000;20.6;5;https://www.tiendasbranchos.com/skechers-tenis-max-run-altura-hombre-negro-66902/p;32
+2026-12-15;161053;Reebok Tenis Zig Futaura Hombre Azul;Reebok;Tenis;279650;359000;22.1;5;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-azul-65880/p;32
+2026-12-15;158749;Treme Tenis Gorter Hombre Blanco;Treme;Tenis;80000;179000;55.3;5;https://www.tiendasbranchos.com/treme-tenis-gorter-hombre-blanco-62935/p;32
+2026-12-15;137570;Fila Guayos Windforce Hombre Amarillo;Fila;Guayos;79000;209000;62.2;5;https://www.tiendasbranchos.com/fila-guayos-windforce-hombre-amarillo-58873/p;32
+2026-12-15;157221;Fila Tenis Speedrun Hombre Negro;Fila;Tenis;173400;319000;45.6;5;https://www.tiendasbranchos.com/fila-tenis-speedrun-hombre-negro-62923/p;32
+2026-12-15;160986;Skechers Tenis Arch Fit Glide-step Wave Hombre Negro;Skechers;Tenis;424150;529000;19.8;5;https://www.tiendasbranchos.com/skechers-tenis-arch-fit-glide-step-wave-hombre-negro-66904/p;32
+2026-12-15;144749;Adidas Tenis Barreda Decode Hombre Blanco;Adidas;Tenis;288150;369000;21.9;5;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-blanco-63015/p;33
+2026-12-15;156961;Skechers Tenis Ridge Oak Hombre Negro;Skechers;Tenis;231200;319000;27.5;5;https://www.tiendasbranchos.com/skechers-tenis-ridge-oak-hombre-negro-66406/p;33
+2026-12-15;157113;Skechers Tenis Max Cushioning Endeavour Hombre Negro;Skechers;Tenis;319200;459000;30.5;5;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-endeavour-hombre-negro-66391/p;33
+2026-12-15;158804;Skechers Tenis Bobs B Flex Hombre Negro;Skechers;Tenis;239200;329000;27.3;5;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-hombre-negro-66823/p;33
+2026-12-15;158775;Treme Tenis Runper Hombre Gris;Treme;Tenis;119200;189000;36.9;5;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-gris-62969/p;33
+2026-12-15;157013;Skechers Tenis Summits - Eckler Hombre Negro;Skechers;Tenis;231200;319000;27.5;5;https://www.tiendasbranchos.com/skechers-tenis-summits-eckler-hombre-negro-66405/p;33
+2026-12-15;160729;Skechers Tenis Max Run Hombre Beige;Skechers;Tenis;415650;519000;19.9;5;https://www.tiendasbranchos.com/skechers-tenis-max-run-hombre-beige-66901/p;33
+2026-12-15;165820;Fila Tenis Onder Hombre Blanco;Fila;Tenis;199000;219000;9.1;5;https://www.tiendasbranchos.com/fila-tenis-onder-hombre-blanco-65674/p;33
+2026-12-15;153879;Puma Tenis Mostro Og Prime Hombre Negro;Puma;Tenis;211000;459000;54.0;8;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-negro-65545/p;33
+2026-12-15;153858;Puma Tenis Mostro Og Prime Hombre Negro;Puma;Tenis;211000;459000;54.0;8;https://www.tiendasbranchos.com/puma-tenis-mostro-og-prime-hombre-negro-65543/p;33
+2026-12-15;165995;Nike Tenis Structure 26 Hombre Blanco;Nike;Tenis;336000;789000;57.4;3;https://www.tiendasbranchos.com/nike-tenis-structure-26-hombre-blanco-68264/p;33
+2026-12-15;162093;Nike Tenis V5 Rnr Ctbs Hombre Blanco;Nike;Tenis;383200;509000;24.7;4;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-ctbs-hombre-blanco-67272/p;33
+2026-12-15;154872;Nike Teniguayos Superfly 10 Club Hombre Rosado;Nike;Teniguayos;131000;399000;67.2;3;https://www.tiendasbranchos.com/nike-teniguayos-superfly-10-club-hombre-rosado-66018/p;34
+2026-12-15;154523;Nike Guayos Superfly 10 Club Fg/mg Hombre Rosado;Nike;Guayos;128000;399000;67.9;5;https://www.tiendasbranchos.com/nike-guayos-superfly-10-club-fg-mg-hombre-rosado-66037/p;34
+2026-12-15;154396;Nike Teniguayos Superly 10 Academy Hombre Rosado;Nike;Teniguayos;184000;559000;67.1;3;https://www.tiendasbranchos.com/nike-teniguayos-superly-10-academy-hombre-rosado-66013/p;34
+2026-12-15;161768;Nike Tenis G.t. Jump Academy Hombre Blanco;Nike;Tenis;245000;529000;53.7;5;https://www.tiendasbranchos.com/nike-tenis-g-t--jump-academy-hombre-blanco-67333/p;34
+2026-12-15;158203;Nike Tenis Initiator Hombre Beige;Nike;Tenis;423200;549000;22.9;4;https://www.tiendasbranchos.com/nike-tenis-initiator-hombre-beige-66548/p;34
+2026-12-15;154602;Nike Guayos Vapor 16 Club Fg/mg Hombre Rosado;Nike;Guayos;108000;349000;69.1;5;https://www.tiendasbranchos.com/nike-guayos-vapor-16-club-fg-mg-hombre-rosado-66020/p;34
+2026-12-15;156440;Puma Sandalias Leadcat 2.0 Hombre Rosado;Puma;Sandalias;74500;169000;55.9;3;https://www.tiendasbranchos.com/puma-sandalias-leadcat-2-0-hombre-rosado-66250/p;34
+2026-12-15;158382;Nike V2k Run Hombre Verde;Nike;Tenis;440300;849000;48.1;3;https://www.tiendasbranchos.com/nike-v2k-run-hombre-verde-66528/p;34
+2026-12-15;161978;Nike Tenis G.t. Hustle Academy Hombre Morado;Nike;Tenis;273000;529000;48.4;2;https://www.tiendasbranchos.com/nike-tenis-g-t--hustle-academy-hombre-morado-67326/p;34
+2026-12-15;160167;Fila Tenis Flowride Hombre Negro;Fila;Tenis;249000;279000;10.8;4;https://www.tiendasbranchos.com/fila-tenis-flowride-hombre-negro-63403/p;34
+2026-12-15;167717;Nike Tenis Sb Dunk Low Pro Aa Hombre Negro;Nike;Tenis;480000;679000;29.3;2;https://www.tiendasbranchos.com/nike-tenis-sb-dunk-low-pro-aa-hombre-negro-68821/p;34
+2026-12-15;161342;Puma Tenis Softride Escalade Reflect-x Hombre Negro;Puma;Tenis;295200;399000;26.0;4;https://www.tiendasbranchos.com/puma-tenis-softride-escalade-reflect-x-hombre-negro-67181/p;34
+2026-12-15;145721;Reebok Bb 1000 Hombre Blanco;Reebok;Tenis;199200;279000;28.6;5;https://www.tiendasbranchos.com/reebok-bb-1000-hombre-blanco-63340/p;35
+2026-12-15;165856;Skechers Tenis Uno Lite 2 Hombre Negro;Skechers;Tenis;194650;259000;24.8;4;https://www.tiendasbranchos.com/skechers-tenis-uno-lite-2-hombre-negro-68412/p;35
+2026-12-15;162576;Reebok Tenis Verse Hombre Azul;Reebok;Tenis;169150;219000;22.8;4;https://www.tiendasbranchos.com/reebok-tenis-verse-hombre-azul-65872/p;35
+2026-12-15;160915;Adidas Tenis Terrex Rockadia M Hombre Negro;Adidas;Tenis;239200;329000;27.3;4;https://www.tiendasbranchos.com/adidas-tenis-terrex-rockadia-m-hombre-negro-65377/p;35
+2026-12-15;161158;Puma Tenis Skyrocket Lite 2 Hombre Negro;Puma;Tenis;215200;299000;28.0;4;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-negro-67165/p;35
+2026-12-15;151905;Fila Teniguayos Tigum In Hombre Vinotinto;Fila;Teniguayos;90300;169000;46.6;4;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-vinotinto-61450/p;35
+2026-12-15;160585;Adidas Tenis Response Runner 2 Hombre Negro;Adidas;Tenis;175200;249000;29.6;4;https://www.tiendasbranchos.com/adidas-tenis-response-runner-2-hombre-negro-65382/p;35
+2026-12-15;153224;Treme Sandalias Kert Hombre Cafe;Treme;Sandalias;68000;199000;65.8;4;https://www.tiendasbranchos.com/treme-sandalias-kert-hombre-cafe-62947/p;35
+2026-12-15;161506;Adidas Tenis Barreda Decode Hombre Negro;Adidas;Tenis;296650;379000;21.7;4;https://www.tiendasbranchos.com/adidas-tenis-barreda-decode-hombre-negro-65334/p;35
+2026-12-15;160606;Adidas Tenis Galaxy 8 Hombre Gris;Adidas;Tenis;223200;309000;27.8;4;https://www.tiendasbranchos.com/adidas-tenis-galaxy-8-hombre-gris-65346/p;35
+2026-12-15;151966;Treme Teniguayos Just Tf Hombre Naranja;Treme;Teniguayos;54000;159000;66.0;4;https://www.tiendasbranchos.com/treme-teniguayos-just-tf-hombre-naranja-61517/p;35
+2026-12-15;160063;Puma Tenis Park Lt Og Hombre Negro;Puma;Tenis;263200;359000;26.7;4;https://www.tiendasbranchos.com/puma-tenis-park-lt-og-hombre-negro-66755/p;35
+2026-12-15;151786;Treme Guayos Timme Fg Hombre Negro;Treme;Guayos;55000;149000;63.1;4;https://www.tiendasbranchos.com/treme-guayos-timme-fg-hombre-negro-61503/p;36
+2026-12-15;163626;Fila Tenis Runter Hombre Negro;Fila;Tenis;159000;179000;11.2;4;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-negro-65605/p;36
+2026-12-15;166624;Fila Botas Tercer Hi Hombre Negro;Fila;Botas;239000;269000;11.2;4;https://www.tiendasbranchos.com/fila-botas-tercer-hi-hombre-negro-65667/p;36
+2026-12-15;135137;Adidas Tenis Barreda Hombre Negro;Adidas;Tenis;239200;329000;27.3;4;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-negro-60943/p;36
+2026-12-15;157343;Fila Tenis Fasher Hombre Blanco;Fila;Tenis;131400;249000;47.2;4;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-blanco-62881/p;36
+2026-12-15;159791;Skechers Tenis Max Cushioning Glide-step Hombre Cafe;Skechers;Tenis;399200;529000;24.5;4;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-cafe-66836/p;36
+2026-12-15;161005;Reebok Tenis Zig Futaura Hombre Blanco;Reebok;Tenis;279650;359000;22.1;4;https://www.tiendasbranchos.com/reebok-tenis-zig-futaura-hombre-blanco-65881/p;36
+2026-12-15;157496;Treme Tenis 8 Air Hombre Negro;Treme;Tenis;80000;199000;59.8;4;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-negro-63455/p;36
+2026-12-15;152008;Fila Guayos Tigum Fg Hombre Verde;Fila;Guayos;90300;169000;46.6;4;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-verde-61281/p;36
+2026-12-15;152077;Fila Guayos Tigum Fg Hombre Negro;Fila;Guayos;90300;169000;46.6;4;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-negro-61279/p;36
+2026-12-15;157273;Fila Tenis Roll Hombre Blanco;Fila;Tenis;155400;289000;46.2;4;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-blanco-62876/p;36
+2026-12-15;152035;Fila Guayos Drad Fg Hombre Gris;Fila;Guayos;104300;209000;50.1;4;https://www.tiendasbranchos.com/fila-guayos-drad-fg-hombre-gris-61265/p;36
+2026-12-15;157710;Treme Tenis Milyr Hombre Negro;Treme;Tenis;119200;189000;36.9;4;https://www.tiendasbranchos.com/treme-tenis-milyr-hombre-negro-62976/p;37
+2026-12-15;159293;Skechers Tenis Bobs Arc Waves 2.0 Hombre Beige;Skechers;Tenis;239200;329000;27.3;4;https://www.tiendasbranchos.com/skechers-tenis-bobs-arc-waves-2-0-hombre-beige-66828/p;37
+2026-12-15;164219;Puma Tenis Maxima Pro Hombre Negro;Puma;Tenis;375200;499000;24.8;4;https://www.tiendasbranchos.com/puma-tenis-maxima-pro-hombre-negro-67285/p;37
+2026-12-15;160987;"Skechers Tenis D""lites Hiker Hombre Beige";Skechers;Tenis;415650;519000;19.9;4;https://www.tiendasbranchos.com/skechers-tenis-d-lites-hiker-hombre-beige-66905/p;37
+2026-12-15;159664;Skechers Tenis Max Cushioning Endeavour Hombre Gris;Skechers;Tenis;319200;459000;30.5;4;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-endeavour-hombre-gris-66392/p;37
+2026-12-15;165420;Nike Tenis Lebron Witness Ix Hombre Naranja;Nike;Tenis;216000;569000;62.0;3;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-ix-hombre-naranja-68283/p;37
+2026-12-15;167133;Nike Tenis Nike Court Vis Hombre Blanco;Nike;Tenis;224000;459000;51.2;3;https://www.tiendasbranchos.com/nike-tenis-nike-court-vis-hombre-blanco-68643/p;37
+2026-12-15;164849;Nike Tenis Field General S T Hombre Beige;Nike;Tenis;228000;599000;61.9;3;https://www.tiendasbranchos.com/nike-tenis-field-general-s-t-hombre-beige-68260/p;37
+2026-12-15;161623;Nike Tenis C1ty Prm Hombre Cafe;Nike;Tenis;275400;659000;58.2;3;https://www.tiendasbranchos.com/nike-tenis-c1ty-prm-hombre-cafe-67340/p;37
+2026-12-15;149281;Nike Tenis City Response Hombre Blanco;Nike;Tenis;239500;509000;52.9;3;https://www.tiendasbranchos.com/nike-tenis-city-response-hombre-blanco-63633/p;37
+2026-12-15;161998;Nike Tenis Killshot 2 Ltr Prm Hombre Beige;Nike;Tenis;234000;699000;66.5;3;https://www.tiendasbranchos.com/nike-tenis-killshot-2-ltr-prm-hombre-beige-67347/p;37
+2026-12-15;165208;Nike Tenis Nike Flex Trai Hombre Blanco;Nike;Tenis;245000;459000;46.6;3;https://www.tiendasbranchos.com/nike-tenis-nike-flex-trai-hombre-blanco-68674/p;37
+2026-12-15;158463;Nike Air Max Invigor Hombre Blanco;Nike;Tenis;275400;489000;43.7;3;https://www.tiendasbranchos.com/nike-air-max-invigor-hombre-blanco-66446/p;38
+2026-12-15;158142;Nike Tenis Journey Run Hombre Blanco;Nike;Tenis;328300;499000;34.2;3;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-blanco-66503/p;38
+2026-12-15;165714;Nike Tenis V5 Rnr Hombre Negro;Nike;Tenis;367200;489000;24.9;2;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-hombre-negro-68266/p;38
+2026-12-15;159986;Puma Sandalias Cool Cat 3.0 V Slide Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalias-cool-cat-3-0-v-slide-hombre-negro-66760/p;38
+2026-12-15;159996;Puma Sandalias Cool Cat 3.0 V Slide Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalias-cool-cat-3-0-v-slide-hombre-negro-66759/p;38
+2026-12-15;142069;Fila Sandalias Ino Hombre Negro;Fila;Sandalias;79200;119000;33.4;2;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-negro-60126/p;38
+2026-12-15;142064;Fila Sandalias Ino Hombre Negro;Fila;Sandalias;79200;119000;33.4;2;https://www.tiendasbranchos.com/fila-sandalias-ino-hombre-negro-60125/p;38
+2026-12-15;165593;Nike Tenis Field General S T Hombre Negro;Nike;Tenis;228000;599000;61.9;3;https://www.tiendasbranchos.com/nike-tenis-field-general-s-t-hombre-negro-68259/p;38
+2026-12-15;156231;Nike Tenis Downshifter 14 Hombre Negro;Nike;Tenis;258300;399000;35.3;3;https://www.tiendasbranchos.com/nike-tenis-downshifter-14-hombre-negro-66279/p;38
+2026-12-15;155591;Fila Tenis Baster Hombre Blanco;Fila;Tenis;99500;219000;54.6;3;https://www.tiendasbranchos.com/fila-tenis-baster-hombre-blanco-62912/p;38
+2026-12-15;162138;Nike Tenis Vomero 18 Hombre Negro;Nike;Tenis;552300;819000;32.6;3;https://www.tiendasbranchos.com/nike-tenis-vomero-18-hombre-negro-67259/p;38
+2026-12-15;167593;Nike Tenis Air Force 1 07 Low Lv8 Denim Hombre Azul;Nike;Tenis;539000;619000;12.9;3;https://www.tiendasbranchos.com/nike-tenis-air-force-1-07-low-lv8-denim-hombre-azul-68845/p;38
+2026-12-15;157987;Nike Vomero 18 Hombre Gris;Nike;Tenis;552300;819000;32.6;3;https://www.tiendasbranchos.com/nike-vomero-18-hombre-gris-66542/p;39
+2026-12-15;164944;Nike Tenis Nike Precision Hombre Blanco;Nike;Tenis;231000;459000;49.7;4;https://www.tiendasbranchos.com/nike-tenis-nike-precision-hombre-blanco-68642/p;39
+2026-12-15;166749;Nike Tenis Nike Reax 8 Ns Hombre Blanco;Nike;Tenis;252000;529000;52.4;3;https://www.tiendasbranchos.com/nike-tenis-nike-reax-8-ns-hombre-blanco-68624/p;39
+2026-12-15;164695;Nike Tenis Shox Nz Hombre Azul;Nike;Tenis;343000;779000;56.0;2;https://www.tiendasbranchos.com/nike-tenis-shox-nz-hombre-azul-68231/p;39
+2026-12-15;162665;Nike Tenis Jordan Cmft Ra Hombre Gris;Nike;Tenis;315000;719000;56.2;2;https://www.tiendasbranchos.com/nike-tenis-jordan-cmft-ra-hombre-gris-68111/p;39
+2026-12-15;165233;Nike Tenis M Vapor Lite 3 Hc Hombre Blanco;Nike;Tenis;231000;489000;52.8;1;https://www.tiendasbranchos.com/nike-tenis-m-vapor-lite-3-hc-hombre-blanco-68255/p;39
+2026-12-15;162184;Puma Tenis Basket Classic Xxi Hombre Blanco;Puma;Tenis;168000;319000;47.3;3;https://www.tiendasbranchos.com/puma-tenis-basket-classic-xxi-hombre-blanco-67286/p;39
+2026-12-15;162265;Puma Tenis Club Kayzer Og Hombre Negro;Puma;Tenis;132000;259000;49.0;3;https://www.tiendasbranchos.com/puma-tenis-club-kayzer-og-hombre-negro-67302/p;39
+2026-12-15;151619;Treme Teniguayos Restt In Hombre Plateado;Treme;Teniguayos;54000;149000;63.8;3;https://www.tiendasbranchos.com/treme-teniguayos-restt-in-hombre-plateado-61515/p;39
+2026-12-15;163585;Fila Tenis Firmer Hombre Negro;Fila;Tenis;159000;179000;11.2;3;https://www.tiendasbranchos.com/fila-tenis-firmer-hombre-negro-65613/p;39
+2026-12-15;89096;Adidas Sandalias Adilette Aqua Hombre Azul;Adidas;Sandalias;103200;149000;30.7;2;https://www.tiendasbranchos.com/adidas-sandalias-adilette-aqua-hombre-azul-37615/p;39
+2026-12-15;160001;Puma Tenis Shuffle Downtown Hombre Blanco;Puma;Tenis;231200;319000;27.5;3;https://www.tiendasbranchos.com/puma-tenis-shuffle-downtown-hombre-blanco-66752/p;39
+2026-12-15;151903;Fila Teniguayos Tigum In Hombre Negro;Fila;Teniguayos;90300;169000;46.6;3;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-negro-61449/p;40
+2026-12-15;157326;Fila Tenis Fasher Hombre Blanco;Fila;Tenis;131400;249000;47.2;3;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-blanco-62882/p;40
+2026-12-15;162440;Skechers Tenis Glide-step Hombre Negro;Skechers;Tenis;245650;319000;23.0;3;https://www.tiendasbranchos.com/skechers-tenis-glide-step-hombre-negro-68014/p;40
+2026-12-15;161461;Adidas Tenis Supernova Glide M Hombre Gris;Adidas;Tenis;534650;659000;18.9;3;https://www.tiendasbranchos.com/adidas-tenis-supernova-glide-m-hombre-gris-65370/p;40
+2026-12-15;132843;Treme Guayos Clarkfut Hombre Amarillo;Treme;Guayos;65000;149000;56.4;3;https://www.tiendasbranchos.com/treme-guayos-clarkfut-hombre-amarillo-57269/p;40
+2026-12-15;148368;Treme Tenis Vohe Hombre Blanco;Treme;Tenis;64000;189000;66.1;3;https://www.tiendasbranchos.com/treme-tenis-vohe-hombre-blanco-61564/p;40
+2026-12-15;149100;Treme Tenis Beltoro Hombre Blanco;Treme;Tenis;58000;179000;67.6;3;https://www.tiendasbranchos.com/treme-tenis-beltoro-hombre-blanco-61589/p;40
+2026-12-15;137785;Fila Guayos Hyperfast Fg Hombre Negro;Fila;Guayos;79000;209000;62.2;3;https://www.tiendasbranchos.com/fila-guayos-hyperfast-fg-hombre-negro-58863/p;40
+2026-12-15;152065;Fila Guayos Randu Fg Hombre Beige;Fila;Guayos;104300;209000;50.1;3;https://www.tiendasbranchos.com/fila-guayos-randu-fg-hombre-beige-61260/p;40
+2026-12-15;87827;Adidas Sandalia Adilette Shower Hombre Azul;Adidas;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/adidas-sandalia-adilette-shower-hombre-azul-52698/p;40
+2026-12-15;159252;Skechers Tenis Go Walk Max Cushioning Flex Hombre Negro;Skechers;Tenis;263200;359000;26.7;3;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-flex-hombre-negro-66831/p;40
+2026-12-15;152104;Fila Guayos Randu Fg Hombre Blanco;Fila;Guayos;104300;209000;50.1;3;https://www.tiendasbranchos.com/fila-guayos-randu-fg-hombre-blanco-61261/p;40
+2026-12-15;160425;Skechers Tenis Bobs B Flex 2.0 Hombre Verde;Skechers;Tenis;254150;379000;32.9;3;https://www.tiendasbranchos.com/skechers-tenis-bobs-b-flex-2-0-hombre-verde-66892/p;41
+2026-12-15;156883;Skechers Tenis Glide-step Vortex Avalin Hombre Negro;Skechers;Tenis;231200;319000;27.5;3;https://www.tiendasbranchos.com/skechers-tenis-glide-step-vortex-avalin-hombre-negro-66400/p;41
+2026-12-15;160763;Skechers Tenis Max Run Hombre Negro;Skechers;Tenis;415650;519000;19.9;3;https://www.tiendasbranchos.com/skechers-tenis-max-run-hombre-negro-66900/p;41
+2026-12-15;159888;Puma Tenis Maxima Pro Hombre Blanco;Puma;Tenis;375200;499000;24.8;3;https://www.tiendasbranchos.com/puma-tenis-maxima-pro-hombre-blanco-66764/p;41
+2026-12-15;160036;Puma Tenis Electrify Nitro 5 Hombre Blanco;Puma;Tenis;415200;549000;24.4;3;https://www.tiendasbranchos.com/puma-tenis-electrify-nitro-5-hombre-blanco-66769/p;41
+2026-12-15;146965;Nike Guayos Superfly 10 Club Fg/mg Hombre Rojo;Nike;Guayos;135000;399000;66.2;3;https://www.tiendasbranchos.com/nike-guayos-superfly-10-club-fg-mg-hombre-rojo-63545/p;41
+2026-12-15;158342;Nike Tenis Court Shot Hombre Negro;Nike;Tenis;234000;449000;47.9;3;https://www.tiendasbranchos.com/nike-tenis-court-shot-hombre-negro-66510/p;41
+2026-12-15;58461;Nike Tenis Initiatior Hombre Plateado;Nike;Tenis;439200;579000;24.1;3;https://www.tiendasbranchos.com/nike-tenis-initiatior-hombre-plateado-45627/p;41
+2026-12-15;164904;Nike Tenis The Nike Premi Hombre Blanco;Nike;Tenis;224000;499000;55.1;2;https://www.tiendasbranchos.com/nike-tenis-the-nike-premi-hombre-blanco-68665/p;41
+2026-12-15;93513;Puma Sandalias Leadcat 2.0 Hombre Negro;Puma;Sandalias;119200;169000;29.5;2;https://www.tiendasbranchos.com/puma-sandalias-leadcat-2-0-hombre-negro-52820/p;41
+2026-12-15;157446;Fila Tenis Sulver Hombre Gris;Fila;Tenis;143400;269000;46.7;2;https://www.tiendasbranchos.com/fila-tenis-sulver-hombre-gris-62929/p;41
+2026-12-15;158159;Nike Tenis Journey Run Hombre Verde;Nike;Tenis;328300;499000;34.2;2;https://www.tiendasbranchos.com/nike-tenis-journey-run-hombre-verde-66502/p;41
+2026-12-15;166270;Nike Tenis Lebron Witness Hombre Gris;Nike;Tenis;234000;599000;60.9;3;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-hombre-gris-68623/p;42
+2026-12-15;167459;Nike Tenis Lebron Witness Hombre Blanco;Nike;Tenis;234000;599000;60.9;1;https://www.tiendasbranchos.com/nike-tenis-lebron-witness-hombre-blanco-68709/p;42
+2026-12-15;161554;Nike Tenis Jordan Trunner Hombre Gris;Nike;Tenis;273000;629000;56.6;1;https://www.tiendasbranchos.com/nike-tenis-jordan-trunner-hombre-gris-67368/p;42
+2026-12-15;162102;Nike Tenis V5 Rnr Hombre Gris;Nike;Tenis;367200;489000;24.9;2;https://www.tiendasbranchos.com/nike-tenis-v5-rnr-hombre-gris-67254/p;42
+2026-12-15;155294;Fila Tenis Rulert Hombre Negro;Fila;Tenis;119500;269000;55.6;2;https://www.tiendasbranchos.com/fila-tenis-rulert-hombre-negro-62908/p;42
+2026-12-15;147154;Nike Tenis Run Defy Hombre Negro;Nike;Tenis;183000;329000;44.4;2;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-negro-63485/p;42
+2026-12-15;159005;Nike Tenis Zoom Pegasus 42 Hombre Blanco;Nike;Tenis;374500;799000;53.1;2;https://www.tiendasbranchos.com/nike-tenis-zoom-pegasus-42-hombre-blanco-66573/p;42
+2026-12-15;158120;Nike Tenis Air Winflo 12 Hombre Negro;Nike;Tenis;341400;599000;43.0;2;https://www.tiendasbranchos.com/nike-tenis-air-winflo-12-hombre-negro-66560/p;42
+2026-12-15;165183;Nike Tenis Jordan Mvp 92_ Hombre Beige;Nike;Tenis;343000;799000;57.1;2;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92_-hombre-beige-68659/p;42
+2026-12-15;163448;Adidas Tenis Galaxy 8 Hombre Negro;Adidas;Tenis;237150;309000;23.3;2;https://www.tiendasbranchos.com/adidas-tenis-galaxy-8-hombre-negro-65348/p;42
+2026-12-15;163617;Fila Tenis Runter Hombre Negro;Fila;Tenis;159000;179000;11.2;2;https://www.tiendasbranchos.com/fila-tenis-runter-hombre-negro-65606/p;42
+2026-12-15;151629;Treme Teniguayos Wavi Tf Hombre Blanco;Treme;Teniguayos;54000;149000;63.8;2;https://www.tiendasbranchos.com/treme-teniguayos-wavi-tf-hombre-blanco-61507/p;42
+2026-12-15;151904;Fila Teniguayos Tigum In Hombre Blanco;Fila;Teniguayos;90300;169000;46.6;2;https://www.tiendasbranchos.com/fila-teniguayos-tigum-in-hombre-blanco-61448/p;43
+2026-12-15;154726;Nike Guayos Vapor 16 Club Fg/mg Hombre Rojo;Nike;Guayos;105000;349000;69.9;2;https://www.tiendasbranchos.com/nike-guayos-vapor-16-club-fg-mg-hombre-rojo-66029/p;43
+2026-12-15;161225;Puma Tenis Milenio Tech Hombre Negro;Puma;Tenis;287200;389000;26.2;2;https://www.tiendasbranchos.com/puma-tenis-milenio-tech-hombre-negro-67171/p;43
+2026-12-15;163954;Adidas Tenis Runvista Hombre Cafe;Adidas;Tenis;228650;299000;23.5;2;https://www.tiendasbranchos.com/adidas-tenis-runvista-hombre-cafe-65367/p;43
+2026-12-15;151565;Treme Teniguayos Timme Tf Hombre Amarillo;Treme;Teniguayos;55000;149000;63.1;2;https://www.tiendasbranchos.com/treme-teniguayos-timme-tf-hombre-amarillo-61500/p;43
+2026-12-15;157559;Reebok Prime Set Unisex Negro;Reebok;Tenis;199200;279000;28.6;2;https://www.tiendasbranchos.com/reebok-prime-set-unisex-negro-66631/p;43
+2026-12-15;157651;Treme Tenis 8 Air Hombre Negro;Treme;Tenis;80000;199000;59.8;2;https://www.tiendasbranchos.com/treme-tenis-8-air-hombre-negro-63454/p;43
+2026-12-15;158972;Treme Tenis Firter Hombre Negro;Treme;Tenis;80000;199000;59.8;2;https://www.tiendasbranchos.com/treme-tenis-firter-hombre-negro-62938/p;43
+2026-12-15;154200;Skechers Tenis Skx 92 Hombre Blanco;Skechers;Tenis;173400;319000;45.6;2;https://www.tiendasbranchos.com/skechers-tenis-skx-92-hombre-blanco-66195/p;43
+2026-12-15;151957;Treme Teniguayos Just Tf Hombre Blanco;Treme;Teniguayos;54000;159000;66.0;2;https://www.tiendasbranchos.com/treme-teniguayos-just-tf-hombre-blanco-61519/p;43
+2026-12-15;151640;Treme Teniguayos Wavi Tf Hombre Blanco;Treme;Teniguayos;54000;149000;63.8;2;https://www.tiendasbranchos.com/treme-teniguayos-wavi-tf-hombre-blanco-61508/p;43
+2026-12-15;159747;"Skechers Tenis D""lites Hiker Hombre Negro";Skechers;Tenis;399200;529000;24.5;2;https://www.tiendasbranchos.com/skechers-tenis-d-lites-hiker-hombre-negro-66840/p;43
+2026-12-15;131841;Treme Guayos Clarkfut Hombre Negro;Treme;Guayos;65000;149000;56.4;2;https://www.tiendasbranchos.com/treme-guayos-clarkfut-hombre-negro-57268/p;44
+2026-12-15;160898;Adidas Tenis Questar 4 M Hombre Verde;Adidas;Tenis;319200;429000;25.6;2;https://www.tiendasbranchos.com/adidas-tenis-questar-4-m-hombre-verde-65354/p;44
+2026-12-15;161266;Puma Tenis Park Lt Og Hombre Blanco;Puma;Tenis;247200;339000;27.1;2;https://www.tiendasbranchos.com/puma-tenis-park-lt-og-hombre-blanco-67175/p;44
+2026-12-15;157291;Fila Tenis Gerker Hombre Blanco;Fila;Tenis;119400;229000;47.9;2;https://www.tiendasbranchos.com/fila-tenis-gerker-hombre-blanco-62877/p;44
+2026-12-15;137696;Fila Guayos Majestic Tf Hombre Dorado;Fila;Guayos;84000;219000;61.6;2;https://www.tiendasbranchos.com/fila-guayos-majestic-tf-hombre-dorado-58853/p;44
+2026-12-15;160897;Adidas Tenis Questar 4 M Hombre Gris;Adidas;Tenis;319200;429000;25.6;2;https://www.tiendasbranchos.com/adidas-tenis-questar-4-m-hombre-gris-65355/p;44
+2026-12-15;158662;Nike Tenis Sb Zoom Janoski Og Cnvs Hombre Negro;Nike;Tenis;228000;519000;56.1;2;https://www.tiendasbranchos.com/nike-tenis-sb-zoom-janoski-og-cnvs-hombre-negro-66549/p;44
+2026-12-15;153215;Treme Tenis Qurter Hombre Gris;Treme;Tenis;68000;199000;65.8;2;https://www.tiendasbranchos.com/treme-tenis-qurter-hombre-gris-62946/p;44
+2026-12-15;156070;Adidas Tenis Barreda Hombre Blanco;Adidas;Tenis;190000;329000;42.2;2;https://www.tiendasbranchos.com/adidas-tenis-barreda-hombre-blanco-65204/p;44
+2026-12-15;157447;Adidas Tenis Terrex Anylander Mid Hombre Cafe;Adidas;Tenis;271320;429000;36.8;2;https://www.tiendasbranchos.com/adidas-tenis-terrex-anylander-mid-hombre-cafe-65283/p;44
+2026-12-15;157264;Fila Tenis Roll Hombre Gris;Fila;Tenis;155400;289000;46.2;2;https://www.tiendasbranchos.com/fila-tenis-roll-hombre-gris-62875/p;44
+2026-12-15;157309;Fila Tenis Fasher Hombre Negro;Fila;Tenis;131400;249000;47.2;2;https://www.tiendasbranchos.com/fila-tenis-fasher-hombre-negro-62880/p;44
+2026-12-15;156614;Fila Tenis Naster 2.0 Hombre Blanco;Fila;Tenis;124500;279000;55.4;2;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-blanco-62858/p;45
+2026-12-15;152053;Fila Tenisguayos Drad Tf Hombre Gris;Fila;Teniguayos;104300;209000;50.1;2;https://www.tiendasbranchos.com/fila-tenisguayos-drad-tf-hombre-gris-61262/p;45
+2026-12-15;156596;Fila Tenis Naster 2.0 Hombre Negro;Fila;Tenis;124500;279000;55.4;2;https://www.tiendasbranchos.com/fila-tenis-naster-2-0-hombre-negro-62859/p;45
+2026-12-15;159235;Skechers Tenis Max Cushioning Glide-step Hombre Negro;Skechers;Tenis;319200;429000;25.6;2;https://www.tiendasbranchos.com/skechers-tenis-max-cushioning-glide-step-hombre-negro-66838/p;45
+2026-12-15;157460;Adidas Tenis Response 2 Hombre Negro;Adidas;Tenis;271320;429000;36.8;2;https://www.tiendasbranchos.com/adidas-tenis-response-2-hombre-negro-65246/p;45
+2026-12-15;157588;Treme Tenis Runper Hombre Negro;Treme;Tenis;119200;189000;36.9;2;https://www.tiendasbranchos.com/treme-tenis-runper-hombre-negro-62968/p;45
+2026-12-15;152465;Fila Guayos Tigum Fg Hombre Blanco;Fila;Guayos;90300;169000;46.6;2;https://www.tiendasbranchos.com/fila-guayos-tigum-fg-hombre-blanco-61278/p;45
+2026-12-15;157352;Fila Tenis Discord Hombre Negro;Fila;Tenis;155400;289000;46.2;2;https://www.tiendasbranchos.com/fila-tenis-discord-hombre-negro-62920/p;45
+2026-12-15;122374;Adidas Teniguayo Deportivo Iii Tf Hombre Negro;Adidas;Teniguayos;143200;199000;28.0;2;https://www.tiendasbranchos.com/adidas-teniguayo-deportivo-iii-tf-hombre-negro-58805/p;45
+2026-12-15;157067;Skechers Tenis Summits - Eckler Hombre Negro;Skechers;Tenis;231200;319000;27.5;2;https://www.tiendasbranchos.com/skechers-tenis-summits-eckler-hombre-negro-66404/p;45
+2026-12-15;157129;Skechers Tenis Run Consistent 2.0 Hombre Cafe;Skechers;Tenis;255200;349000;26.9;2;https://www.tiendasbranchos.com/skechers-tenis-run-consistent-2-0-hombre-cafe-66397/p;45
+2026-12-15;142393;Puma Botas Shuffle Downtown Mid Hombre Blanco;Puma;Botas;271200;369000;26.5;2;https://www.tiendasbranchos.com/puma-botas-shuffle-downtown-mid-hombre-blanco-62375/p;45
+2026-12-15;162015;Nike Nike Precision Vii Hombre Fucsia;Nike;Tenis;224000;399000;43.9;2;https://www.tiendasbranchos.com/nike-nike-precision-vii-hombre-fucsia-67342/p;46
+2026-12-15;156562;Fila Botas Tribast Hombre Blanco;Fila;Botas;149500;329000;54.6;2;https://www.tiendasbranchos.com/fila-botas-tribast-hombre-blanco-62868/p;46
+2026-12-15;157085;Skechers Tenis Go Walk Max Cushioning Hombre Beige;Skechers;Tenis;399200;529000;24.5;2;https://www.tiendasbranchos.com/skechers-tenis-go-walk-max-cushioning-hombre-beige-66389/p;46
+2026-12-15;156271;Nike Tenis Air Max Invigor Hombre Gris;Nike;Tenis;275400;489000;43.7;2;https://www.tiendasbranchos.com/nike-tenis-air-max-invigor-hombre-gris-66264/p;46
+2026-12-15;153392;Nike Tenis Pacific Hombre Azul;Nike;Tenis;219500;479000;54.2;2;https://www.tiendasbranchos.com/nike-tenis-pacific-hombre-azul-65796/p;46
+2026-12-15;162799;Nike Tenis Jordan Pizik Low Hombre Negro;Nike;Tenis;420000;969000;56.7;2;https://www.tiendasbranchos.com/nike-tenis-jordan-pizik-low-hombre-negro-68058/p;46
+2026-12-15;162044;Nike Tenis Run Defy Hombre Negro;Nike;Tenis;175000;329000;46.8;1;https://www.tiendasbranchos.com/nike-tenis-run-defy-hombre-negro-67264/p;46
+2026-12-15;161566;Nike Tenis Killshot 2 Leather Na14 Hombre Cafe;Nike;Tenis;273000;699000;60.9;1;https://www.tiendasbranchos.com/nike-tenis-killshot-2-leather-na14-hombre-cafe-67369/p;46
+2026-12-15;161522;Nike Tenis Killshot 2 Ltr Prm Hombre Beige;Nike;Tenis;234000;699000;66.5;1;https://www.tiendasbranchos.com/nike-tenis-killshot-2-ltr-prm-hombre-beige-67348/p;46
+2026-12-15;161145;Puma Tenis Skyrocket Lite 2 Hombre Negro;Puma;Tenis;215200;299000;28.0;2;https://www.tiendasbranchos.com/puma-tenis-skyrocket-lite-2-hombre-negro-67164/p;46
+2026-12-15;166656;Nike Tenis Jordan Mvp 92 Hombre Negro;Nike;Tenis;357000;799000;55.3;1;https://www.tiendasbranchos.com/nike-tenis-jordan-mvp-92-hombre-negro-68281/p;46
+2026-12-15;162693;Nike Tenis Jordan Pizik Low Hombre Negro;Nike;Tenis;385000;969000;60.3;1;https://www.tiendasbranchos.com/nike-tenis-jordan-pizik-low-hombre-negro-68097/p;46
+2026-12-15;162014;Nike Tenis Metro Tek Ver Hombre Verde;Nike;Tenis;231000;599000;61.4;1;https://www.tiendasbranchos.com/nike-tenis-metro-tek-ver-hombre-verde-67346/p;47
+2026-12-15;162237;Puma Tenis Club Kayzer Og Hombre Blanco;Puma;Tenis;132000;259000;49.0;1;https://www.tiendasbranchos.com/puma-tenis-club-kayzer-og-hombre-blanco-67407/p;47
+2026-12-15;132317;Puma Tenis Club Ii Era Hombre Negro;Puma;Tenis;132000;379000;65.2;1;https://www.tiendasbranchos.com/puma-tenis-club-ii-era-hombre-negro-60193/p;47
+2026-12-15;136979;Adidas Tenis Terrex Tracefinder 2 Hombre Negro;Adidas;Tenis;296650;379000;21.7;1;https://www.tiendasbranchos.com/adidas-tenis-terrex-tracefinder-2-hombre-negro-61290/p;47
+2026-12-15;162238;Puma Tenis Club Kayzer Hombre Negro;Puma;Tenis;120000;239000;49.8;1;https://www.tiendasbranchos.com/puma-tenis-club-kayzer-hombre-negro-67300/p;47
