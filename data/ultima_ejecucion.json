@@ -1,12 +1,12 @@
 {
-  "total_reportado": 503,
-  "paginas": 42,
-  "registros": 503,
+  "total_reportado": 476,
+  "paginas": 40,
+  "registros": 476,
   "reintentos": 0,
   "paginas_recuperadas": [],
   "paginas_fallidas": [],
-  "segundos": 154.0,
-  "fecha": "2026-12-21",
-  "registros_limpios": 503,
+  "segundos": 157.2,
+  "fecha": "2026-12-28",
+  "registros_limpios": 476,
   "problemas": []
 }
